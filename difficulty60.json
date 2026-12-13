@@ -1,0 +1,1799 @@
+[
+ {
+  "id": "folio_79_56",
+  "source": "FOLIO-fix",
+  "source_id": "concl_79_56",
+  "story_id": 79,
+  "difficulty": "hard",
+  "premises": [
+   "Robert Lewandowski is a striker.",
+   "Strikers are soccer players.",
+   "Robert Lewandowski left Bayern Munchen.",
+   "If a player leaves a team they no longer play for that team."
+  ],
+  "conclusion": "Robert Lewandowski plays for Bayern Munchen.",
+  "label": "Uncertain",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_318_166",
+  "source": "FOLIO-fix",
+  "source_id": "concl_318_166",
+  "story_id": 318,
+  "difficulty": "hard",
+  "premises": [
+   "Some show airing at 8 pm on Monday gives out roses on TV.",
+   "If a show gives out roses on TV, then the show is an episode of The Bachelor.",
+   "The Bachelor portrays the lives of real people.",
+   "All shows portraying the lives of real people are reality TV shows.",
+   "Breaking Bad is a show.",
+   "Breaking Bad is not a reality TV show."
+  ],
+  "conclusion": "If roses are given out during Breaking Bad, then it is on Monday at 8 pm.",
+  "label": "True",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_219_37",
+  "source": "FOLIO-fix",
+  "source_id": "concl_219_37",
+  "story_id": 219,
+  "difficulty": "hard",
+  "premises": [
+   "Symphony No. 9 is a music piece.",
+   "Composers write music pieces.",
+   "Beethoven wrote Symphony No. 9.",
+   "Vienna Music Society premiered Symphony No. 9.",
+   "Vienna Music Society is an orchestra.",
+   "Beethoven leads the Vienna Music Society.",
+   "Orchestras are led by conductors."
+  ],
+  "conclusion": "Beethoven is a composer.",
+  "label": "Uncertain",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_350_42",
+  "source": "FOLIO-fix",
+  "source_id": "concl_350_42",
+  "story_id": 350,
+  "difficulty": "hard",
+  "premises": [
+   "All of Zaha Hadid's design styles that Max adores have interesting geometries.",
+   "No brutalist buildings that Max adores have interesting geometries.",
+   "Every style that Max adores is either Zaha Hadid's design style or Kelly Wearstler's design style.",
+   "All of Kelly Wearstler's design styles that Max adores are evocative.",
+   "All of Kelly Wearstler's design styles that Max adores are dreamy.",
+   "If a design by Max that he adores has interesting geometries, then the design is a brutalist building and evocative."
+  ],
+  "conclusion": "A design by Max is either evocative or dreamy.",
+  "label": "Uncertain",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_120_70",
+  "source": "FOLIO-fix",
+  "source_id": "concl_120_70",
+  "story_id": 120,
+  "difficulty": "hard",
+  "premises": [
+   "Badults is a British Sitcom series starring members of Pappy's.",
+   "Badults was piloted in July 2013 on BBC Three.",
+   "The working title 'The Secret Dude Society' was used for Badults.",
+   "Andrew Collins was the script editor for Badults."
+  ],
+  "conclusion": "No members of Pappy's have starred in a show piloting on BBC Two or BBC Three.",
+  "label": "False",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_379_103",
+  "source": "FOLIO-fix",
+  "source_id": "concl_379_103",
+  "story_id": 379,
+  "difficulty": "hard",
+  "premises": [
+   "People who are born in a multiple birth with siblings spend a lot of time hanging out with and playing with their siblings.",
+   "If people have siblings who were born together, then they were born in a multiple birth.",
+   "If people complain often about annoying siblings, then they have siblings who were born together.",
+   "If people live at home, then they do not live with strangers.",
+   "If people spend a lot of time hanging out with and playing with their siblings, then they often live at home.",
+   "Luke either is a baby born in a multiple birth and lives with strangers, or is not a baby born in a multiple birth and does not live with strangers."
+  ],
+  "conclusion": "Luke complains often about annoying siblings.",
+  "label": "False",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_379_104",
+  "source": "FOLIO-fix",
+  "source_id": "concl_379_104",
+  "story_id": 379,
+  "difficulty": "hard",
+  "premises": [
+   "People who are born in a multiple birth with siblings spend a lot of time hanging out with and playing with their siblings.",
+   "If people have siblings who were born together, then they were born in a multiple birth.",
+   "If people complain often about annoying siblings, then they have siblings who were born together.",
+   "If people live at home, then they do not live with strangers.",
+   "If people spend a lot of time hanging out with and playing with their siblings, then they often live at home.",
+   "Luke either is a baby born in a multiple birth and lives with strangers, or is not a baby born in a multiple birth and does not live with strangers."
+  ],
+  "conclusion": "Luke is neither born in a multiple birth nor complains often about annoying siblings.",
+  "label": "True",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_46_143",
+  "source": "FOLIO-fix",
+  "source_id": "concl_46_143",
+  "story_id": 46,
+  "difficulty": "hard",
+  "premises": [
+   "Breeding back is a form of artificial selection by the deliberate selective breeding of domestic animals.",
+   "Heck cattle were bred back in the 1920s to resemble the aurochs.",
+   "Heck cattle are animals.",
+   "Aurochs are animals.",
+   "Some animals to be bred back resemble extinct animals."
+  ],
+  "conclusion": "Some Heck cattle are artificially selected.",
+  "label": "True",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_318_165",
+  "source": "FOLIO-fix",
+  "source_id": "concl_318_165",
+  "story_id": 318,
+  "difficulty": "hard",
+  "premises": [
+   "Some show airing at 8 pm on Monday gives out roses on TV.",
+   "If a show gives out roses on TV, then the show is an episode of The Bachelor.",
+   "The Bachelor portrays the lives of real people.",
+   "All shows portraying the lives of real people are reality TV shows.",
+   "Breaking Bad is a show.",
+   "Breaking Bad is not a reality TV show."
+  ],
+  "conclusion": "Breaking Bad is a TV show in which roses are given out on Monday at 8 pm.",
+  "label": "False",
+  "models_wrong": 2,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "False",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_77_77",
+  "source": "ProverQA-hard",
+  "source_id": "concl_77_77",
+  "story_id": 77,
+  "difficulty": "hard",
+  "premises": [
+   "Anyone who outperforms others or gets recognition inspires others.",
+   "If someone has endurance or has quick reflexes, then they perform well.",
+   "Jamari cannot lead his team successfully.",
+   "Everyone either has endurance or has good speed, but not both is not necessarily true.",
+   "Martin either excels under pressure or has strong technique, but not both.",
+   "Jamari has quick reflexes.",
+   "For all humans, if someone is a good footballer, then they either have good speed or have good agility (or both).",
+   "Jamari has strategic skills.",
+   "If Jamari either trains regularly or eats nutritious food (but not both), then he has endurance.",
+   "Megan has quick reflexes.",
+   "Jamari does not inspire others.",
+   "Aya does not inspire others.",
+   "If Jamari has good agility and strong technique, then he will outperform others.",
+   "If Martin has good agility and strong technique, then he will outperform others.",
+   "Jamari either excels under pressure or has strong technique, but not both.",
+   "Jamari does not excel under pressure.",
+   "If someone has strategic skills and performs well, then they can lead their team successfully.",
+   "Megan cannot lead his team successfully.",
+   "Martin does not excel under pressure."
+  ],
+  "conclusion": "Jamari is a good footballer.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_196_196",
+  "source": "ProverQA-hard",
+  "source_id": "concl_196_196",
+  "story_id": 196,
+  "difficulty": "hard",
+  "premises": [
+   "Joaquin has a real-world impact.",
+   "Kenna is intelligent or innovative.",
+   "If Caroline is a software engineer, then she is either theoretically sound or has practical experience, but not both.",
+   "Kenna learns programming.",
+   "Joaquin is either theoretically sound or has a real-world impact, but not both.",
+   "Everyone is either intelligent or has practical experience, but the two are not necessarily mutually exclusive.",
+   "If Kenna has specialized knowledge, then she is both theoretically sound and passionate.",
+   "Anyone who works on projects has practical experience.",
+   "If someone learns programming and enjoys problem solving, then they write code.",
+   "If Kenna writes code, then she is a software engineer.",
+   "If Kenna is a software engineer, then she is either theoretically sound or has practical experience, but not both.",
+   "Kenna is either theoretically sound or has a real-world impact, but not both.",
+   "Kenna enjoys problem solving.",
+   "Caroline enjoys problem solving.",
+   "If Caroline writes code, then she is a software engineer.",
+   "If someone reads widely and thinks critically, then they are intelligent.",
+   "Joaquin learns programming.",
+   "Kenna has a real-world impact."
+  ],
+  "conclusion": "Kenna is not innovative.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_3_3",
+  "source": "ProverQA-hard",
+  "source_id": "concl_3_3",
+  "story_id": 3,
+  "difficulty": "hard",
+  "premises": [
+   "Dr. Marlon reads often.",
+   "Dr. Marlon follows his experience or trusts his instinct.",
+   "Dr. Marlon does not follow his experience.",
+   "Dr. Marlon is not analytical.",
+   "If Dr. Marlon either learns quickly or has good memory, then he is analytical.",
+   "If Dr. Marlon has good memory, then he is either rational or intuitive, but not both.",
+   "Dr. Marlon learns quickly if he reads often.",
+   "If Dr. Marlon values insight, then he both listens carefully and trusts his instinct.",
+   "Anyone who trusts their instinct is intuitive.",
+   "Everyone is rational or emotional (or both)."
+  ],
+  "conclusion": "Dr. Marlon's patients are emotional.",
+  "label": "True",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_45_45",
+  "source": "ProverQA-hard",
+  "source_id": "concl_45_45",
+  "story_id": 45,
+  "difficulty": "hard",
+  "premises": [
+   "Taytum eats insects.",
+   "If Taytum has either aquatic adaptation or terrestrial adaptation (but not both), then she thrives.",
+   "If Maximo is resilient, then she explores her environments and regenerates quickly.",
+   "All thriving frogs are resilient.",
+   "If Duke explores her environment and eats insects, then she is balanced.",
+   "Taytum either lives in ponds or hibernates seasonally.",
+   "Inaya either has terrestrial adaptation or hibernates seasonally, but not both.",
+   "If Taytum has webbed feet, then she either migrates long distances or hibernates seasonally, but not both.",
+   "If Taytum has strong skin, then she jumps far and explores her environments.",
+   "If Taytum is resilient, then she explores her environments and regenerates quickly.",
+   "Taytum does not migrate long distances.",
+   "Taytum has webbed feet.",
+   "Taytum either has terrestrial adaptation or hibernates seasonally, but not both.",
+   "If Taytum explores her environment and eats insects, then she is balanced.",
+   "Taytum is not balanced.",
+   "Taytum regenerates quickly.",
+   "If Taytum has gills or has lungs, then she can thrive."
+  ],
+  "conclusion": "Taytum has an aquatic adaptation.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_105_105",
+  "source": "ProverQA-hard",
+  "source_id": "concl_105_105",
+  "story_id": 105,
+  "difficulty": "hard",
+  "premises": [
+   "Roger is either an established professional or an emerging talent, but not both.",
+   "Anyone who has original ideas either makes a lasting impact or inspires others (or both).",
+   "Damon does not become successful.",
+   "Everyone who wins awards either gains recognition or is a rising star (or both).",
+   "Damon is not creative.",
+   "Roger does not inspire others.",
+   "For Warren, being a rising star and facing strong competition are mutually exclusive.",
+   "If Damon either overcomes obstacles or faces strong competition (but not both), then he becomes successful.",
+   "If Damon is experienced, then he is either visionary or has original ideas, but not both.",
+   "All gifted individuals are creative and value innovation.",
+   "If Damon demonstrates skill, then he either receives recognition or is an emerging talent (or both).",
+   "If Damon is either an emerging talent or a rising star (but not both), then he is a gifted individual.",
+   "Damon does not make a lasting impact.",
+   "Fiona does not make a lasting impact.",
+   "If someone enters an industry and strives for recognition, then they face strong competition.",
+   "Damon does not overcome obstacles.",
+   "Damon is either an established professional or an emerging talent, but not both.",
+   "Roger does not overcome obstacles.",
+   "Anyone who possesses skill and demonstrates passion can be a gifted individual.",
+   "For Damon, being a rising star and facing strong competition are mutually exclusive.",
+   "If Warren is either an emerging talent or a rising star (but not both), then he is a gifted individual.",
+   "Damon does not inspire others."
+  ],
+  "conclusion": "Damon is an established professional.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_89_89",
+  "source": "ProverQA-hard",
+  "source_id": "concl_89_89",
+  "story_id": 89,
+  "difficulty": "hard",
+  "premises": [
+   "Anyone who takes risks or embraces individuality can find their true self.",
+   "Abdullah loses his identity.",
+   "If Abdullah is an artist, then he either chases his passion or pursues stability, but not both.",
+   "Abdullah settles down.",
+   "If Abdullah either explores cultures or tries new adventures (but not both), then he seeks new experiences.",
+   "Anyone who builds long-term goals or prioritizes security can value stability.",
+   "Baboo does not refuse convention.",
+   "If Abdullah either breaks rules or conforms to society, then he can find his true self.",
+   "For Abdullah, trying new adventures and valuing stability are mutually exclusive.",
+   "Anyone who chases their passion will follow their heart.",
+   "Abdullah explores cultures.",
+   "Jianna settles down.",
+   "Jianna explores cultures.",
+   "If Abdullah refuses convention or seeks new experiences, then he will chase his passion.",
+   "If Abdullah either trusts his intuition or listens to his instincts (but not both), then he follows his heart.",
+   "If someone is curious, then they will seek new experiences.",
+   "Mylah loses his identity.",
+   "Abdullah does not refuse convention.",
+   "Anyone who settles down will value stability.",
+   "If Mylah either breaks rules or conforms to society, then he can find his true self.",
+   "For Mylah, trying new adventures and valuing stability are mutually exclusive.",
+   "Everyone either conforms to society or expresses themselves freely (or both).",
+   "For anyone, finding their true self and losing their identity are mutually exclusive."
+  ],
+  "conclusion": "Abdullah does not express himself freely.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_43_43",
+  "source": "ProverQA-hard",
+  "source_id": "concl_43_43",
+  "story_id": 43,
+  "difficulty": "hard",
+  "premises": [
+   "All chemical engineers who solve complex problems both enhance water treatment processes and improve public health.",
+   "Luv does not advance industrial processes.",
+   "Luv does not conduct academic research.",
+   "Luv solves complex problems.",
+   "Veronica does not conduct academic research.",
+   "Anyone who can purify contaminated water will enhance water treatment processes.",
+   "A chemical engineer either designs ecofriendly products or conducts academic research, but not necessarily both.",
+   "Any chemical engineer who creates demulsifying agents or improves environmental sustainability can reduce pollution.",
+   "If Luv studies emulsions or experiments with chemicals, then she can create demulsifying agents.",
+   "Koen either creates demulsifying agents or enhances water treatment processes.",
+   "Veronica solves complex problems.",
+   "Luv either designs ecofriendly products or reduces pollution, but not necessarily both.",
+   "If Luv develops innovative techniques, then she can either improve environmental sustainability or advance industrial processes, but not both."
+  ],
+  "conclusion": "Luv does not develop innovative techniques.",
+  "label": "True",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_17_17",
+  "source": "ProverQA-hard",
+  "source_id": "concl_17_17",
+  "story_id": 17,
+  "difficulty": "hard",
+  "premises": [
+   "Memphis values independence.",
+   "If Penelope either has many homes or travels frequently (but not both), then he has a free spirit.",
+   "If Memphis either has no fixed address or visits many places (but not both), then he travels frequently.",
+   "Memphis is either a settled artist or travels frequently.",
+   "Jose does not take risks.",
+   "Penelope does not have curiosity.",
+   "Anyone who either explores widely or has many homes is adventurous.",
+   "Anyone who is adventurous or loves uncertainty will take risks.",
+   "If Memphis seeks experience, then he is adventurous.",
+   "Memphis embraces spontaneity.",
+   "If Jose has a free spirit, then he either values independence or embraces spontaneity, but not both.",
+   "Either Penelope is a nomadic artist or a settled artist, but not both.",
+   "Memphis does not take risks.",
+   "Sariah values independence.",
+   "If Memphis has a free spirit, then he either values independence or embraces spontaneity, but not both.",
+   "If someone either owns multiple properties or rents various places (but not both), then they have many homes.",
+   "Either Memphis is a nomadic artist or a settled artist, but not both.",
+   "If Memphis either has many homes or travels frequently (but not both), then he has a free spirit."
+  ],
+  "conclusion": "Memphis is a nomadic artist.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_171_171",
+  "source": "ProverQA-hard",
+  "source_id": "concl_171_171",
+  "story_id": 171,
+  "difficulty": "hard",
+  "premises": [
+   "Keira connects with others.",
+   "Aiden follows tradition.",
+   "For all humans, if someone is an inspiring artist, then they create emotionally resonant work or visually stunning creations (or both).",
+   "Aiden either produces emotionally resonant work or creates understated pieces, but these two are distinct approaches.",
+   "If Aiden is naturally charismatic and has creative vision, then he is an inspiring artist.",
+   "Bryson has confident body language.",
+   "Anyone who has confident body language and connects with others is naturally charismatic.",
+   "Aiden has confident body language.",
+   "Aiden connects with others.",
+   "Everyone appreciates art or values originality.",
+   "Aiden produces understated pieces.",
+   "If an artist speaks from the heart, then they create emotionally resonant work.",
+   "Bryson thinks outside the box.",
+   "Aiden either follows tradition or values originality, but not both."
+  ],
+  "conclusion": "Aiden creates visually stunning creations.",
+  "label": "True",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_63_63",
+  "source": "ProverQA-hard",
+  "source_id": "concl_63_63",
+  "story_id": 63,
+  "difficulty": "hard",
+  "premises": [
+   "Enoch appreciates beauty.",
+   "If Nikolai either works with precision or creates intricate designs (but not both), then he crafts beautiful pieces.",
+   "Pet does not strive for perfection.",
+   "Anyone who meets high standards and has a strong work ethic can earn a good reputation.",
+   "Pet sets high goals.",
+   "If Enoch either works with precision or creates intricate designs (but not both), then he crafts beautiful pieces.",
+   "Enoch does not craft beautiful pieces.",
+   "Enoch pursues hobbies.",
+   "Enoch either makes artistic pieces or creates intricate designs (or both).",
+   "Raphael appreciates beauty.",
+   "For every person, either they pursue hobbies or they can earn a good reputation, but these are not necessarily related.",
+   "Enoch sets high goals.",
+   "If Raphael appreciates beauty and has a patient nature, then he is a skilled plasterer.",
+   "If someone works with precision, then they take pride in their work and meet high standards.",
+   "If Enoch appreciates beauty and has a patient nature, then he is a skilled plasterer.",
+   "Raphael does not craft beautiful pieces.",
+   "For all humans, if someone is a skilled plasterer, then they either create intricate designs or pay attention to detail (or both).",
+   "Anyone who works diligently either earns a good reputation or builds a client base.",
+   "If Enoch sets high goals, then he has a strong work ethic and learns quickly."
+  ],
+  "conclusion": "Enoch pays attention to detail.",
+  "label": "True",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_155_155",
+  "source": "ProverQA-hard",
+  "source_id": "concl_155_155",
+  "story_id": 155,
+  "difficulty": "hard",
+  "premises": [
+   "Isabella fights against injustice.",
+   "Hugo tells the truth.",
+   "If Isabella takes a stand, then she is both protected from reputational damage and gains respect.",
+   "Liliana fights against injustice.",
+   "If Isabella tells the truth, then she is found not guilty and justice is served.",
+   "If Isabella is found not guilty, then she is either protected from reputational damage or financially compensated, but not both.",
+   "Hugo files a lawsuit.",
+   "Isabella tells the truth.",
+   "If Isabella files a lawsuit, then she either clears her name or restores her honor, but not both.",
+   "Bryan stands up for herself.",
+   "Isabella files a lawsuit.",
+   "If Liliana is found not guilty, then she is either protected from reputational damage or financially compensated, but not both.",
+   "Anyone who presents evidence or disproves allegations can clear their name.",
+   "If someone stands up for themselves and fights against injustice, then they can restore their honor.",
+   "Isabella stands up for herself.",
+   "If Bryan files a lawsuit, then she either clears her name or restores her honor, but not both.",
+   "If Isabella reports a crime, then justice is served.",
+   "If someone clears their name, they may not necessarily be protected from reputational damage, and if someone is protected from reputational damage, they may not necessarily clear their name.",
+   "Hugo exposes evidence.",
+   "If Isabella takes legal action, then she either restores her honor or regains trust, but not both."
+  ],
+  "conclusion": "Isabella is financially compensated.",
+  "label": "False",
+  "models_wrong": 3,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_58_90",
+  "source": "FOLIO-fix",
+  "source_id": "concl_58_90",
+  "story_id": 58,
+  "difficulty": "medium",
+  "premises": [
+   "Books contain tons of knowledge.",
+   "When a person reads a book, that person gains knowledge.",
+   "If a person gains knowledge, they become smarter.",
+   "Harry read the book 'Walden' by Henry Thoreau."
+  ],
+  "conclusion": "A smarter person has gained knowledge.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_330_128",
+  "source": "FOLIO-fix",
+  "source_id": "concl_330_128",
+  "story_id": 330,
+  "difficulty": "medium",
+  "premises": [
+   "All people who make wedding plans are people who are engaged.",
+   "All people who invite others to come to their ceremony make wedding plans.",
+   "Anyone who has a well-attended wedding invites others to come to their ceremony.",
+   "Some people that have well-attended weddings have larger families.",
+   "If John is engaged, then John does not invite friends to their ceremony and make wedding plans.",
+   "If John has a larger family, then either John has a well-attended wedding or invites friends to their ceremony."
+  ],
+  "conclusion": "John has a larger family.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_385_43",
+  "source": "FOLIO-fix",
+  "source_id": "concl_385_43",
+  "story_id": 385,
+  "difficulty": "medium",
+  "premises": [
+   "If someone is ranked highly by the Women's Tennis Association, then they are one of the most active players in major tennis.",
+   "Everyone who lost to Iga Świątek at Roland Garros 2022 is ranked highly by the Women's Tennis Association.",
+   "All female tennis players at Roland Garros 2022 lost to Iga Świątek.",
+   "All tennis players at Roland Garros 2022 are either female or male.",
+   "All male tennis players at Roland Garros in 2022 lost to Rafael Nadal.",
+   "If Coco Gauff is ranked highly by the Women's Tennis Association or lost to Rafael Nadal, then Coco Gauff is not a male tennis player at Roland Garros 2022.",
+   "Coco Gauff is at Roland Garros 2022."
+  ],
+  "conclusion": "Coco Gauff is among the most active major tennis players.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "Uncertain",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_166_94",
+  "source": "FOLIO-fix",
+  "source_id": "concl_166_94",
+  "story_id": 166,
+  "difficulty": "medium",
+  "premises": [
+   "Pets are allowed in some managed buildings.",
+   "A deposit is required to rent an apartment in a managed building.",
+   "The security deposit can be either equal to the monthly rent at a managed building or more.",
+   "Fluffy is Tom's cat.",
+   "Cats are pets.",
+   "The Olive Garden is a managed building.",
+   "The monthly rent at the Olive Garden is $2000.",
+   "$2000 is more than $1500.",
+   "Tom will rent an apartment in a managed building if he is allowed to move in with Fluffy, and the security deposit is no more than $1500.",
+   "If a managed building allows pets, then people are allowed to move in with a pet."
+  ],
+  "conclusion": "Tom is allowed to move into an apartment in The Olive Garden with Fluffy.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_219_39",
+  "source": "FOLIO-fix",
+  "source_id": "concl_219_39",
+  "story_id": 219,
+  "difficulty": "medium",
+  "premises": [
+   "Symphony No. 9 is a music piece.",
+   "Composers write music pieces.",
+   "Beethoven wrote Symphony No. 9.",
+   "Vienna Music Society premiered Symphony No. 9.",
+   "Vienna Music Society is an orchestra.",
+   "Beethoven leads the Vienna Music Society.",
+   "Orchestras are led by conductors."
+  ],
+  "conclusion": "Beethoven is not a conductor.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_380_1",
+  "source": "FOLIO-fix",
+  "source_id": "concl_380_1",
+  "story_id": 380,
+  "difficulty": "medium",
+  "premises": [
+   "People in this club who perform in school talent shows often attend and are very engaged with school events.",
+   "People in this club either perform in school talent shows often or are inactive and disinterested community members.",
+   "People in this club who chaperone high school dances are not students who attend the school.",
+   "All people in this club who are inactive and disinterested members of their community chaperone high school dances.",
+   "All young children and teenagers in this club who wish to further their academic careers and educational opportunities are students who attend the school.",
+   "Bonnie is in this club and she either both attends and is very engaged with school events and is a student who attends the school or is not someone who both attends and is very engaged with school events and is not a student who attends the school."
+  ],
+  "conclusion": "Bonnie performs in school talent shows often.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_197_107",
+  "source": "FOLIO-fix",
+  "source_id": "concl_197_107",
+  "story_id": 197,
+  "difficulty": "medium",
+  "premises": [
+   "It costs $205 to take the GRE test, which is cheaper than $300.",
+   "ETS provides financial aid to those GRE applicants who prove economic hardship.",
+   "Those living in single-parent families or having few resources available to them can prove economic hardship.",
+   "Tom lives in a single-parent family.",
+   "Tom's dad has been out of work, and Tom has few resources available to him.",
+   "Tom is applying to take the GRE test."
+  ],
+  "conclusion": "No one taking the GRE test has financial aid provided to them by something.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_330_130",
+  "source": "FOLIO-fix",
+  "source_id": "concl_330_130",
+  "story_id": 330,
+  "difficulty": "medium",
+  "premises": [
+   "All people who make wedding plans are people who are engaged.",
+   "All people who invite others to come to their ceremony make wedding plans.",
+   "Anyone who has a well-attended wedding invites others to come to their ceremony.",
+   "Some people that have well-attended weddings have larger families.",
+   "If John is engaged, then John does not invite friends to their ceremony and make wedding plans.",
+   "If John has a larger family, then either John has a well-attended wedding or invites friends to their ceremony."
+  ],
+  "conclusion": "John is engaged.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_330_131",
+  "source": "FOLIO-fix",
+  "source_id": "concl_330_131",
+  "story_id": 330,
+  "difficulty": "medium",
+  "premises": [
+   "All people who make wedding plans are people who are engaged.",
+   "All people who invite others to come to their ceremony make wedding plans.",
+   "Anyone who has a well-attended wedding invites others to come to their ceremony.",
+   "Some people that have well-attended weddings have larger families.",
+   "If John is engaged, then John does not invite friends to their ceremony and make wedding plans.",
+   "If John has a larger family, then either John has a well-attended wedding or invites friends to their ceremony."
+  ],
+  "conclusion": "John neither has a larger family nor does he invite others to his wedding.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_166_95",
+  "source": "FOLIO-fix",
+  "source_id": "concl_166_95",
+  "story_id": 166,
+  "difficulty": "medium",
+  "premises": [
+   "Pets are allowed in some managed buildings.",
+   "A deposit is required to rent an apartment in a managed building.",
+   "The security deposit can be either equal to the monthly rent at a managed building or more.",
+   "Fluffy is Tom's cat.",
+   "Cats are pets.",
+   "The Olive Garden is a managed building.",
+   "The monthly rent at the Olive Garden is $2000.",
+   "$2000 is more than $1500.",
+   "Tom will rent an apartment in a managed building if he is allowed to move in with Fluffy, and the security deposit is no more than $1500.",
+   "If a managed building allows pets, then people are allowed to move in with a pet."
+  ],
+  "conclusion": "The security deposit at the Olive Garden is either $2000 or more.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_138_138",
+  "source": "ProverQA-hard",
+  "source_id": "concl_138_138",
+  "story_id": 138,
+  "difficulty": "medium",
+  "premises": [
+   "If Caiden has a calm demeanor, then she can either soothe skittish animals or participate in therapy, but not both.",
+   "If Esmeralda is curious, then she learns quickly.",
+   "Esmeralda has keen instincts.",
+   "Esmeralda has strong instincts.",
+   "If Esmeralda has an even temper or remains calm under pressure, then she can soothe skittish animals.",
+   "If Esmeralda has a calm demeanor, then she can either soothe skittish animals or participate in therapy, but not both.",
+   "Lana has a calm demeanor.",
+   "If Esmeralda has good memory and obeys her handler, then she is experienced.",
+   "Wes either has strong instincts or adapts to her habitat, but she cannot necessarily do both.",
+   "Caiden has an affectionate personality.",
+   "Every horse that has a gentle nature either builds trust or soothes skittish animals.",
+   "Esmeralda has an affectionate personality.",
+   "Every horse follows its handler or establishes a connection with them.",
+   "If a horse responds to commands and has an affectionate personality, then it can establish a connection with its handler.",
+   "If a horse is experienced, then it either builds trust or establishes a connection with its handler.",
+   "Esmeralda has a gentle nature.",
+   "Esmeralda either has strong instincts or adapts to her habitat, but she cannot necessarily do both.",
+   "If Esmeralda either performs tricks or adapts to her habitat (but not both), then she learns quickly.",
+   "Esmeralda responds to commands.",
+   "Lana has strong instincts.",
+   "Wes responds to commands.",
+   "Caiden has keen instincts.",
+   "Lana performs tricks.",
+   "Esmeralda has a calm demeanor.",
+   "If Esmeralda has keen instincts and learns quickly, then she is experienced.",
+   "If a horse listens attentively and remains composed, then it can build trust.",
+   "Caiden has a gentle nature.",
+   "Esmeralda performs tricks."
+  ],
+  "conclusion": "Esmeralda participates in therapy.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_50_50",
+  "source": "ProverQA-hard",
+  "source_id": "concl_50_50",
+  "story_id": 50,
+  "difficulty": "medium",
+  "premises": [
+   "Rudy does not examine sociology.",
+   "Kitten investigates human nature.",
+   "Paislee does not shape minds.",
+   "Paislee either studies anthropology or teaches philosophy, but not both.",
+   "Rudy does not study cosmology.",
+   "If Rudy develops theories, then he will teach philosophy.",
+   "If Rudy either studies cosmology or explores metaphysics (but not both), then he understands the mysteries of existence.",
+   "If a philosopher ponders questions and seeks truth, then they delve into concepts.",
+   "Paislee does not examine sociology.",
+   "Every philosopher who delves into concepts either inspires others or shapes minds (or both).",
+   "If Rudy investigates human nature, then he either studies anthropology or examines sociology, but not both.",
+   "If Paislee publishes research, then he is either teaching philosophy or exploring metaphysics, but not both.",
+   "If Kitten investigates human nature, then he either studies anthropology or examines sociology, but not both.",
+   "Rudy either studies anthropology or teaches philosophy, but not both.",
+   "Briggs publishes research.",
+   "Rudy publishes research.",
+   "If Rudy publishes research, then he is either teaching philosophy or exploring metaphysics, but not both.",
+   "If Paislee understands the mysteries of existence, then he can either inspire others or write influential books, but not both.",
+   "If Briggs either studies cosmology or explores metaphysics (but not both), then he understands the mysteries of existence.",
+   "Paislee does not study cosmology.",
+   "Kitten ponders questions.",
+   "If Rudy understands the mysteries of existence, then he can either inspire others or write influential books, but not both.",
+   "Rudy seeks truth.",
+   "Rudy does not shape minds.",
+   "If Rudy reads ancient texts, then he either studies anthropology or develops theories (or both).",
+   "Rudy ponders questions.",
+   "Any philosopher who investigates reality either explores metaphysics or analyzes consciousness (or both).",
+   "Rudy investigates human nature."
+  ],
+  "conclusion": "Rudy does not write influential books.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_157_157",
+  "source": "ProverQA-hard",
+  "source_id": "concl_157_157",
+  "story_id": 157,
+  "difficulty": "medium",
+  "premises": [
+   "Andi either roams freely or lives in stables, but not both.",
+   "Zelda either roams freely or lives in stables, but not both.",
+   "If Zelda either forms a herd or forms a strong bond with humans (but not both), then she is a social animal.",
+   "Zelda has an aggressive nature.",
+   "Zelda roams freely.",
+   "Every horse either finds companions or forms a herd.",
+   "For Zelda, she is either a social animal or a solitary creature, but not both.",
+   "Every horse either enjoys the company of others or is solitary.",
+   "Zelda does not thrive in company.",
+   "Every horse is either solitary or has companions.",
+   "If Brinley either forms a herd or forms a strong bond with humans (but not both), then she is a social animal.",
+   "If Zelda either has a gentle nature or an aggressive nature (but not both), then she forms a strong bond with humans.",
+   "Zelda does not have companions.",
+   "If Zelda either lives in stables or forms a herd (but not both), then she thrives in company."
+  ],
+  "conclusion": "Zelda does not have a gentle nature.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_33_33",
+  "source": "ProverQA-hard",
+  "source_id": "concl_33_33",
+  "story_id": 33,
+  "difficulty": "medium",
+  "premises": [
+   "If Rio is passionate, then she is either successful or inspirational, but not both.",
+   "If Mara is a fruit farmer, then she is either down-to-earth or visionary, but not both.",
+   "Rio is either down-to-earth or inspirational, but not both.",
+   "Rio either has common sense or is visionary.",
+   "Rio enjoys socializing.",
+   "If Mara is passionate, then she is either successful or inspirational, but not both.",
+   "Ayleen is not someone who takes risks.",
+   "For Rio, she is either a practical thinker or someone who takes risks, but not both.",
+   "Rio is either a practical thinker or a visionary, but not both.",
+   "Rio is a fruit farmer.",
+   "Mara is either a practical thinker or a visionary, but not both.",
+   "Rio is a public figure.",
+   "Anyone who follows their dreams and helps others can be inspirational.",
+   "Kobe is either down-to-earth or inspirational, but not both.",
+   "Rio is determined or passionate.",
+   "If Rio is a fruit farmer, then she is either down-to-earth or visionary, but not both.",
+   "Mara is a fruit farmer.",
+   "Rio is not someone who takes risks.",
+   "If Mara is a public figure, then she either enjoys socializing or values her privacy, but not both.",
+   "Ayleen enjoys socializing.",
+   "Rio either values her privacy or is passionate about cultivating rare fruits, but not both.",
+   "If Rio is a public figure, then she either enjoys socializing or values her privacy, but not both."
+  ],
+  "conclusion": "Rio is successful.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "Uncertain",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_148_148",
+  "source": "ProverQA-hard",
+  "source_id": "concl_148_148",
+  "story_id": 148,
+  "difficulty": "medium",
+  "premises": [
+   "Sweetsie has a strong stinger.",
+   "If Anderson either has a weak stinger or is timid, then she will never sting.",
+   "If Anderson is defensive, then she is either aggressive or timid, but not both.",
+   "Anderson does not collect nectar.",
+   "Any bee that feels threatened or has valuable honey is defensive.",
+   "If Leland has a stinger, then she is either aggressive or fearful, but not both.",
+   "Any bee that attacks predators has an aggressive nature.",
+   "If Sweetsie lives alone, then she avoids conflicts and is timid.",
+   "Blair loves her colony.",
+   "Every bee either guards its colony or is defensive.",
+   "If Sweetsie pollinates plants, then she either makes medicinal honey or has a weak stinger (or both).",
+   "Anderson has a stinger.",
+   "Any bee that protects its hive will sting when threatened.",
+   "Sweetsie loves her colony.",
+   "Sweetsie either collects nectar or has a weak stinger.",
+   "Leland either collects nectar or has a weak stinger.",
+   "Anderson has a strong stinger.",
+   "Leland does not guard her colony.",
+   "Sweetsie does not guard her colony.",
+   "Sweetsie either builds a nest or protects her hive.",
+   "If Sweetsie has a stinger, then she is either aggressive or fearful, but not both.",
+   "All bees that love their colony and have a strong stinger will protect their hive.",
+   "Sweetsie is fearful.",
+   "Sweetsie does not collect nectar.",
+   "If Sweetsie is defensive, then she is either aggressive or timid, but not both.",
+   "Sweetsie has a stinger."
+  ],
+  "conclusion": "Either Sweetsie stings when threatened or she never stings, but not both.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_121_121",
+  "source": "ProverQA-hard",
+  "source_id": "concl_121_121",
+  "story_id": 121,
+  "difficulty": "medium",
+  "premises": [
+   "Isaac does not gain confidence.",
+   "If Isaac has a unique style and lacks recognition, then he deserves acclaim.",
+   "If someone deserves acclaim or receives praise, then they gain confidence.",
+   "Everyone either believes in themselves or is self-doubting.",
+   "Isaac has a unique style.",
+   "Isaac is either confident or self-doubting, but not both.",
+   "If Isaac is self-doubting, then he will lack recognition."
+  ],
+  "conclusion": "Isaac is confident.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_125_125",
+  "source": "ProverQA-hard",
+  "source_id": "concl_125_125",
+  "story_id": 125,
+  "difficulty": "medium",
+  "premises": [
+   "If Paloma is attentive to details, then she understands lighting and visualizes compositions.",
+   "If someone understands lighting, then they may not necessarily compose framing well, and vice versa.",
+   "If Quinn has good eyesight, then she is either detail-oriented or culturally sensitive (but not both).",
+   "Paloma cannot edit images.",
+   "Jordan does not have artistic talent.",
+   "If Paloma has good eyesight, then she is either detail-oriented or culturally sensitive (but not both).",
+   "Paloma either buys quality equipment or has a creative vision.",
+   "If Paloma either sees beyond appearance or finds unique angles (but not both), then she has a creative vision.",
+   "If Paloma knows photography techniques and buys quality equipment, then she has a good camera.",
+   "If Paloma has a creative vision, then she either understands lighting or can edit images, but not both.",
+   "Quinn cannot edit images.",
+   "Paloma is detail-oriented.",
+   "If Paloma travels extensively and has a good camera, then she can become a professional photographer.",
+   "If Paloma becomes a professional photographer, then she will take stunning photos.",
+   "Doobie is culturally sensitive.",
+   "Paloma does not have artistic talent.",
+   "Paloma knows photography techniques.",
+   "If Paloma takes stunning photos, then she either has good eyesight or artistic talent (but not both).",
+   "Anyone who captures intimate moments or tells powerful stories can take stunning photos.",
+   "Paloma composes framing well.",
+   "Paloma is culturally sensitive."
+  ],
+  "conclusion": "Paloma travels extensively.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_135_135",
+  "source": "ProverQA-hard",
+  "source_id": "concl_135_135",
+  "story_id": 135,
+  "difficulty": "medium",
+  "premises": [
+   "Rebekah is either a dedicated researcher or pursues independent projects, but not both.",
+   "If Rebekah is a well-funded entomologist, then she either has a mentor or makes breakthroughs (but not both).",
+   "Rebekah specializes in bees.",
+   "If Rebekah is successful or has experience, then she makes breakthroughs.",
+   "If Rebekah is curious, then she can solve complex problems and pursue independent projects.",
+   "Every innovative entomologist either explores remote areas or develops new theories (or both).",
+   "Rebekah does not explore remote areas.",
+   "If Rebekah either investigates ecosystems or pursues independent projects (but not both), then she is innovative.",
+   "Rebekah studies wasps.",
+   "If Rebekah either makes breakthroughs or publishes papers (but not both), then she advances her field.",
+   "All entomologists who advance their field are dedicated researchers and inspire others.",
+   "Rebekah does not publish papers.",
+   "If Molly either investigates ecosystems or pursues independent projects (but not both), then she is innovative.",
+   "Rebekah investigates ecosystems.",
+   "Any entomologist who either collects rare samples or discovers new species can be successful.",
+   "Rebekah collaborates with colleagues.",
+   "If Rebekah studies moths, then she either specializes in bees or studies wasps, but not both.",
+   "Bryce does not develop new theories.",
+   "If Rebekah either classifies insects or analyzes wing patterns (but not both), then she studies moths.",
+   "Rebekah does not develop new theories.",
+   "An entomologist either inspires others or collaborates with colleagues, but not necessarily both.",
+   "For any entomologist, examining nocturnal behaviors and analyzing camouflage techniques can lead to innovation.",
+   "If Rebekah either studies butterflies or studies moths (but not both), then she is successful."
+  ],
+  "conclusion": "Rebekah does not study butterflies.",
+  "label": "True",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_176_176",
+  "source": "ProverQA-hard",
+  "source_id": "concl_176_176",
+  "story_id": 176,
+  "difficulty": "medium",
+  "premises": [
+   "Pudding does not enjoy learning.",
+   "Every cat that lives in luxury is either a charming companion or has a playful side (or both).",
+   "If Pudding has many hobbies, then she either has a curious nature or enjoys learning (or both).",
+   "All cats that purr frequently are affectionate.",
+   "If Pudding is affectionate, then she is either a charming companion or gets into mischief, but not both.",
+   "Pudding either plays outside or gets into mischief.",
+   "If Pudding is charismatic, then she explores various interests and is a charming companion.",
+   "Pudding has many hobbies.",
+   "If Pudding has a curious nature, then she explores various interests.",
+   "Pudding does not stay healthy.",
+   "Pudding purrs frequently.",
+   "If Pudding plays outside, then she stays healthy."
+  ],
+  "conclusion": "Pudding is charismatic.",
+  "label": "False",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_188_188",
+  "source": "ProverQA-hard",
+  "source_id": "concl_188_188",
+  "story_id": 188,
+  "difficulty": "medium",
+  "premises": [
+   "If finding honey is either easy or difficult (but not both) for Damon, then he enjoys the journey.",
+   "For Pooh, if he knows the terrain and sniffs around, then he finds honey easily.",
+   "If Pooh gets lost, then he loves honey and meets friends.",
+   "If a bear enjoys adventure and has curiosity, then they try new routes.",
+   "Every bear enjoys walking or loves nature.",
+   "Pooh moves slowly.",
+   "Pooh explores the forest.",
+   "Haisley does not try new routes.",
+   "If Pooh explores the forest, then he either finds honey quickly or has a good memory, but not both.",
+   "If Pooh either roams freely or meets friends (but not both), then he enjoys adventure.",
+   "Pooh has a good memory.",
+   "Haisley has curiosity.",
+   "Pooh does not have good balance.",
+   "Pooh has curiosity.",
+   "Pooh either enjoys the journey or gets lost, but not both.",
+   "Haisley does not love honey.",
+   "All bears that enjoy walking have good balance and move slowly.",
+   "Pooh does not love honey.",
+   "Damon roams freely.",
+   "Damon does not have good balance.",
+   "Pooh does not try new routes.",
+   "If Pooh lives outdoors, then he enjoys walking.",
+   "If Pooh lives in the forest, then he either enjoys the journey or has good direction, but not both.",
+   "Pooh roams freely.",
+   "If Pooh loves nature, then he either finds honey quickly or finds it easy to find honey, but not both.",
+   "If Pooh either follows streams or climbs trees (but not both), then he meets friends."
+  ],
+  "conclusion": "Finding honey is not difficult for Pooh.",
+  "label": "Uncertain",
+  "models_wrong": 1,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "True",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_483_145",
+  "source": "FOLIO-fix",
+  "source_id": "concl_483_145",
+  "story_id": 483,
+  "difficulty": "easy",
+  "premises": [
+   "Everyone who can register to vote in the United States can participate in the 2024 United States presidential election.",
+   "If someone has United States citizenship, then they can register to vote in the United States.",
+   "A person either has United States citizenship or Taiwanese citizenship.",
+   "No Russian Federation officials hold Taiwanese citizenship.",
+   "Vladimir neither holds Taiwanese citizenship nor is he a manager at Gazprom.",
+   "Ekaterina can register to vote in the United States, or she is a Russian Federation official."
+  ],
+  "conclusion": "Vladimir is a Russian Federation official.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_472_99",
+  "source": "FOLIO-fix",
+  "source_id": "concl_472_99",
+  "story_id": 472,
+  "difficulty": "easy",
+  "premises": [
+   "Animals are either invertebrates or vertebrates.",
+   "All animals with backbones reproduce by male-and-female mating.",
+   "All vertebrate animals have a backbone.",
+   "All bees do not reproduce by male-and-female mating.",
+   "All queen bees are bees.",
+   "Harry is a bee."
+  ],
+  "conclusion": "Harry is a queen bee.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_459_197",
+  "source": "FOLIO-fix",
+  "source_id": "concl_459_197",
+  "story_id": 459,
+  "difficulty": "easy",
+  "premises": [
+   "Jane does not like any animals that bark.",
+   "All dogs are animals that bark.",
+   "Jane likes all animals that jump.",
+   "If an animal has legs, then it jumps.",
+   "If an animal is terricolous, then it has legs.",
+   "KiKi is an animal.",
+   "If KiKi neither jumps nor has legs, then KiKi is terricolous or has legs."
+  ],
+  "conclusion": "KiKi is a barking dog.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_442_64",
+  "source": "FOLIO-fix",
+  "source_id": "concl_442_64",
+  "story_id": 442,
+  "difficulty": "easy",
+  "premises": [
+   "All Brown Swiss cattle are cows.",
+   "Some pets are Brown Swiss cattle.",
+   "All cows are domesticated animals.",
+   "Alligators are not domesticated animals.",
+   "Ted is an alligator."
+  ],
+  "conclusion": "Ted is a pet and Brown Swiss cattle.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_441_182",
+  "source": "FOLIO-fix",
+  "source_id": "concl_441_182",
+  "story_id": 441,
+  "difficulty": "easy",
+  "premises": [
+   "No one nice to animals is also mean to animals.",
+   "Some grumpy people are mean to animals.",
+   "All animal lovers are nice to animals.",
+   "All pet owners love animals.",
+   "Tom is a pet owner."
+  ],
+  "conclusion": "Tom is a grumpy person.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_435_159",
+  "source": "FOLIO-fix",
+  "source_id": "concl_435_159",
+  "story_id": 435,
+  "difficulty": "easy",
+  "premises": [
+   "None of the students who currently work in the library are from the computer science department.",
+   "All of the students with part-time jobs offered by the university currently work in the library.",
+   "All of the students who are taking the database course are from the computer science department.",
+   "All of the students taking a class with Professor David are taking the database course.",
+   "All students working in the lab are taking a class with Professor David.",
+   "James is a student working in the lab.",
+   "James doesn't work in the lab or have a part-time job offered by the university."
+  ],
+  "conclusion": "James either takes the database course or has a part-time job offered by the university.",
+  "label": "True",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_483_148",
+  "source": "FOLIO-fix",
+  "source_id": "concl_483_148",
+  "story_id": 483,
+  "difficulty": "easy",
+  "premises": [
+   "Everyone who can register to vote in the United States can participate in the 2024 United States presidential election.",
+   "If someone has United States citizenship, then they can register to vote in the United States.",
+   "A person either has United States citizenship or Taiwanese citizenship.",
+   "No Russian Federation officials hold Taiwanese citizenship.",
+   "Vladimir neither holds Taiwanese citizenship nor is he a manager at Gazprom.",
+   "Ekaterina can register to vote in the United States, or she is a Russian Federation official."
+  ],
+  "conclusion": "Ekaterina can participate in the 2024 United States presidential election or Vladimir is a manager at Gazprom.",
+  "label": "True",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "folio_386_172",
+  "source": "FOLIO-fix",
+  "source_id": "concl_386_172",
+  "story_id": 386,
+  "difficulty": "easy",
+  "premises": [
+   "If something is a deadly disease, then it comes with a low survival rate.",
+   "Severe cancers are deadly diseases.",
+   "Bile duct cancer is a severe form of cancer.",
+   "All Cholangiocarcinoma is bile duct cancer.",
+   "Mild flu comes with a low survival rate.",
+   "Colorectal cancer is not both a bile duct cancer and with a low survival rate."
+  ],
+  "conclusion": "Colorectal cancer is a form of Cholangiocarcinoma and it is a kind of mild flu or a kind of bile duct cancer, or all of the above.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "folio_319_81",
+  "source": "FOLIO-fix",
+  "source_id": "concl_319_81",
+  "story_id": 319,
+  "difficulty": "easy",
+  "premises": [
+   "No baked sweets are spicy.",
+   "All cupcakes are baked sweets.",
+   "All mala hotpots are spicy.",
+   "All products from Baked by Melissa are cupcakes.",
+   "Dried Thai chilies are spicy or mala hotpots or not baked sweets."
+  ],
+  "conclusion": "Dried Thai chilies are a mala hotpot.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "folio_471_18",
+  "source": "FOLIO-fix",
+  "source_id": "concl_471_18",
+  "story_id": 471,
+  "difficulty": "easy",
+  "premises": [
+   "All rabbits that can be spotted near the campus are cute.",
+   "Some turtles can be spotted near the campus.",
+   "The only animals that can be spotted near the campus are rabbits and squirrels.",
+   "If something is skittish, then it is not calm.",
+   "All the squirrels that can be spotted near the campus are skittish.",
+   "Rockie can be spotted near the campus, and it is calm."
+  ],
+  "conclusion": "Rockie is not a turtle.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_4_4",
+  "source": "ProverQA-hard",
+  "source_id": "concl_4_4",
+  "story_id": 4,
+  "difficulty": "easy",
+  "premises": [
+   "If Aubree is curious, then she is either a philosophical thinker or has a pragmatic approach, but not both.",
+   "Aubree explores questions.",
+   "If Aubree is an astrophysicist, then she is either a logical analyzer or an outside-the-box thinker, but not both.",
+   "Joseph is either an outside-the-box thinker or a conventional thinker.",
+   "Steven explores questions.",
+   "If Aubree is open-minded, then she is an unconventional thinker.",
+   "If Aubree is either a conventional thinker or an unconventional thinker (but not both), then she is innovative.",
+   "Joseph is a logical analyzer.",
+   "Aubree seeks answers.",
+   "Aubree follows established rules.",
+   "If Joseph is either a conventional thinker or an unconventional thinker (but not both), then she is innovative.",
+   "Aubree has a pragmatic approach.",
+   "Aubree is either an outside-the-box thinker or a conventional thinker.",
+   "Tyler either follows established rules or is an unconventional thinker, but not both.",
+   "Steven is either a philosophical thinker or an astrophysicist, but not both.",
+   "Joseph follows established rules.",
+   "Aubree is a logical analyzer.",
+   "Anyone who explores questions and seeks answers has curiosity.",
+   "Aubree is either a philosophical thinker or an astrophysicist, but not both.",
+   "Aubree either follows established rules or is an unconventional thinker, but not both.",
+   "If Tyler is an astrophysicist, then she is either a logical analyzer or an outside-the-box thinker, but not both."
+  ],
+  "conclusion": "Aubree is innovative.",
+  "label": "True",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_32_32",
+  "source": "ProverQA-hard",
+  "source_id": "concl_32_32",
+  "story_id": 32,
+  "difficulty": "easy",
+  "premises": [
+   "Ariana hides in vegetation.",
+   "All frogs that live in damp environments either hide in vegetation or burrow into soil.",
+   "Cairo inhabits forests.",
+   "If Cairo is a small-sized frog, then he lives on land and eats insects.",
+   "Cairo does not jump a long distance.",
+   "Ariana is agile.",
+   "If Cairo is agile, then he either swims efficiently or jumps a long distance (but not both).",
+   "Cairo burrows into soil or hibernates underground.",
+   "Cairo hides in vegetation.",
+   "If Cairo either breathes air or inhabits forests (but not both), then he lives on land.",
+   "Cairo is agile.",
+   "If Cairo has webbed feet, then he either hibernates underground or breathes air, but not both.",
+   "All frogs that swim efficiently have webbed feet.",
+   "If Cairo either has powerful legs or uses stream current (but not both), then he can swim efficiently.",
+   "Cairo lives in a damp environment.",
+   "If Ariana is agile, then he either swims efficiently or jumps a long distance (but not both).",
+   "Either Cairo lives on land or lives in water, but not both.",
+   "If Cairo is small, then he hibernates underground and eats insects.",
+   "If Galilea has webbed feet, then he either hibernates underground or breathes air, but not both."
+  ],
+  "conclusion": "Cairo lives in water.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_150_150",
+  "source": "ProverQA-hard",
+  "source_id": "concl_150_150",
+  "story_id": 150,
+  "difficulty": "easy",
+  "premises": [
+   "Jemma does not empower families.",
+   "If Jemma either drives social change or advocates for rights (but not both), then she makes a difference.",
+   "Anyone who fosters connection either leads by example or drives social change (or both).",
+   "If Jemma either designs neighborhoods or creates communities (but not both), then she fosters connection.",
+   "Everyone who provides shelter either empowers families or builds homes (or both).",
+   "If Jemma builds homes, then she either creates communities or inspires others, but not both.",
+   "Jemma pursues innovation or drives social change.",
+   "Jemma does not make a difference.",
+   "Jemma does not support local initiatives.",
+   "If Jemma works for a non-profit, then she either provides shelter or supports local initiatives (but not both).",
+   "Jemma does not advocate for rights.",
+   "Jemma does not lead by example.",
+   "Jemma works for a non-profit.",
+   "Jemma designs neighborhoods."
+  ],
+  "conclusion": "Jemma inspires others.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_0_0",
+  "source": "ProverQA-hard",
+  "source_id": "concl_0_0",
+  "story_id": 0,
+  "difficulty": "easy",
+  "premises": [
+   "Legend is not competitive.",
+   "Either Legend has a distinctive marking or he has no distinctive marking, but not both.",
+   "Loyal is well-trained.",
+   "Legend is well-trained.",
+   "If Legend either has strong muscles or has an athletic build, then he is competitive.",
+   "Either Araya has a distinctive marking or he has no distinctive marking, but not both.",
+   "If Lucian either has strong muscles or has an athletic build, then he is competitive.",
+   "If Legend has strong hooves and a powerful gait, then he can be a champion.",
+   "Legend either eats nutritious food or has strong muscles.",
+   "All large breed horses have strong muscles.",
+   "If Legend has powerful strides or is highly energetic, then he has a racing background.",
+   "Araya has a good temperament.",
+   "Loyal is either fast or has a good temperament, but not both.",
+   "Loyal does not have an athletic build.",
+   "Legend is either well-trained or has a racing background, but not both.",
+   "If Legend is a champion, then he either has a unique color or has a distinctive marking.",
+   "Legend has a good temperament.",
+   "Legend does not have an athletic build.",
+   "If Legend has a unique color, then he is either a large breed or has a racing background, but not both.",
+   "Legend is either a champion or fast.",
+   "Legend either has noble bloodline or a unique color.",
+   "Legend is either fast or has a good temperament, but not both."
+  ],
+  "conclusion": "Legend has a distinctive marking.",
+  "label": "True",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ },
+ {
+  "id": "proverqa_189_189",
+  "source": "ProverQA-hard",
+  "source_id": "concl_189_189",
+  "story_id": 189,
+  "difficulty": "easy",
+  "premises": [
+   "If Salvador has talent, then he either works hard or dedicates effort, but not both.",
+   "Alessandra does not have a loving family.",
+   "Salvador is productive.",
+   "For Alivia, developing expertise in a field and pursuing hobbies are mutually exclusive, in that they do not typically happen at the same time.",
+   "Anyone who feels fulfilled and has good health can live happily.",
+   "Everyone either eats a balanced diet or has good health, but not necessarily both.",
+   "Alessandra is productive.",
+   "Anyone who practices mindfulness or has inner peace can handle stress.",
+   "Anyone who pursues hobbies or has free time can feel fulfilled.",
+   "Salvador does not have a loving family.",
+   "For Salvador, developing expertise in a field and pursuing hobbies are mutually exclusive, in that they do not typically happen at the same time.",
+   "Ariya does not achieve success.",
+   "If Salvador either reads manuals or takes courses (but not both), then he develops expertise.",
+   "Salvador is talented.",
+   "For all humans, if they either live happily or have a loving family, then they have inner peace.",
+   "Salvador cannot handle stress.",
+   "If Salvador sets goals, then he finds motivation and pursues hobbies.",
+   "Salvador is either productive or has free time, but not both.",
+   "Ariya is talented.",
+   "Salvador does not eat a balanced diet.",
+   "Salvador dedicates effort.",
+   "Ariya cannot handle stress.",
+   "If Alessandra has talent, then he either works hard or dedicates effort, but not both.",
+   "If Salvador exercises regularly, then he either has good health or sleeps soundly (but not both)."
+  ],
+  "conclusion": "If Salvador is passionate about cars, then he will develop expertise and gain recognition.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_126_126",
+  "source": "ProverQA-hard",
+  "source_id": "concl_126_126",
+  "story_id": 126,
+  "difficulty": "easy",
+  "premises": [
+   "King Cruz does not evaluate options.",
+   "If King Cruz has leadership skills, then he either makes wise decisions or shows empathy, but not both.",
+   "If King Cruz either analyzes situations or considers alternatives (but not both), then he makes wise decisions.",
+   "King Cruz has leadership skills.",
+   "Anyone who possesses good judgment will make wise decisions.",
+   "Everyone who seeks counsel either evaluates options or possesses good judgment (or both).",
+   "King Quinn does not rule wisely.",
+   "If King Ezra has leadership skills, then he either makes wise decisions or shows empathy, but not both.",
+   "King Cruz seeks counsel.",
+   "King Adriana does not evaluate options.",
+   "Anyone who considers others or understands feelings can show empathy."
+  ],
+  "conclusion": "If King Cruz is a just ruler, then he either brings prosperity or forges unity (or both).",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_88_88",
+  "source": "ProverQA-hard",
+  "source_id": "concl_88_88",
+  "story_id": 88,
+  "difficulty": "easy",
+  "premises": [
+   "Mila does not think critically.",
+   "Mila communicates effectively.",
+   "If someone is detail-oriented, then they are organized and focused.",
+   "If Detective Mila either prioritizes tasks or meets deadlines (but not both), then she achieves her objectives.",
+   "If Detective Omar sets clear goals, then she either manages her time effectively or achieves her objectives, but not both.",
+   "Detective Omar does not value accuracy.",
+   "If Detective Mila remains calm, then she has experience and communicates effectively.",
+   "Mila sets clear goals.",
+   "If Detective Travis remains calm, then she has experience and communicates effectively.",
+   "Mila manages her time effectively.",
+   "Travis does not have experience.",
+   "If Detective Mila either examines evidence or analyzes data (but not both), then she is detail-oriented.",
+   "Mila is not focused.",
+   "Anyone who prioritizes tasks or maintains records is organized.",
+   "Anyone who is organized either handles pressure well or achieves their objectives (or both).",
+   "Mila does not have experience.",
+   "If Detective Mila sets clear goals, then she either manages her time effectively or achieves her objectives, but not both.",
+   "If Detective Mila handles pressure well, then she is either someone who remains calm or someone who thinks critically (but not both).",
+   "Omar communicates effectively.",
+   "Omar is not focused.",
+   "If Detective Crue handles pressure well, then she is either someone who remains calm or someone who thinks critically (but not both).",
+   "Detective Omar is not procedural.",
+   "Travis does not follow protocol.",
+   "Crue sets clear goals."
+  ],
+  "conclusion": "Detective Mila is meticulous, or procedural, or detail-oriented.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_117_117",
+  "source": "ProverQA-hard",
+  "source_id": "concl_117_117",
+  "story_id": 117,
+  "difficulty": "easy",
+  "premises": [
+   "Melissa experiments with spice combinations.",
+   "If Lottie learns preservation techniques, then she can either start a food business or become a culinary influencer, but not both.",
+   "Anyone who shares cooking tips or builds an online presence can become a culinary influencer.",
+   "Melissa masters cooking skills or learns preservation techniques.",
+   "Melissa is a foodie.",
+   "Maxwell writes cookbooks.",
+   "Melissa develops recipes.",
+   "Lottie either hosts cooking classes or becomes a culinary influencer, but not both.",
+   "If Melissa either creates menus or develops recipes (but not both), then she is a skilled chef.",
+   "If Melissa either creates unique recipes or experiments with spice combinations (but not both), then she understands flavor profiles.",
+   "Melissa writes cookbooks.",
+   "Lottie does not create menus.",
+   "If Lottie either creates menus or develops recipes (but not both), then she is a skilled chef.",
+   "If Melissa enjoys experimenting, then she appreciates quality ingredients and masters cooking skills.",
+   "Melissa either hosts cooking classes or becomes a culinary influencer, but not both.",
+   "If Corbin either creates unique recipes or experiments with spice combinations (but not both), then she understands flavor profiles.",
+   "Melissa does not create menus.",
+   "If Melissa is a foodie, then she either masters cooking skills or understands flavor profiles (but not both).",
+   "If Melissa is a skilled chef, then she either hosts cooking classes or writes cookbooks, but not both.",
+   "Anyone who grows their own produce either learns preservation techniques or appreciates traditional cuisine (or both).",
+   "Melissa does not create unique recipes.",
+   "If Melissa shares knowledge, then she hosts cooking classes and teaches others.",
+   "If Melissa learns preservation techniques, then she can either start a food business or become a culinary influencer, but not both.",
+   "If Corbin is a foodie, then she either masters cooking skills or understands flavor profiles (but not both).",
+   "If Melissa has culinary experience and practices cooking, then she can be a skilled chef.",
+   "If Melissa either pairs wine with food or balances spices (but not both), then she understands flavor profiles."
+  ],
+  "conclusion": "Melissa starts a food business.",
+  "label": "False",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "False",
+   "glm": "False",
+   "deepseek": "False"
+  }
+ },
+ {
+  "id": "proverqa_25_25",
+  "source": "ProverQA-hard",
+  "source_id": "concl_25_25",
+  "story_id": 25,
+  "difficulty": "easy",
+  "premises": [
+   "Everyone who is inspired either thinks outside the box or values creativity (or both).",
+   "Anyone who expresses emotions and values creativity can be artistic.",
+   "Edith does not perform well.",
+   "Edith expresses emotions.",
+   "Anyone who taps into emotions either understands the human experience or values creativity (or both).",
+   "Anyone who taps into emotions is either artistic or understands human experience (or both).",
+   "If someone takes risks and thinks outside the box, then they can achieve success.",
+   "Edith either is inspired or pursues her passions.",
+   "Emanuel does not perform well.",
+   "Edith does not feel fulfilled.",
+   "Cheyenne does not feel fulfilled.",
+   "If Kartier either performs well or achieves success (but not both), then she feels fulfilled.",
+   "Cheyenne does not have intuition.",
+   "If Edith either performs well or achieves success (but not both), then she feels fulfilled.",
+   "Edith takes risks.",
+   "Cheyenne takes risks.",
+   "Edith does not pursue her passions.",
+   "Emanuel expresses emotions."
+  ],
+  "conclusion": "Edith cannot create meaningful art.",
+  "label": "Uncertain",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "Uncertain",
+   "glm": "Uncertain",
+   "deepseek": "Uncertain"
+  }
+ },
+ {
+  "id": "proverqa_68_68",
+  "source": "ProverQA-hard",
+  "source_id": "concl_68_68",
+  "story_id": 68,
+  "difficulty": "easy",
+  "premises": [
+   "Dallas does not strive for recognition.",
+   "Noel does not strive for recognition.",
+   "For Noel, she either values durability or appreciates impermanence, but not both.",
+   "If Noel appreciates impermanence, then she can either create timeless masterpieces or find moments of beauty, but not both.",
+   "Noel demands high standards.",
+   "Noel dedicates herself to her craft.",
+   "If Noel pursues excellence, then she is either a passionate artist or strives for recognition, but not both.",
+   "Kaitlyn either seeks perfection or finds moments of beauty, but not both.",
+   "If Noel is a passionate artist, then she seeks perfection and demands high standards.",
+   "Noel either seeks perfection or finds moments of beauty, but not both.",
+   "If Dallas is a passionate artist, then she seeks perfection and demands high standards.",
+   "Kaitlyn does not value durability.",
+   "Anyone who sets high goals or dedicates themselves to their craft will pursue excellence.",
+   "Noel does not value durability.",
+   "If someone either pours their heart into their work or expresses their creativity, then they are a passionate artist.",
+   "If Dallas pursues excellence, then she is either a passionate artist or strives for recognition, but not both.",
+   "If Noel either innovates recipes or perfects techniques (but not both), then she pursues excellence.",
+   "If Kaitlyn appreciates impermanence, then she can either create timeless masterpieces or find moments of beauty, but not both.",
+   "Noel sets high goals.",
+   "Kaitlyn dedicates herself to her craft.",
+   "Kaitlyn demands high standards."
+  ],
+  "conclusion": "Noel creates timeless masterpieces.",
+  "label": "True",
+  "models_wrong": 0,
+  "predictions": {
+   "gptoss": "True",
+   "glm": "True",
+   "deepseek": "True"
+  }
+ }
+]

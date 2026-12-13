@@ -1,0 +1,9 @@
+[
+  {"id": "p01_hawks", "premises": ["A hawk never swims.", "Some birds are hawks."], "conclusion": "All birds swim.", "label": "False"},
+  {"id": "p02_greeks", "premises": ["All humans are mortal.", "All Greeks are humans."], "conclusion": "Some Greeks are mortal.", "label": "Uncertain"},
+  {"id": "p03_horses", "premises": ["All horses have hooves.", "No humans have hooves."], "conclusion": "Some humans are horses.", "label": "False"},
+  {"id": "p04_events", "premises": ["Events are either happy or sad.", "At least one event is happy."], "conclusion": "All events are sad.", "label": "False"},
+  {"id": "p05_squares", "premises": ["All squares are four-sided.", "All four-sided things are shapes."], "conclusion": "All squares are shapes.", "label": "True"},
+  {"id": "p06_pets", "premises": ["All cats are mammals.", "Some pets are not mammals."], "conclusion": "No pets are cats.", "label": "Uncertain"},
+  {"id": "p10_susan", "premises": ["Susan flies to LGA airport.", "The departure and arrival can not be at the same airport.", "John flies from LGA airport."], "conclusion": "Susan flies from LGA airport.", "label": "False"}
+]
