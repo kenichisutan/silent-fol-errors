@@ -2,7 +2,7 @@
 
 Course project for From Symbolic to Neuro-Symbolic AI (Université Paris-Saclay).
 
-A language model translates a natural language problem into Prover9 formulas, and Prover9 decides True / False / Uncertain. Some translations run fine but say something else than the text. We test simple symbolic checks that catch these silent errors without asking an LLM to judge the translation, and we compare small and larger local models.
+A language model translates a natural language problem into Prover9 formulas, and Prover9 decides True / False / Uncertain. Some translations run fine but say something different from the text. We test simple symbolic checks that catch these silent errors without asking an LLM to judge the translation, and we compare small and larger local models.
 
 ## Files
 
@@ -10,7 +10,8 @@ A language model translates a natural language problem into Prover9 formulas, an
 - `p9.py`: Prover9 helper from Lab 1
 - `difficulty60.json`: test set provided for the project (60 problems, FOLIO and ProverQA)
 - `dev.json`: 7 Lab 1 problems used to try the prompt
-- `results/`: model answers (cache) and result tables
+- `results/`: model answers (cache) and result tables; `annotate.csv` lists the silent errors with their error class and culprit premises
+- `gold/folio_curated.jsonl` (downloaded by the notebook on first run): curated FOLIO validation set from Brunello et al., "Fixing FOLIO and MALLS" (2026), [DSAVlab-UNIUD/FOLIO_validation-curated](https://huggingface.co/datasets/DSAVlab-UNIUD/FOLIO_validation-curated), CC BY 4.0. Used to leave out problems whose sentences are ambiguous.
 
 ## Running
 
