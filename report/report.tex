@@ -1,0 +1,282 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\chk}[1]{\texttt{#1}}
+
+\title{Silent Errors in Natural Language to\\ First-Order Logic Translation}
+\author{Juan Kenichi SUTAN, Sathya GNANOU, Zening WANG\\[2pt]
+\small From Symbolic to Neuro-Symbolic AI, Universit\'e Paris-Saclay}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+A common neuro-symbolic design lets a language model translate a text into first-order logic and a theorem prover do the reasoning. The prover rejects formulas it cannot read, but it accepts formulas that are well formed and mean something different from the text. We call these \emph{silent errors}. We run five small local models on 60 reasoning problems and test whether five symbolic checks, none of which uses a language model, can detect them. Of the 186 translations that Prover9 accepts, 99 (53\%) give a wrong label. Checks that look for contradictions or copied conclusions are never wrong when they fire, but find only 19\% of the silent errors. A check for unconnected symbols finds 94\%, but also fires on 73\% of the translations with a correct label. Most silent errors break a link in the proof, and the prover then answers ``Uncertain'', which is also a legitimate answer.
+\end{abstract}
+
+\section{Introduction}
+
+Language models handle the variety of natural language well, but nothing guarantees that their reasoning is valid. Theorem provers have the opposite profile: every step is sound, but they only accept formal input. Systems such as Logic-LM~\cite{logiclm} and LINC~\cite{linc} combine the two. The model translates the text into logic, and a solver derives the answer.
+
+This moves the risk from the reasoning to the translation. If the translation is faithful, the answer is right. If it is not, the prover reasons correctly about the wrong problem. Some failures are visible: when the syntax is invalid, the prover reports an error, and the model can be asked to try again. Others are not. The formulas \texttt{cat(x) -> bird(x)} and \texttt{avian(x) -> flies(x)} are both valid, but nothing tells the prover that \texttt{bird} and \texttt{avian} are the same idea.
+
+We study these silent errors and ask three questions:
+\begin{enumerate}\setlength{\itemsep}{0pt}
+  \item How often do they occur, and of what kind are they?
+  \item Can simple symbolic checks detect them, without asking a language model to judge the translation?
+  \item Can the checks decide when to replace a small model's answer with a larger model's?
+\end{enumerate}
+
+\section{The symbolic component and its link to the neural one}
+
+\subsection{Pipeline}
+
+Figure~\ref{fig:pipeline} shows the system. A problem is a list of premises and a conclusion in English, and the answer is \emph{True}, \emph{False} or \emph{Uncertain}.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\small,
+              minimum height=1.1cm, inner xsep=5pt},
+  sym/.style={box, fill=black!8},
+  lab/.style={font=\footnotesize, align=center},
+  >={Stealth[length=2mm]}]
+  \node[box] (text) {Problem\\(English)};
+  \node[box, right=0.9cm of text] (llm) {Language model\\translation};
+  \node[sym, right=1.5cm of llm] (p9) {Prover9\\goal and negation};
+  \node[box, right=0.9cm of p9] (label) {True / False /\\Uncertain};
+  \node[sym, below=0.9cm of p9] (checks) {Symbolic checks};
+  \node[box, right=0.9cm of checks] (flag) {Suspicious?};
+  \draw[->] (text) -- (llm);
+  \draw[->] (llm) -- node[lab, above] {formulas} (p9);
+  \draw[->] (p9) -- (label);
+  \draw[->] (llm.south) |- (checks.west);
+  \draw[->] (checks) -- (flag);
+  \draw[->] (p9.north) -- ++(0,0.5) -| node[lab, above, pos=0.25]
+      {syntax error (at most 2 retries)} (llm.north);
+\end{tikzpicture}
+\caption{The pipeline. Shaded boxes are symbolic. The checks see only the formulas, not the text.}
+\label{fig:pipeline}
+\end{figure}
+
+\paragraph{Neural part.} The model receives the Prover9 syntax, a few translation rules (for example, ``No A is B'' becomes $\forall x\,(A(x) \rightarrow \neg B(x))$) and two worked examples. It returns one formula per premise and one for the conclusion. Temperature is 0 and the seed is fixed.
+
+\paragraph{Symbolic part.} Prover9~\cite{prover9} is a resolution prover for first-order logic. To prove a goal $C$ from premises $\Gamma$, it adds $\neg C$ to $\Gamma$ and searches for a contradiction. We run it twice, on $C$ and on $\neg C$:
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+$\Gamma \vdash C$ only: \emph{True} & $\Gamma \vdash \neg C$ only: \emph{False} &
+neither: \emph{Uncertain} & both: \emph{Inconsistent}
+\end{tabular}
+\end{center}
+\emph{Inconsistent} means that the premises contradict each other. It is never a correct answer in our data.
+
+\paragraph{How they interact.} Information flows in both directions, but not equally. The model gives the prover formulas, and the prover gives back syntax errors, which the model uses to correct its output, as in Logic-LM. The prover has no access to the text, so it cannot give feedback on meaning. The checks below try to recover part of that missing signal from the formulas alone.
+
+\subsection{Five checks}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lp{6.1cm}p{6.6cm}@{}}
+\toprule
+Check & Fires when & Reason \\
+\midrule
+\chk{uz} & an unquantified term starts with u--z & Prover9 reads it as a variable, so \texttt{man(xavier)} means ``everything is a man'' \\
+\chk{missing} & a symbol of the conclusion is in no premise & the premises say nothing about it \\
+\chk{isolated} & a predicate or constant occurs in only one formula & it links to nothing, for example after a synonym split \\
+\chk{leak} & one premise alone proves the conclusion or its negation & the model may have copied the conclusion \\
+\chk{inconsistent} & the premises prove a contradiction & every conclusion then follows \\
+\bottomrule
+\end{tabular}
+\caption{The symbolic checks. The first three read the formulas; the last two call Prover9.}
+\label{tab:checks}
+\end{table}
+
+Table~\ref{tab:checks} lists the checks. They are deterministic and cheap. The idea of using a solver to reject contradictory translations also appears in CLOVER~\cite{clover}.
+
+\section{Experimental setup}
+
+\paragraph{Data.} The test set has 60 problems provided for the course, 29 from FOLIO~\cite{folio} and 31 from ProverQA~\cite{proverqa}, with 22 \emph{False}, 19 \emph{True} and 19 \emph{Uncertain} labels. There are 20 easy, 20 medium and 20 hard problems. Difficulty reflects how many of three large models (GPT-OSS, GLM and DeepSeek) fail when they answer directly: none on easy problems, one on medium, two or three on hard.
+
+\paragraph{Models.} We run Qwen2.5 (1.5B and 7B) and Ministral-3 (3B, 8B and 14B) locally with Ollama, which gives 300 runs.
+
+\paragraph{Which translations are wrong?} We call an accepted translation wrong when its label differs from the gold label. This needs no human or model judge, and it does not use the checks. Gold labels can also be unreliable: an audit of FOLIO found many faulty formalizations and sentences with several readings~\cite{brunello}. We use its annotations to leave out six ambiguous problems when we evaluate the checks, which leaves 169 accepted translations, 94 wrong and 75 correct.
+
+\section{Analysis}
+
+\subsection{How often do translations fail silently?}
+
+Table~\ref{tab:models} shows that silent errors are as serious a problem as visible ones. Across all models, 114 runs fail visibly and 99 fail silently. Above 1.5B, most outputs are accepted, but between 44\% and 67\% of the accepted ones are wrong. Size helps, though not steadily: Qwen2.5 7B gets more labels right than Ministral-3 8B.
+
+Accuracy is low in absolute terms. Always answering \emph{False} would score 22 out of 60, and only the 7B and 14B models beat that. The correct labels also need care, because 45 of the 87 are \emph{Uncertain}, the answer a broken translation tends to give by default. The large models score 35 or 36 when answering directly, but we cannot compare by difficulty level, since the levels are defined by their own mistakes.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Correct labels} & \multicolumn{2}{c}{Visible failures} & \multicolumn{2}{c}{Accepted by Prover9} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Model & easy & medium & hard & total & format & syntax & total & wrong \\
+\midrule
+Qwen2.5 1.5B    & 1  & 0  & 0 & 1  & 48 & 10 & 2  & 1 \\
+Ministral-3 3B  & 5  & 4  & 5 & 14 & 9  & 9  & 42 & 28 \\
+Qwen2.5 7B      & 10 & 11 & 3 & 24 & 1  & 16 & 43 & 19 \\
+Ministral-3 8B  & 10 & 8  & 3 & 21 & 3  & 7  & 50 & 29 \\
+Ministral-3 14B & 15 & 6  & 6 & 27 & 2  & 9  & 49 & 22 \\
+\bottomrule
+\end{tabular}
+\caption{Results on 60 problems per model (20 per difficulty level). ``Wrong'' counts silent errors.}
+\label{tab:models}
+\end{table}
+
+\paragraph{Kinds of error.} Comparing the wrong label with the gold label separates four cases. In the 94 wrong translations:
+\begin{itemize}\setlength{\itemsep}{0pt}
+  \item \textbf{Lost link} (70): the answer should be \emph{True} or \emph{False}, but we get \emph{Uncertain}. A step of the proof is broken.
+  \item \textbf{Contradiction} (15): the premises are inconsistent.
+  \item \textbf{Added information} (7): the answer should be \emph{Uncertain}, but the formulas prove more than the text says.
+  \item \textbf{Flip} (2): \emph{True} and \emph{False} are swapped.
+\end{itemize}
+Three quarters of silent errors are therefore lost links. This follows from how proofs work: a proof needs every step, so one mismatched predicate is enough to break it, while a wrong proof needs an error that happens to fit.
+
+\subsection{Do the checks find them?}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Check & Fires on wrong (of 94) & Fires on correct (of 75) & Precision & Lost links found (of 70) \\
+\midrule
+\chk{uz}           & 27 (29\%) & 14 (19\%) & 0.66 & 27\% \\
+\chk{missing}      & 13 (14\%) & 11 (15\%) & 0.54 & 11\% \\
+\chk{isolated}     & 88 (94\%) & 55 (73\%) & 0.62 & 93\% \\
+\chk{leak}         & 5 (5\%)   & 0 (0\%)   & 1.00 & 0\% \\
+\chk{inconsistent} & 15 (16\%) & 0 (0\%)   & 1.00 & 0\% \\
+\midrule
+any check              & 89 (95\%) & 57 (76\%) & 0.61 & 94\% \\
+\bottomrule
+\end{tabular}
+\caption{The checks on accepted translations, all models together. Flagging everything would give a precision of 0.56.}
+\label{tab:checkresults}
+\end{table}
+
+A useful check fires much more often on wrong translations than on correct ones. Table~\ref{tab:checkresults} shows that no check does this and also covers most errors.
+
+\paragraph{Reliable but narrow.} \chk{leak} and \chk{inconsistent} never fire on a correct label. Together they find 18 of the 94 errors (19\%) and no lost links. For \chk{inconsistent}, the perfect precision is true by construction, since an \emph{Inconsistent} label always counts as wrong. The check is still useful in practice, because it needs no gold label.
+
+\paragraph{Broad but noisy.} \chk{isolated} finds nearly all lost links, but it also fires on 73\% of correct translations. Many problems contain facts that the proof does not need, and their symbols occur once even in a perfect translation. Its precision (0.62) is barely above that of flagging everything (0.56).
+
+\paragraph{Weak.} \chk{uz} carries a small signal, and \chk{missing} none: it fires equally often on both groups.
+
+Precision here is a lower bound, because a correct label can hide wrong formulas, as the third example below shows.
+
+\subsection{Three examples}
+
+\paragraph{A lost link, detected.} Ministral-3 3B translates ``Alligators are not domesticated animals'' without mentioning alligators:
+\begin{verbatim}
+  all x (-domesticated_animal(x) -> -cow(x))        (model)
+  all x (alligator(x) -> -domesticated_animal(x))   (intended)
+\end{verbatim}
+The text implies that Ted, an alligator, is not a Brown Swiss cow. With the model's formula nothing follows from \texttt{alligator(ted)}, and the label is \emph{Uncertain} instead of \emph{False}. \chk{isolated} fires, because \texttt{alligator} now occurs only once.
+
+\paragraph{A reversed meaning, missed.} Ministral-3 8B translates ``Jane does not like any animals that bark'' as
+\begin{verbatim}
+  all x (-likes_animal(jane, x) | bark(x))
+\end{verbatim}
+This says that every animal Jane likes barks, which is the opposite. Every symbol is well connected and the premises are consistent, so no check fires. Only a comparison with the text could reveal this error.
+
+\paragraph{A right label for the wrong reason.} In one problem, Ministral-3 14B writes ``Vladimir does not hold Taiwanese citizenship'' as \texttt{-taiwanese\_citizen(vladimir)}. Since \texttt{vladimir} starts with v, Prover9 reads it as a variable: nobody is Taiwanese. Another premise says that everyone is either a US or a Taiwanese citizen, so everyone becomes a US citizen, and this completes the proof of a claim about Ekaterina. The label is \emph{True}, as expected. If we rename the constant to \texttt{c\_vladimir}, it becomes \emph{Uncertain}, which exposes another error in the translation.
+
+We applied this renaming to all 29 accepted translations with such a name. Only two labels changed, both on this problem, and both from correct to wrong. The repair makes the formulas more faithful, but the variable was rarely what decided the label.
+
+\subsection{Can the checks save calls to a larger model?}
+
+We also tried a cascade: keep the small model's answer, but use the larger model's instead when Prover9 rejects the small model's formulas or a check flags them.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Alone} & \multicolumn{2}{c}{All checks} & \multicolumn{2}{c}{Without \chk{isolated}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Small $\rightarrow$ large & small & large & correct & large calls & correct & large calls \\
+\midrule
+3B $\rightarrow$ 8B  & 14 & 21 & 21 & 55 & 21 & 36 \\
+3B $\rightarrow$ 14B & 14 & 27 & 26 & 55 & 23 & 36 \\
+8B $\rightarrow$ 14B & 21 & 27 & 26 & 53 & 26 & 25 \\
+\bottomrule
+\end{tabular}
+\caption{Cascades between Ministral-3 models: correct labels and problems sent to the large model, out of 60.}
+\label{tab:cascade}
+\end{table}
+
+With all checks, almost every problem goes to the larger model (Table~\ref{tab:cascade}). Without \chk{isolated}, the 8B~$\rightarrow$~14B cascade gets 26 labels right and sends only 25 problems to the 14B model, against 27 right for the 14B model alone. The checks contribute part of this gain: sending only the 10 outputs that Prover9 rejects already gives 24. The cascade does not save time, however. Counting both models, it takes about 42 minutes on our machine, against 40 for the 14B model alone. It would pay off only if the large model were much more expensive than the small one, for example behind a paid API.
+
+\section{Discussion and limitations}
+
+The results show where the symbolic side helps and where it stops. A prover can verify properties \emph{internal} to a set of formulas: syntax, consistency, and whether one premise already settles the question. Faithfulness is a relation between the formulas and the text, and the text is not formal. Our checks can only use indirect signs of it.
+
+The default answer makes this worse. A lost link leads to \emph{Uncertain}, so the system appears cautious when it has in fact failed. An \emph{Uncertain} from such a pipeline should not be read as ``the text does not say'' without further evidence.
+
+Several limits apply to our results:
+\begin{itemize}\setlength{\itemsep}{0pt}
+  \item The test set is small. Differences of one or two labels between systems mean little, and pooling five models on the same problems gives observations that are not independent.
+  \item We judge translations by their label, so wrong formulas with a correct label count as correct.
+  \item We use one prompt, one seed and models of at most 14B parameters. Larger models may make different errors.
+  \item We chose to drop \chk{isolated} from the cascade after seeing the results on the same problems, so that gain may be optimistic.
+\end{itemize}
+
+Two extensions seem promising. \chk{isolated} could be restricted to symbols that the proof should need, or could look for pairs of isolated symbols with similar names, which would target synonym splits directly. The checks could also be returned to the model as feedback, as syntax errors already are, so that the symbolic part helps to repair meaning as well as form.
+
+\section{Conclusion}
+
+More than half of the translations that Prover9 accepts in our experiments lead to a wrong answer, and three quarters of these errors are lost links that end in \emph{Uncertain}. Symbolic checks give certain but rare alarms (\chk{leak}, \chk{inconsistent}) or frequent but unreliable ones (\chk{isolated}). They work as a cheap first filter, but they do not replace a comparison with the original text. In this design the prover guarantees the reasoning, and the correctness of the answer still depends on the neural translation.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+
+\bibitem{brunello}
+A.~Brunello, C.~Curaba, L.~Geatti, M.~Mignani, A.~Montanari, N.~Saccomanno.
+Fixing FOLIO and MALLS: Verified annotations and an LLM-assisted framework to focus human relabeling.
+\emph{EMNLP}, 2026. arXiv:2606.02837.
+
+\bibitem{folio}
+S.~Han, H.~Schoelkopf, Y.~Zhao, et al.
+FOLIO: Natural language reasoning with first-order logic.
+\emph{EMNLP}, pp.~22017--22031, 2024.
+
+\bibitem{prover9}
+W.~McCune.
+Prover9 and Mace4.
+\url{https://www.cs.unm.edu/~mccune/prover9/}, 2005--2010.
+
+\bibitem{linc}
+T.~Olausson, A.~Gu, B.~Lipkin, C.~Zhang, A.~Solar-Lezama, J.~Tenenbaum, R.~Levy.
+LINC: A neurosymbolic approach for logical reasoning by combining language models with first-order logic provers.
+\emph{EMNLP}, pp.~5153--5176, 2023.
+
+\bibitem{logiclm}
+L.~Pan, A.~Albalak, X.~Wang, W.~Y.~Wang.
+Logic-LM: Empowering large language models with symbolic solvers for faithful logical reasoning.
+\emph{Findings of EMNLP}, pp.~3806--3824, 2023.
+
+\bibitem{proverqa}
+C.~Qi, R.~Ma, B.~Li, H.~Du, B.~Hui, J.~Wu, Y.~Laili, C.~He.
+Large language models meet symbolic provers for logical reasoning evaluation.
+\emph{ICLR}, 2025.
+
+\bibitem{clover}
+H.~Ryu, G.~Kim, H.~S.~Lee, E.~Yang.
+Divide and translate: Compositional first-order logic translation and verification for complex logical reasoning.
+\emph{ICLR}, 2025.
+
+\end{thebibliography}
+\end{document}
