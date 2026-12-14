@@ -1,0 +1,18 @@
+{
+ "id": "folio_483_145",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((can_register_to_vote_in_us(x) & us_citizenship(x)) -> can_participate_in_2024_us_presidential_election(x))",
+  "all x (us_citizenship(x) -> can_register_to_vote_in_us(x))",
+  "all x ((us_citizenship(x) | taiwanese_citizenship(x)) & -(us_citizenship(x) & taiwanese_citizenship(x)))",
+  "all x (russian_federation_official(x) -> -taiwanese_citizenship(x))",
+  "- taiwanese_citizenship(vladimir) & -manager_at_gazprom(vladimir)",
+  "(can_register_to_vote_in_us(ekaterina) | russian_federation_official(ekaterina))"
+ ],
+ "conclusion": "russian_federation_official(vladimir)",
+ "answer": "PREMISES\nall x ((can_register_to_vote_in_us(x) & us_citizenship(x)) -> can_participate_in_2024_us_presidential_election(x)).\nall x (us_citizenship(x) -> can_register_to_vote_in_us(x)).\nall x ((us_citizenship(x) | taiwanese_citizenship(x)) & -(us_citizenship(x) & taiwanese_citizenship(x))).\nall x (russian_federation_official(x) -> -taiwanese_citizenship(x)).\n- taiwanese_citizenship(vladimir) & -manager_at_gazprom(vladimir).\n(can_register_to_vote_in_us(ekaterina) | russian_federation_official(ekaterina)).\nCONCLUSION\nrussian_federation_official(vladimir).",
+ "requests": 1,
+ "seconds": 12.5
+}

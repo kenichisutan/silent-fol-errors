@@ -1,0 +1,18 @@
+{
+ "id": "folio_471_18",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (rabbit(x) & can_be_spotted_near_the_Campus(x) -> cute(x))",
+  "exists x (turtle(x) & can_be_spotted_near_the_Campus(x))",
+  "all x (can_be_spotted_near_the_Campus(x) -> (rabbit(x) | squirrel(x)))",
+  "all x (skittish(x) -> -calm(x))",
+  "all x (squirrel(x) & can_be_spotted_near_the_Campus(x) -> skittish(x))",
+  "can_be_spotted_near_the_Campus(rockie) & calm(rockie)"
+ ],
+ "conclusion": "-turtle(rockie)",
+ "answer": "PREMISES\nall x (rabbit(x) & can_be_spotted_near_the_Campus(x) -> cute(x)).\nexists x (turtle(x) & can_be_spotted_near_the_Campus(x)).\nall x (can_be_spotted_near_the_Campus(x) -> (rabbit(x) | squirrel(x))).\nall x (skittish(x) -> -calm(x)).\nall x (squirrel(x) & can_be_spotted_near_the_Campus(x) -> skittish(x)).\ncan_be_spotted_near_the_Campus(rockie) & calm(rockie).\nCONCLUSION\n-turtle(rockie).",
+ "requests": 2,
+ "seconds": 9.5
+}

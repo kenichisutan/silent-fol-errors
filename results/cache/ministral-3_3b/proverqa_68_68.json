@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_68_68",
+ "model": "ministral-3:3b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (dallas(x) -> -recognizes(x))",
+  "all x (noel(x) -> -recognizes(x))",
+  "all x (noel(x) -> ((durability(x) | impermanence(x)) & -(durability(x) & impermanence(x))))",
+  "all x (noel(x) -> ((impermanence(x) -> ((timeless_masterpieces(x) | moments_beauty(x))) & -(timeless_masterpieces(x) & moments_beauty(x)))))",
+  "noel(noel) & high_standards(noel) & dedicates(noel)",
+  "all x ((excellence(x) -> ((passionate_artist(x) | recognizes(x))) & -(passionate_artist(x) & recognizes(x))))",
+  "all x ((perfection(x) | moments_beauty(x)) & -(perfection(x) & moments_beauty(x)))",
+  "all x ((passionate_artist(x) -> (perfection(x) & high_standards(x))))",
+  "all x ((noel(x) -> (perfection(x) | moments_beauty(x))))",
+  "all x ((excellence(x) -> ((passionate_artist(x) | recognizes(x))) & -(passionate_artist(x) & recognizes(x))))",
+  "all x ((innovates(x) | perfects(x)) -> excellence(x))",
+  "all x (kaitlyn(x) -> -durability(x))",
+  "all x ((high_goals(x) | dedicates(x)) -> excellence(x))",
+  "all x (noel(x) -> -durability(x))",
+  "all x ((heart_into(x) | creativity(x)) -> passionate_artist(x))",
+  "high_standards(noel)",
+  "dedicates(kaitlyn)",
+  "high_standards(kaitlyn)",
+  "impermanence(noel)",
+  "exists x (noel(x) & innovates(x))"
+ ],
+ "conclusion": "timeless_masterpieces(noel)",
+ "answer": "PREMISES\nall x (dallas(x) -> -recognizes(x)).\nall x (noel(x) -> -recognizes(x)).\nall x (noel(x) -> ((durability(x) | impermanence(x)) & -(durability(x) & impermanence(x)))).\nall x (noel(x) -> ((impermanence(x) -> ((timeless_masterpieces(x) | moments_beauty(x))) & -(timeless_masterpieces(x) & moments_beauty(x))))).\nnoel(noel) & high_standards(noel) & dedicates(noel).\nall x ((excellence(x) -> ((passionate_artist(x) | recognizes(x))) & -(passionate_artist(x) & recognizes(x)))).\nall x ((perfection(x) | moments_beauty(x)) & -(perfection(x) & moments_beauty(x))).\nall x ((passionate_artist(x) -> (perfection(x) & high_standards(x)))).\nall x ((noel(x) -> (perfection(x) | moments_beauty(x)))).\nall x ((excellence(x) -> ((passionate_artist(x) | recognizes(x))) & -(passionate_artist(x) & recognizes(x)))).\nall x ((innovates(x) | perfects(x)) -> excellence(x)).\nall x (kaitlyn(x) -> -durability(x)).\nall x ((high_goals(x) | dedicates(x)) -> excellence(x)).\nall x (noel(x) -> -durability(x)).\nall x ((heart_into(x) | creativity(x)) -> passionate_artist(x)).\nhigh_standards(noel).\ndedicates(kaitlyn).\nhigh_standards(kaitlyn).\nimpermanence(noel).\nexists x (noel(x) & innovates(x)).\nCONCLUSION\ntimeless_masterpieces(noel).",
+ "requests": 4,
+ "seconds": 27.9
+}

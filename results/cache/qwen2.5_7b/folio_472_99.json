@@ -1,0 +1,18 @@
+{
+ "id": "folio_472_99",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (animal(x) -> (invertebrate(x) | vertebrate(x)))",
+  "all x (backbone(x) -> reproduces_by_mate(x))",
+  "all x (vertebrate(x) -> backbone(x))",
+  "all x (bees(x) -> -reproduces_by_mate(x))",
+  "all x (queen_bee(x) -> bee(x))",
+  "bee(harry)"
+ ],
+ "conclusion": "queen_bee(harry)",
+ "answer": "PREMISES\nall x (animal(x) -> (invertebrate(x) | vertebrate(x))).\nall x (backbone(x) -> reproduces_by_mate(x)).\nall x (vertebrate(x) -> backbone(x)).\nall x (bees(x) -> -reproduces_by_mate(x)).\nall x (queen_bee(x) -> bee(x)).\nbee(harry).\nCONCLUSION\nqueen_bee(harry).",
+ "requests": 1,
+ "seconds": 3.4
+}

@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_155_155",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "fights_against_injustice(isabella)",
+  "truth_teller(hugo)",
+  "all x (takes_stand(x) -> (protected_from_rep_damage(x) & gains_respect(x)))",
+  "fights_against_injustice(liliana)",
+  "all x (tells_truth(isabella) -> (found_not_guilty(isabella) & justice_served))",
+  "all x ((found_not_guilty(isabella) -> ((protected_from_rep_damage(isabella) | financially_compensated(isabella)) & -(protected_from_rep_damage(isabella) & financially_compensated(isabella)))))",
+  "files_lawsuit(hugo)",
+  "tells_truth(isabella)",
+  "all x ((files_lawsuit(isabella) -> ((clears_name(isabella) | restores_honor(isabella)) & -(clears_name(isabella) & restores_honor(isabella)))))",
+  "stands_up_for_self(bryan)",
+  "files_lawsuit(isabella)",
+  "all x ((found_not_guilty(liliana) -> ((protected_from_rep_damage(liliana) | financially_compensated(liliana)) & -(protected_from_rep_damage(liliana) & financially_compensated(liliana)))))",
+  "all x ((presents_evidence(x) | disproves_allegations(x)) -> clears_name(x))",
+  "all x ((stands_up_for_self(x) & fights_against_injustice(x)) -> restores_honor(x))",
+  "stands_up_for_self(isabella)",
+  "all x ((files_lawsuit(bryan) -> ((clears_name(bryan) | restores_honor(bryan)) & -(clears_name(bryan) & restores_honor(bryan)))))",
+  "all x (reports_crime(isabella) -> justice_served)",
+  "all x ((clears_name(x) -> -protected_from_rep_damage(x)) | (protected_from_rep_damage(x) -> -clears_name(x)))",
+  "exposes_evidence(hugo)",
+  "all x ((takes_legal_action(isabella) -> ((restores_honor(isabella) | regains_trust(isabella)) & -(restores_honor(isabella) & regains_trust(isabella)))))"
+ ],
+ "conclusion": "financially_compensated(isabella)",
+ "answer": "PREMISES\nfights_against_injustice(isabella).\ntruth_teller(hugo).\nall x (takes_stand(x) -> (protected_from_rep_damage(x) & gains_respect(x))).\nfights_against_injustice(liliana).\nall x (tells_truth(isabella) -> (found_not_guilty(isabella) & justice_served)).\nall x ((found_not_guilty(isabella) -> ((protected_from_rep_damage(isabella) | financially_compensated(isabella)) & -(protected_from_rep_damage(isabella) & financially_compensated(isabella))))).\nfiles_lawsuit(hugo).\ntells_truth(isabella).\nall x ((files_lawsuit(isabella) -> ((clears_name(isabella) | restores_honor(isabella)) & -(clears_name(isabella) & restores_honor(isabella))))).\nstands_up_for_self(bryan).\nfiles_lawsuit(isabella).\nall x ((found_not_guilty(liliana) -> ((protected_from_rep_damage(liliana) | financially_compensated(liliana)) & -(protected_from_rep_damage(liliana) & financially_compensated(liliana))))).\nall x ((presents_evidence(x) | disproves_allegations(x)) -> clears_name(x)).\nall x ((stands_up_for_self(x) & fights_against_injustice(x)) -> restores_honor(x)).\nstands_up_for_self(isabella).\nall x ((files_lawsuit(bryan) -> ((clears_name(bryan) | restores_honor(bryan)) & -(clears_name(bryan) & restores_honor(bryan))))).\nall x (reports_crime(isabella) -> justice_served).\nall x ((clears_name(x) -> -protected_from_rep_damage(x)) | (protected_from_rep_damage(x) -> -clears_name(x))).\nexposes_evidence(hugo).\nall x ((takes_legal_action(isabella) -> ((restores_honor(isabella) | regains_trust(isabella)) & -(restores_honor(isabella) & regains_trust(isabella))))).\n\nCONCLUSION\nfinancially_compensated(isabella).",
+ "requests": 2,
+ "seconds": 44.8
+}

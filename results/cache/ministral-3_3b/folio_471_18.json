@@ -1,0 +1,18 @@
+{
+ "id": "folio_471_18",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((near_campus(x) & rabbit(x)) -> cute(x))",
+  "exists x (near_campus(x) & turtle(x))",
+  "all x (near_campus(x) -> (rabbit(x) | squirrel(x)))",
+  "all x (skittish(x) -> -calm(x))",
+  "all x (near_campus(x) & squirrel(x) -> skittish(x))",
+  "near_campus(rockie) & calm(rockie)"
+ ],
+ "conclusion": "-plant(rockie)",
+ "answer": "PREMISES\nall x ((near_campus(x) & rabbit(x)) -> cute(x)).\nexists x (near_campus(x) & turtle(x)).\nall x (near_campus(x) -> (rabbit(x) | squirrel(x))).\nall x (skittish(x) -> -calm(x)).\nall x (near_campus(x) & squirrel(x) -> skittish(x)).\nnear_campus(rockie) & calm(rockie).\nCONCLUSION\n-plant(rockie)",
+ "requests": 1,
+ "seconds": 2.3
+}

@@ -1,0 +1,24 @@
+{
+ "id": "folio_166_95",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "exists x (managed_building(x) & allows_pets(x))",
+  "all x (managed_building(x) -> requires_deposit(x))",
+  "all x (managed_building(x) -> (deposit(x) = monthly_rent(x) | deposit(x) > monthly_rent(x)))",
+  "pet(fluffy)",
+  "cat(fluffy)",
+  "managed_building(the_olive_garden)",
+  "monthly_rent(the_olive_garden) = 2000",
+  "2000 > 1500",
+  "all x (managed_building(x) & pet(y) & allows_pets(x) -> can_move_in_with_pet(x, y))",
+  "all x (pet(y) & allows_pets(x) -> can_move_in_with_pet(x, y))",
+  "all x (can_move_in_with_pet(x, y) -> (allows_pets(x) & (deposit(x) <= 1500)))",
+  "all x (managed_building(x) & allows_pets(x) -> can_move_in_with_pet(x, fluffy))"
+ ],
+ "conclusion": "deposit(the_olive_garden) = 2000 | deposit(the_olive_garden) > 2000",
+ "answer": "PREMISES\nexists x (managed_building(x) & allows_pets(x)).\nall x (managed_building(x) -> requires_deposit(x)).\nall x (managed_building(x) -> (deposit(x) = monthly_rent(x) | deposit(x) > monthly_rent(x))).\npet(fluffy).\ncat(fluffy).\nmanaged_building(the_olive_garden).\nmonthly_rent(the_olive_garden) = 2000.\n2000 > 1500.\nall x (managed_building(x) & pet(y) & allows_pets(x) -> can_move_in_with_pet(x, y)).\nall x (pet(y) & allows_pets(x) -> can_move_in_with_pet(x, y)).\nall x (can_move_in_with_pet(x, y) -> (allows_pets(x) & (deposit(x) <= 1500))).\nall x (managed_building(x) & allows_pets(x) -> can_move_in_with_pet(x, fluffy)).\nCONCLUSION\ndeposit(the_olive_garden) = 2000 | deposit(the_olive_garden) > 2000.",
+ "requests": 1,
+ "seconds": 8.7
+}

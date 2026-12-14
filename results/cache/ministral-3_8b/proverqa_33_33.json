@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_33_33",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((passionate(rio) -> ((successful(rio) | inspirational(rio)) & -(successful(rio) & inspirational(rio)))))",
+  "all x ((fruit_farmer(mara) -> ((down_to_earth(mara) | visionary(mara)) & -(down_to_earth(mara) & visionary(mara)))))",
+  "((down_to_earth(rio) | inspirational(rio)) & -(down_to_earth(rio) & inspirational(rio)))",
+  "((common_sense(rio) | visionary(rio)))",
+  "enjoys_socializing(rio)",
+  "all x ((passionate(mara) -> ((successful(mara) | inspirational(mara)) & -(successful(mara) & inspirational(mara)))))",
+  "-risktaker(ayleen)",
+  "((practical_thinker(rio) | risktaker(rio)) & -(practical_thinker(rio) & risktaker(rio)))",
+  "((practical_thinker(rio) | visionary(rio)) & -(practical_thinker(rio) & visionary(rio)))",
+  "fruit_farmer(rio)",
+  "((practical_thinker(mara) | visionary(mara)) & -(practical_thinker(mara) & visionary(mara)))",
+  "public_figure(rio)",
+  "all x ((follows_dreams(x) & helps_others(x)) -> inspirational(x))",
+  "((down_to_earth(kobe) | inspirational(kobe)) & -(down_to_earth(kobe) & inspirational(kobe)))",
+  "(passionate(rio) | determined(rio))",
+  "all x ((fruit_farmer(rio) -> ((down_to_earth(rio) | visionary(rio)) & -(down_to_earth(rio) & visionary(rio)))))",
+  "fruit_farmer(mara)",
+  "((values_privacy(rio) | passionate_rare_fruits(rio)) & -(values_privacy(rio) & passionate_rare_fruits(rio)))",
+  "all x ((public_figure(mara) -> ((enjoys_socializing(mara) | values_privacy(mara)) & -(enjoys_socializing(mara) & values_privacy(mara)))))",
+  "enjoys_socializing(ayleen)",
+  "all x ((public_figure(rio) -> ((enjoys_socializing(rio) | values_privacy(rio)) & -(enjoys_socializing(rio) & values_privacy(rio)))))"
+ ],
+ "conclusion": "successful(rio)",
+ "answer": "PREMISES\nall x ((passionate(rio) -> ((successful(rio) | inspirational(rio)) & -(successful(rio) & inspirational(rio))))).\nall x ((fruit_farmer(mara) -> ((down_to_earth(mara) | visionary(mara)) & -(down_to_earth(mara) & visionary(mara))))).\n((down_to_earth(rio) | inspirational(rio)) & -(down_to_earth(rio) & inspirational(rio))).\n((common_sense(rio) | visionary(rio))).\nenjoys_socializing(rio).\nall x ((passionate(mara) -> ((successful(mara) | inspirational(mara)) & -(successful(mara) & inspirational(mara))))).\n-risktaker(ayleen).\n((practical_thinker(rio) | risktaker(rio)) & -(practical_thinker(rio) & risktaker(rio))).\n((practical_thinker(rio) | visionary(rio)) & -(practical_thinker(rio) & visionary(rio))).\nfruit_farmer(rio).\n((practical_thinker(mara) | visionary(mara)) & -(practical_thinker(mara) & visionary(mara))).\npublic_figure(rio).\nall x ((follows_dreams(x) & helps_others(x)) -> inspirational(x)).\n((down_to_earth(kobe) | inspirational(kobe)) & -(down_to_earth(kobe) & inspirational(kobe))).\n(passionate(rio) | determined(rio)).\nall x ((fruit_farmer(rio) -> ((down_to_earth(rio) | visionary(rio)) & -(down_to_earth(rio) & visionary(rio))))).\nfruit_farmer(mara).\n((values_privacy(rio) | passionate_rare_fruits(rio)) & -(values_privacy(rio) & passionate_rare_fruits(rio))).\nall x ((public_figure(mara) -> ((enjoys_socializing(mara) | values_privacy(mara)) & -(enjoys_socializing(mara) & values_privacy(mara))))).\nenjoys_socializing(ayleen).\nall x ((public_figure(rio) -> ((enjoys_socializing(rio) | values_privacy(rio)) & -(enjoys_socializing(rio) & values_privacy(rio))))).\n\nCONCLUSION\nsuccessful(rio).",
+ "requests": 1,
+ "seconds": 23.1
+}

@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_135_135",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (person(x, rebekah) -> ((dedicated_researcher(x) | pursues_independent_projects(x)) & -(dedicated_researcher(x) & pursues_independent_projects(x))))",
+  "all x ((well_funded_entomologist(x) & person(x, rebekah)) -> ((has_mentor(x) | makes_breakthroughs(x)) & -(has_mentor(x) & makes_breakthroughs(x))))",
+  "specializes_in(rebekah, bees)",
+  "all x ((successful(x) | has_experience(x)) & person(x, rebekah) -> makes_breakthroughs(x))",
+  "curious(rebekah) -> (solve_complex_problems(rebekah) & pursues_independent_projects(rebekah))",
+  "all x (innovative_entomologist(x) -> (explores_remote_areas(x) | develops_new_theories(x)))",
+  "person(x, rebekah) & -explores_remote_areas(x)",
+  "all x ((investigates_ecosystems(x) | pursues_independent_projects(x)) & -(investigates_ecosystems(x) & pursues_independent_projects(x)) & person(x, rebekah) -> innovative_entomologist(x))",
+  "specializes_in(rebekah, wasps)",
+  "all x ((makes_breakthroughs(x) | publishes_papers(x)) & -(makes_breakthroughs(x) & publishes_papers(x)) & person(x, rebekah) -> advances_field(x))",
+  "all x (advances_field(x) & entomologist(rebekah) -> (dedicated_researcher(x) & inspires_others(x)))",
+  "person(x, rebekah) & -publishes_papers(x)",
+  "investigates_ecosystems(rebekah)",
+  "all x ((collects_rare_samples(x) | discovers_new_species(x)) & entomologist(rebekah) -> successful(x))",
+  "collaborates_with_colleagues(rebekah)",
+  "all x (studies_moths(x) & person(x, rebekah) -> ((specializes_in(x, bees) | specializes_in(x, wasps)) & -(specializes_in(x, bees) & specializes_in(x, wasps))))",
+  "all x ((classifies_insects(x) | analyzes_wing_patterns(x)) & -(classifies_insects(x) & analyzes_wing_patterns(x)) & person(x, rebekah) -> studies_moths(x))",
+  "person(x, rebekah) & -develops_new_theories(x)",
+  "all x (entomologist(x) -> (inspires_others(x) | collaborates_with_colleagues(x)))",
+  "all x (examines_nocturnal_behaviors(x) & analyzes_camouflage_techniques(x) & entomologist(x) -> innovative_entomologist(x))",
+  "all x ((studies_butterflies(x) | studies_moths(x)) & -(studies_butterflies(x) & studies_moths(x)) & person(x, rebekah) -> successful(x))"
+ ],
+ "conclusion": "-studies_butterflies(rebekah)",
+ "answer": "PREMISES\nall x (person(x, rebekah) -> ((dedicated_researcher(x) | pursues_independent_projects(x)) & -(dedicated_researcher(x) & pursues_independent_projects(x)))).\nall x ((well_funded_entomologist(x) & person(x, rebekah)) -> ((has_mentor(x) | makes_breakthroughs(x)) & -(has_mentor(x) & makes_breakthroughs(x)))).\nspecializes_in(rebekah, bees).\nall x ((successful(x) | has_experience(x)) & person(x, rebekah) -> makes_breakthroughs(x)).\ncurious(rebekah) -> (solve_complex_problems(rebekah) & pursues_independent_projects(rebekah)).\nall x (innovative_entomologist(x) -> (explores_remote_areas(x) | develops_new_theories(x))).\nperson(x, rebekah) & -explores_remote_areas(x).\nall x ((investigates_ecosystems(x) | pursues_independent_projects(x)) & -(investigates_ecosystems(x) & pursues_independent_projects(x)) & person(x, rebekah) -> innovative_entomologist(x)).\nspecializes_in(rebekah, wasps).\nall x ((makes_breakthroughs(x) | publishes_papers(x)) & -(makes_breakthroughs(x) & publishes_papers(x)) & person(x, rebekah) -> advances_field(x)).\nall x (advances_field(x) & entomologist(rebekah) -> (dedicated_researcher(x) & inspires_others(x))).\nperson(x, rebekah) & -publishes_papers(x).\ninvestigates_ecosystems(rebekah).\nall x ((collects_rare_samples(x) | discovers_new_species(x)) & entomologist(rebekah) -> successful(x)).\ncollaborates_with_colleagues(rebekah).\nall x (studies_moths(x) & person(x, rebekah) -> ((specializes_in(x, bees) | specializes_in(x, wasps)) & -(specializes_in(x, bees) & specializes_in(x, wasps)))).\nall x ((classifies_insects(x) | analyzes_wing_patterns(x)) & -(classifies_insects(x) & analyzes_wing_patterns(x)) & person(x, rebekah) -> studies_moths(x)).\nperson(x, rebekah) & -develops_new_theories(x).\nall x (entomologist(x) -> (inspires_others(x) | collaborates_with_colleagues(x))).\nall x (examines_nocturnal_behaviors(x) & analyzes_camouflage_techniques(x) & entomologist(x) -> innovative_entomologist(x)).\nall x ((studies_butterflies(x) | studies_moths(x)) & -(studies_butterflies(x) & studies_moths(x)) & person(x, rebekah) -> successful(x)).\n\nCONCLUSION\n-studies_butterflies(rebekah).",
+ "requests": 3,
+ "seconds": 147.0
+}

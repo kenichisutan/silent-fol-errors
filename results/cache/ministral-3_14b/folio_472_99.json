@@ -1,0 +1,18 @@
+{
+ "id": "folio_472_99",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (animal(x) -> ((invertebrate(x) | vertebrate(x)) & -(invertebrate(x) & vertebrate(x))))",
+  "all x ((has_backbone(x) & animal(x)) -> reproduces_by_male_and_female(x))",
+  "all x (vertebrate(x) -> has_backbone(x))",
+  "all x (bee(x) -> -reproduces_by_male_and_female(x))",
+  "all x (queen_bee(x) -> bee(x))",
+  "bee(harry)"
+ ],
+ "conclusion": "queen_bee(harry)",
+ "answer": "PREMISES\nall x (animal(x) -> ((invertebrate(x) | vertebrate(x)) & -(invertebrate(x) & vertebrate(x)))).\nall x ((has_backbone(x) & animal(x)) -> reproduces_by_male_and_female(x)).\nall x (vertebrate(x) -> has_backbone(x)).\nall x (bee(x) -> -reproduces_by_male_and_female(x)).\nall x (queen_bee(x) -> bee(x)).\nbee(harry).\nCONCLUSION\nqueen_bee(harry).",
+ "requests": 1,
+ "seconds": 7.7
+}

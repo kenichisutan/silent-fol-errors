@@ -1,0 +1,18 @@
+{
+ "id": "folio_380_1",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((club_member(x) & performs_talent_shows_often(x)) -> (attends_events(x) & engaged_with_events(x)))",
+  "all x (club_member(x) -> ((performs_talent_shows_often(x) | (inactive(x) & disinterested(x))) & -(performs_talent_shows_often(x) & inactive(x) & disinterested(x))))",
+  "all x ((club_member(x) & chaperones_dances(x)) -> -attends_school(x))",
+  "all x ((inactive(x) & disinterested(x)) -> chaperones_dances(x))",
+  "all x ((young_child(x) | teenager(x)) & wishes_academic_opportunities(x) & club_member(x) -> attends_school(x))",
+  "club_member(bonnie) & ((attends_events(bonnie) & engaged_with_events(bonnie) & attends_school(bonnie)) | -(attends_events(bonnie) & engaged_with_events(bonnie)) & -attends_school(bonnie))"
+ ],
+ "conclusion": "performs_talent_shows_often(bonnie)",
+ "answer": "PREMISES\nall x ((club_member(x) & performs_talent_shows_often(x)) -> (attends_events(x) & engaged_with_events(x))).\nall x (club_member(x) -> ((performs_talent_shows_often(x) | (inactive(x) & disinterested(x))) & -(performs_talent_shows_often(x) & inactive(x) & disinterested(x)))).\nall x ((club_member(x) & chaperones_dances(x)) -> -attends_school(x)).\nall x ((inactive(x) & disinterested(x)) -> chaperones_dances(x)).\nall x ((young_child(x) | teenager(x)) & wishes_academic_opportunities(x) & club_member(x) -> attends_school(x)).\nclub_member(bonnie) & ((attends_events(bonnie) & engaged_with_events(bonnie) & attends_school(bonnie)) | -(attends_events(bonnie) & engaged_with_events(bonnie)) & -attends_school(bonnie)).\n\nCONCLUSION\nperforms_talent_shows_often(bonnie).",
+ "requests": 1,
+ "seconds": 10.3
+}

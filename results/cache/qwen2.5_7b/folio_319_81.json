@@ -1,0 +1,17 @@
+{
+ "id": "folio_319_81",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (-baked_sweets(x) | -spicy(x))",
+  "all x (cupcake(x) -> baked_sweets(x))",
+  "all x (mala_hotpot(x) -> spicy(x))",
+  "all x (product_baked_by_melissa(x) -> cupcake(x))",
+  "exists x (dried_thai_chilies(x) & (spicy(x) | mala_hotpot(x) | -baked_sweets(x)))"
+ ],
+ "conclusion": "exists x (dried_thai_chilies(x) & mala_hotpot(x))",
+ "answer": "PREMISES\nall x (-baked_sweets(x) | -spicy(x)).\nall x (cupcake(x) -> baked_sweets(x)).\nall x (mala_hotpot(x) -> spicy(x)).\nall x (product_baked_by_melissa(x) -> cupcake(x)).\nexists x (dried_thai_chilies(x) & (spicy(x) | mala_hotpot(x) | -baked_sweets(x))).\nCONCLUSION\nexists x (dried_thai_chilies(x) & mala_hotpot(x)).",
+ "requests": 1,
+ "seconds": 4.3
+}

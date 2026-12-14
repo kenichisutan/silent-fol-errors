@@ -1,0 +1,31 @@
+{
+ "id": "proverqa_25_25",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((inspired(x) -> ((thinks_outside_box(x) | values_creativity(x)) & -(thinks_outside_box(x) & values_creativity(x)))))",
+  "all x ((expresses_emotions(x) & values_creativity(x)) -> artistic(x))",
+  "-performs_well(edith)",
+  "expresses_emotions(edith)",
+  "all x ((taps_into_emotions(x) -> ((understands_human_experience(x) | values_creativity(x)) & -(understands_human_experience(x) & values_creativity(x)))))",
+  "all x ((taps_into_emotions(x) -> ((artistic(x) | understands_human_experience(x)) & -(artistic(x) & understands_human_experience(x)))))",
+  "all x ((takes_risks(x) & thinks_outside_box(x)) -> achieves_success(x))",
+  "((inspired(edith) | pursues_passions(edith)) & -(inspired(edith) & pursues_passions(edith)))",
+  "-performs_well(emanuel)",
+  "-feels_fulfilled(edith)",
+  "-feels_fulfilled(cheyenne)",
+  "all x (((performs_well(x) | achieves_success(x)) & -(performs_well(x) & achieves_success(x))) -> feels_fulfilled(x))",
+  "-performs_well(kartier)",
+  "-taps_into_emotions(cheyenne)",
+  "takes_risks(edith)",
+  "takes_risks(cheyenne)",
+  "-pursues_passions(edith)",
+  "expresses_emotions(emanuel)",
+  "all x ((feels_fulfilled(x) -> -creates_meaningful_art(x)))"
+ ],
+ "conclusion": "-creates_meaningful_art(edith)",
+ "answer": "PREMISES\nall x ((inspired(x) -> ((thinks_outside_box(x) | values_creativity(x)) & -(thinks_outside_box(x) & values_creativity(x))))).\nall x ((expresses_emotions(x) & values_creativity(x)) -> artistic(x)).\n-performs_well(edith).\nexpresses_emotions(edith).\nall x ((taps_into_emotions(x) -> ((understands_human_experience(x) | values_creativity(x)) & -(understands_human_experience(x) & values_creativity(x))))).\nall x ((taps_into_emotions(x) -> ((artistic(x) | understands_human_experience(x)) & -(artistic(x) & understands_human_experience(x))))).\nall x ((takes_risks(x) & thinks_outside_box(x)) -> achieves_success(x)).\n((inspired(edith) | pursues_passions(edith)) & -(inspired(edith) & pursues_passions(edith))).\n-performs_well(emanuel).\n-feels_fulfilled(edith).\n-feels_fulfilled(cheyenne).\nall x (((performs_well(x) | achieves_success(x)) & -(performs_well(x) & achieves_success(x))) -> feels_fulfilled(x)).\n-performs_well(kartier).\n-taps_into_emotions(cheyenne).\ntakes_risks(edith).\ntakes_risks(cheyenne).\n-pursues_passions(edith).\nexpresses_emotions(emanuel).\nall x ((feels_fulfilled(x) -> -creates_meaningful_art(x))).\n\nCONCLUSION\n-creates_meaningful_art(edith).",
+ "requests": 2,
+ "seconds": 32.7
+}

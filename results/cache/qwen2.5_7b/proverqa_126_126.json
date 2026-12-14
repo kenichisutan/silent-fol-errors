@@ -1,0 +1,23 @@
+{
+ "id": "proverqa_126_126",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "-cruz_evaluates_options",
+  "all x ((x_leadership(x) -> ((x_wise_decisions(x) | x_empathy(x)) & -(x_wise_decisions(x) & x_empathy(x)))))",
+  "all x (((x_analyzes_situations(x) | x_considers_alternatives(x)) & -(x_analyzes_situations(x) & x_considers_alternatives(x))) -> x_wise_decisions(x))",
+  "x_leadership(cruz)",
+  "all x ((x_good_judgment(x) -> x_wise_decisions(x)))",
+  "all x ((x_seeks_counsel(x) -> (x_evaluates_options(x) | x_good_judgment(x) | -x_good_judgment(x) & x_evaluates_options(x))))",
+  "-cruz_rules_wisely",
+  "all x ((x_leadership(x) -> ((x_wise_decisions(x) | x_empathy(x)) & -(x_wise_decisions(x) & x_empathy(x)))))",
+  "cruz_seeks_counsel",
+  "-adriana_evaluates_options",
+  "all x ((x_considers_others(x) | x_understands_feelings(x)) -> x_empathy(x))"
+ ],
+ "conclusion": "(all x (x_just_ruler(x) -> ((x_prosperity(x) | x_unity(x)) & -(x_prosperity(x) & x_unity(x)))) & cruz_just_ruler(cruz)) -> ((cruz_just_ruler(cruz) -> (x_prosperity(cruz) | x_unity(cruz))) & -(x_prosperity(cruz) & x_unity(cruz)))",
+ "answer": "PREMISES\n-cruz_evaluates_options.\nall x ((x_leadership(x) -> ((x_wise_decisions(x) | x_empathy(x)) & -(x_wise_decisions(x) & x_empathy(x))))).\nall x (((x_analyzes_situations(x) | x_considers_alternatives(x)) & -(x_analyzes_situations(x) & x_considers_alternatives(x))) -> x_wise_decisions(x)).\nx_leadership(cruz).\nall x ((x_good_judgment(x) -> x_wise_decisions(x))).\nall x ((x_seeks_counsel(x) -> (x_evaluates_options(x) | x_good_judgment(x) | -x_good_judgment(x) & x_evaluates_options(x)))).\n-cruz_rules_wisely.\nall x ((x_leadership(x) -> ((x_wise_decisions(x) | x_empathy(x)) & -(x_wise_decisions(x) & x_empathy(x))))).\ncruz_seeks_counsel.\n-adriana_evaluates_options.\nall x ((x_considers_others(x) | x_understands_feelings(x)) -> x_empathy(x)).\nCONCLUSION\n(all x (x_just_ruler(x) -> ((x_prosperity(x) | x_unity(x)) & -(x_prosperity(x) & x_unity(x)))) & cruz_just_ruler(cruz)) -> ((cruz_just_ruler(cruz) -> (x_prosperity(cruz) | x_unity(cruz))) & -(x_prosperity(cruz) & x_unity(cruz))).",
+ "requests": 1,
+ "seconds": 12.6
+}

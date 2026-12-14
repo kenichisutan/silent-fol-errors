@@ -1,0 +1,21 @@
+{
+ "id": "folio_435_159",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (student(x) -> (works_in_library(x) -> -from_computer_science_department(x)))",
+  "all x ((part_time_job(x) & works_in_library(x)) -> works_in_library(x))",
+  "all x (from_computer_science_department(x) -> (taking_database_course(x) -> -from_computer_science_department(x)))",
+  "all x (taking_class(x) -> (Professor_David(x) -> taking_database_course(x)))",
+  "all x (works_in_lab(x) -> (taking_class(x) -> works_in_lab(x)))",
+  "works_in_library(james)",
+  "not(works_in_library(james))",
+  "not(part_time_job(james))",
+  "not(taking_database_course(james))"
+ ],
+ "conclusion": "exists x (taking_database_course(x) & (works_in_library(x) | part_time_job(x)))",
+ "answer": "PREMISES\nall x (student(x) -> (works_in_library(x) -> -from_computer_science_department(x))).\nall x ((part_time_job(x) & works_in_library(x)) -> works_in_library(x)).\nall x (from_computer_science_department(x) -> (taking_database_course(x) -> -from_computer_science_department(x))).\nall x (taking_class(x) -> (Professor_David(x) -> taking_database_course(x))).\nall x (works_in_lab(x) -> (taking_class(x) -> works_in_lab(x))).\nworks_in_library(james).\nnot(works_in_library(james)).\nnot(part_time_job(james)).\nnot(taking_database_course(james)).\nCONCLUSION\nexists x (taking_database_course(x) & (works_in_library(x) | part_time_job(x))).",
+ "requests": 4,
+ "seconds": 5.3
+}

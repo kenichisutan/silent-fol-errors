@@ -1,0 +1,18 @@
+{
+ "id": "folio_318_166",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "exists x (show(x) & airs_at(x, monday, 8pm) & gives_roses(x))",
+  "all x ((gives_roses(x) & show(x)) -> bachelor_episode(x))",
+  "all x (bachelor_episode(x) -> portrays_real_people(x))",
+  "all x (portrays_real_people(x) -> reality_tv(x))",
+  "show(breaking_bad)",
+  "-reality_tv(breaking_bad)"
+ ],
+ "conclusion": "(gives_roses(breaking_bad) -> airs_at(breaking_bad, monday, 8pm))",
+ "answer": "PREMISES\nexists x (show(x) & airs_at(x, monday, 8pm) & gives_roses(x)).\nall x ((gives_roses(x) & show(x)) -> bachelor_episode(x)).\nall x (bachelor_episode(x) -> portrays_real_people(x)).\nall x (portrays_real_people(x) -> reality_tv(x)).\nshow(breaking_bad).\n-reality_tv(breaking_bad).\nCONCLUSION\n(gives_roses(breaking_bad) -> airs_at(breaking_bad, monday, 8pm)).",
+ "requests": 1,
+ "seconds": 8.6
+}

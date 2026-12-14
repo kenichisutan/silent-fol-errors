@@ -1,0 +1,11 @@
+{
+ "id": "folio_330_131",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (make_wedding_plans(x) -> (is_engaged(x) | are_inviting(x))).\nall x ((invite_to_ceremony(x) & are_inviting(x)) -> make_wedding_plans(x)).\nall x (has_attended_ceremony(x) -> invite_to_ceremony(x)).\nsome x (has_attended_ceremony(x) & larger_family(x)).\nall x ((has_larger_family(x) -> (has_attended_ceremony(x) | invite_to_ceremony(x)))).\nall x ((is_engaged(x) -> -invite_to_ceremony(x))).\nall x ((has_larger_family(x) -> (has_attended_ceremony(x) | invite_to_ceremony(x)))).\njohn_is_engaged().\njohn_has_larger_family().\nCONCLUSION\nall x (larger_family(x) -> -invite_to_ceremony(x)).",
+ "requests": 1,
+ "seconds": 2.2
+}

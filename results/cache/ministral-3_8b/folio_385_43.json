@@ -1,0 +1,19 @@
+{
+ "id": "folio_385_43",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((ranked_high_wta(x) -> active_major_tennis_player(x)))",
+  "all x ((lost_to_swiatek_2022(x) -> ranked_high_wta(x)))",
+  "all x (female_tennis_player_2022(x) -> lost_to_swiatek_2022(x))",
+  "all x (tennis_player_2022(x) -> (female(x) | male(x)))",
+  "all x (male(x) & tennis_player_2022(x) -> lost_to_nadal_2022(x))",
+  "all x (((ranked_high_wta(x) | lost_to_nadal_2022(x)) -> -male(x)) & tennis_player_2022(x))",
+  "tennis_player_2022(coco_gauff)"
+ ],
+ "conclusion": "active_major_tennis_player(coco_gauff)",
+ "answer": "PREMISES\nall x ((ranked_high_wta(x) -> active_major_tennis_player(x))).\nall x ((lost_to_swiatek_2022(x) -> ranked_high_wta(x))).\nall x (female_tennis_player_2022(x) -> lost_to_swiatek_2022(x)).\nall x (tennis_player_2022(x) -> (female(x) | male(x))).\nall x (male(x) & tennis_player_2022(x) -> lost_to_nadal_2022(x)).\nall x (((ranked_high_wta(x) | lost_to_nadal_2022(x)) -> -male(x)) & tennis_player_2022(x)).\ntennis_player_2022(coco_gauff).\n\nCONCLUSION\nactive_major_tennis_player(coco_gauff).",
+ "requests": 1,
+ "seconds": 8.4
+}

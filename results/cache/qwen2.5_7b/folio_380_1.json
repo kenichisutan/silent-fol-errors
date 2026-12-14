@@ -1,0 +1,18 @@
+{
+ "id": "folio_380_1",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (talent_show_performer(x) & engaged(x) -> student(x))",
+  "all x (talent_show_performer(x) | inactive(x) & disinterested(x))",
+  "all x (chaperone_dance(x) -> -school_student(x))",
+  "all x (inactive(x) & disinterested(x) -> chaperone_dance(x))",
+  "all x (student(x) & attend_school(x) -> further_academic(x))",
+  "student(bonnie) & ((engaged(bonnie) & attend_school(bonnie)) -> -((engaged(bonnie) & attend_school(bonnie)) & -student(bonnie)))"
+ ],
+ "conclusion": "talent_show_performer(bonnie)",
+ "answer": "PREMISES\nall x (talent_show_performer(x) & engaged(x) -> student(x)).\nall x (talent_show_performer(x) | inactive(x) & disinterested(x)).\nall x (chaperone_dance(x) -> -school_student(x)).\nall x (inactive(x) & disinterested(x) -> chaperone_dance(x)).\nall x (student(x) & attend_school(x) -> further_academic(x)).\nstudent(bonnie) & ((engaged(bonnie) & attend_school(bonnie)) -> -((engaged(bonnie) & attend_school(bonnie)) & -student(bonnie))).\nCONCLUSION\ntalent_show_performer(bonnie).",
+ "requests": 2,
+ "seconds": 11.7
+}

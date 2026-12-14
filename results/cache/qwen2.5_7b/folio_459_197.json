@@ -1,0 +1,19 @@
+{
+ "id": "folio_459_197",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (-jane_likes(x) | -barks(x))",
+  "all x (dog(x) -> barks(x))",
+  "all x (jane_likes(x) -> jumps(x))",
+  "all x (has_legs(x) -> jumps(x))",
+  "all x (terricolous(x) -> has_legs(x))",
+  "animal(kiky)",
+  "(jumps(kiky) | has_legs(kiky)) -> (terricolous(kiky) | has_legs(kiky))"
+ ],
+ "conclusion": "dog(kiky) & barks(kiky)",
+ "answer": "PREMISES\nall x (-jane_likes(x) | -barks(x)).\nall x (dog(x) -> barks(x)).\nall x (jane_likes(x) -> jumps(x)).\nall x (has_legs(x) -> jumps(x)).\nall x (terricolous(x) -> has_legs(x)).\nanimal(kiky).\n(jumps(kiky) | has_legs(kiky)) -> (terricolous(kiky) | has_legs(kiky)).\nCONCLUSION\ndog(kiky) & barks(kiky).",
+ "requests": 2,
+ "seconds": 8.7
+}

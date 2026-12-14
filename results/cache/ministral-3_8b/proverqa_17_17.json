@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_17_17",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "values_independence(memphis)",
+  "all x ((many_homes(x) | travels_frequently(x)) & -(many_homes(x) & travels_frequently(x))) -> free_spirit(penelope)",
+  "all x ((no_fixed_address(x) | visits_many_places(x)) & -(no_fixed_address(x) & visits_many_places(x))) -> travels_frequently(x)",
+  "(settled_artist(memphis) | travels_frequently(memphis))",
+  "-not_takes_risk(jose)",
+  "-not_curious(penelope)",
+  "all x ((explores_widely(x) | many_homes(x)) -> adventurous(x))",
+  "all x ((adventurous(x) | loves_uncertainty(x)) -> takes_risk(x))",
+  "seeks_experience(memphis) -> adventurous(memphis)",
+  "embraces_spontaneity(memphis)",
+  "all x ((has_free_spirit(x) & values_independence(x)) | (has_free_spirit(x) & embraces_spontaneity(x))) & -(has_free_spirit(x) & values_independence(x) & embraces_spontaneity(x))",
+  "(nomadic_artist(penelope) | settled_artist(penelope)) & -(nomadic_artist(penelope) & settled_artist(penelope))",
+  "-not_takes_risk(memphis)",
+  "values_independence(sariah)",
+  "all x ((has_free_spirit(x) & values_independence(x)) | (has_free_spirit(x) & embraces_spontaneity(x))) & -(has_free_spirit(x) & values_independence(x) & embraces_spontaneity(x))",
+  "all x ((owns_multiple_properties(x) | rents_various_places(x)) & -(owns_multiple_properties(x) & rents_various_places(x))) -> many_homes(x)",
+  "(nomadic_artist(memphis) | settled_artist(memphis)) & -(nomadic_artist(memphis) & settled_artist(memphis))",
+  "all x ((many_homes(x) | travels_frequently(x)) & -(many_homes(x) & travels_frequently(x))) -> has_free_spirit(x)"
+ ],
+ "conclusion": "nomadic_artist(memphis)",
+ "answer": "PREMISES\nvalues_independence(memphis).\nall x ((many_homes(x) | travels_frequently(x)) & -(many_homes(x) & travels_frequently(x))) -> free_spirit(penelope).\nall x ((no_fixed_address(x) | visits_many_places(x)) & -(no_fixed_address(x) & visits_many_places(x))) -> travels_frequently(x).\n(settled_artist(memphis) | travels_frequently(memphis)).\n-not_takes_risk(jose).\n-not_curious(penelope).\nall x ((explores_widely(x) | many_homes(x)) -> adventurous(x)).\nall x ((adventurous(x) | loves_uncertainty(x)) -> takes_risk(x)).\nseeks_experience(memphis) -> adventurous(memphis).\nembraces_spontaneity(memphis).\nall x ((has_free_spirit(x) & values_independence(x)) | (has_free_spirit(x) & embraces_spontaneity(x))) & -(has_free_spirit(x) & values_independence(x) & embraces_spontaneity(x)).\n(nomadic_artist(penelope) | settled_artist(penelope)) & -(nomadic_artist(penelope) & settled_artist(penelope)).\n-not_takes_risk(memphis).\nvalues_independence(sariah).\nall x ((has_free_spirit(x) & values_independence(x)) | (has_free_spirit(x) & embraces_spontaneity(x))) & -(has_free_spirit(x) & values_independence(x) & embraces_spontaneity(x)).\nall x ((owns_multiple_properties(x) | rents_various_places(x)) & -(owns_multiple_properties(x) & rents_various_places(x))) -> many_homes(x).\n(nomadic_artist(memphis) | settled_artist(memphis)) & -(nomadic_artist(memphis) & settled_artist(memphis)).\nall x ((many_homes(x) | travels_frequently(x)) & -(many_homes(x) & travels_frequently(x))) -> has_free_spirit(x).\n\nCONCLUSION\nnomadic_artist(memphis).",
+ "requests": 1,
+ "seconds": 20.3
+}

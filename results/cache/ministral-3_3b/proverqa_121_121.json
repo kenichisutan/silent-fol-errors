@@ -1,0 +1,19 @@
+{
+ "id": "proverqa_121_121",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (-confidence(x) -> -deserves_acclaim(x))",
+  "all x ((unique_style(x) & -recognition(x)) -> deserves_acclaim(x))",
+  "all x ((deserves_acclaim(x) | praise(x)) -> confidence(x))",
+  "all x ((believes_in_self(x) | self_doubting(x)) & -(believes_in_self(x) & self_doubting(x)))",
+  "unique_style(isaac)",
+  "all x (self_doubting(x) -> -recognition(x))",
+  "self_doubting(isaac) | -self_doubting(isaac)"
+ ],
+ "conclusion": "confidence(isaac)",
+ "answer": "PREMISES\nall x (-confidence(x) -> -deserves_acclaim(x)).\nall x ((unique_style(x) & -recognition(x)) -> deserves_acclaim(x)).\nall x ((deserves_acclaim(x) | praise(x)) -> confidence(x)).\nall x ((believes_in_self(x) | self_doubting(x)) & -(believes_in_self(x) & self_doubting(x))).\nunique_style(isaac).\nall x (self_doubting(x) -> -recognition(x)).\nself_doubting(isaac) | -self_doubting(isaac).\nCONCLUSION\nconfidence(isaac).",
+ "requests": 1,
+ "seconds": 2.9
+}

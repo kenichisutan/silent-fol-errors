@@ -1,0 +1,11 @@
+{
+ "id": "folio_330_128",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (make_wedding_plans(x) -> (is_engaged(x) | invite_to_ceremony(x))).\nall x ((invite_to_ceremony(x) & make_wedding_plans(x)) -> wedding_plans(x)).\nall x (has_attended_wedding(x) -> invite_to_ceremony(x)).\nsome x (has_attended_wedding(x) & larger_family(x)).\nif John_is_engaged(John) then not invite_to_ceremony(John) & make_wedding_plans(John).\nif John_has_larger_family(John) then either has_attended_wedding(John) or invite_to_ceremony(John).\nCONCLUSION\nJohn_has_larger_family(John).",
+ "requests": 1,
+ "seconds": 1.6
+}

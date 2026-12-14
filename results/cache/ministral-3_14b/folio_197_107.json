@@ -1,0 +1,19 @@
+{
+ "id": "folio_197_107",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "costs_gre_test(205)",
+  "all x (x < 300 -> cheaper_than(x, 300))",
+  "all x ((applies_for_gre(x) & proves_economic_hardship(x)) -> financial_aid(x))",
+  "all x ((lives_in_single_parent_family(x) | few_resources(x)) -> proves_economic_hardship(x))",
+  "lives_in_single_parent_family(tom)",
+  "few_resources(tom)",
+  "applies_for_gre(tom)"
+ ],
+ "conclusion": "all x (takes_gre_test(x) -> -financial_aid(x))",
+ "answer": "PREMISES\ncosts_gre_test(205).\nall x (x < 300 -> cheaper_than(x, 300)).\nall x ((applies_for_gre(x) & proves_economic_hardship(x)) -> financial_aid(x)).\nall x ((lives_in_single_parent_family(x) | few_resources(x)) -> proves_economic_hardship(x)).\nlives_in_single_parent_family(tom).\nfew_resources(tom).\napplies_for_gre(tom).\nCONCLUSION\nall x (takes_gre_test(x) -> -financial_aid(x)).",
+ "requests": 1,
+ "seconds": 8.9
+}

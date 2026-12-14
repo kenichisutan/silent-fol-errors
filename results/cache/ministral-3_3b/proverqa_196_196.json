@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_196_196",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (impact(x) -> real_world_impact(x))",
+  "all x (intelligent(x) | innovative(x))",
+  "all x ((software_engineer(x) -> ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x)))))",
+  "learns_programming(kenna)",
+  "all x ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x)) -> real_world_impact(x))",
+  "all x ((intelligent(x) | practical_experience(x)))",
+  "all x ((specialized_knowledge(x) -> (theoretically_sound(x) & passionate(x))))",
+  "all x (works_on_project(x) -> practical_experience(x))",
+  "all x ((learns_programming(x) & enjoys_problem_solving(x)) -> writes_code(x))",
+  "all x (writes_code(x) -> software_engineer(x))",
+  "all x ((software_engineer(x) -> ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x)))))",
+  "impact(kenna)",
+  "all x ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x)))",
+  "enjoys_problem_solving(kenna)",
+  "enjoys_problem_solving(caroline)",
+  "all x ((reads_widely(x) & thinks_critically(x)) -> intelligent(x))",
+  "learns_programming(joaquin)",
+  "impact(kenna)"
+ ],
+ "conclusion": "-plan(x) & -intelligent(kenna)",
+ "answer": "PREMISES\nall x (impact(x) -> real_world_impact(x)).\nall x (intelligent(x) | innovative(x)).\nall x ((software_engineer(x) -> ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x))))).\nlearns_programming(kenna).\nall x ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x)) -> real_world_impact(x)).\nall x ((intelligent(x) | practical_experience(x))).\nall x ((specialized_knowledge(x) -> (theoretically_sound(x) & passionate(x)))).\nall x (works_on_project(x) -> practical_experience(x)).\nall x ((learns_programming(x) & enjoys_problem_solving(x)) -> writes_code(x)).\nall x (writes_code(x) -> software_engineer(x)).\nall x ((software_engineer(x) -> ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x))))).\nimpact(kenna).\nall x ((theoretically_sound(x) | practical_experience(x)) & -(theoretically_sound(x) & practical_experience(x))).\nenjoys_problem_solving(kenna).\nenjoys_problem_solving(caroline).\nall x ((reads_widely(x) & thinks_critically(x)) -> intelligent(x)).\nlearns_programming(joaquin).\nimpact(kenna).\nCONCLUSION\n-plan(x) & -intelligent(kenna).",
+ "requests": 1,
+ "seconds": 7.3
+}

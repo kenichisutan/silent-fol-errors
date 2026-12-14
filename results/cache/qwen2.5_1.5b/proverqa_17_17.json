@@ -1,0 +1,11 @@
+{
+ "id": "proverqa_17_17",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "PREMISES\nmemphis_values_independence.\npenelope_has_many_homes_or_travels_frequently -> (penelope_has_no_fixed_address -> penelope_travels_frequently) & -(penelope_has_no_fixed_address & penelope_travels_frequently).\nmemphis_no_fixed_address_or_visits_many_places -> (memphis_has_no_fixed_address -> penelope_travels_frequently) & -(memphis_has_no_fixed_address & penelope_travels_frequently).\nmemphis_is_settled_artist_or_travels_frequently.\njose_does_not_take_risks.\npenelope_does_not_have_curiosity.\nanyone_who_either_explores_widely_or_has_many_homes_is_adventurous.\nanyone_who_is_adventurous_or_loves_uncertainty_will_take_risks.\nif_memphis_seeks_experience -> adventurous.\nmemphis_embraces_spontaneity.\nif_jose_has_a_free_spirit -> (memphis_values_independence_or_embraces_spontaneity) & -(memphis_values_independence_or_embraces_spontaneity).\npenelope_is_a_nomadic_artist_or_settled_artist -> (penelope_has_no_fixed_address -> penelope_travels_frequently) & -(penelope_has_no_fixed_address & penelope_travels_frequently).\nmemphis_has_a_free_spirit -> (memphis_values_independence_or_embraces_spontaneity) & -(memphis_values_independence_or_embraces_spontaneity).\nif_penelope_has_many_homes_or_travels_frequently -> (penelope_has_no_fixed_address -> penelope_travels_frequently) & -(penelope_has_no_fixed_address & penelope_travels_frequently).\nconclusion\nmemphis_is_a_nomadic_artist.",
+ "requests": 1,
+ "seconds": 4.2
+}

@@ -1,0 +1,25 @@
+{
+ "id": "proverqa_157_157",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (zelda(x) -> ((roams_freely(x) | lives_in_stables(x)) & -(roams_freely(x) & lives_in_stables(x))))",
+  "all x (zelda(x) -> ((forms_herd(x) | forms_strong_bond(x)) & -(forms_herd(x) & forms_strong_bond(x)) -> social_animal(x)))",
+  "aggressive_nature(zelda) & -gentle_nature(zelda)",
+  "roams_freely(zelda)",
+  "all x (horse(x) -> (finds_companions(x) | forms_herd(x)))",
+  "all x (zelda(x) -> ((social_animal(x) | solitary_creature(x)) & -(social_animal(x) & solitary_creature(x))))",
+  "all x (horse(x) -> (enjoys_company(x) | solitary(x)))",
+  "-zelda(zelda) | -thrives_in_company(zelda)",
+  "all x (horse(x) -> (solitary(x) | has_companions(x)))",
+  "all x (brinley(x) -> ((forms_herd(x) | forms_strong_bond(x)) & -(forms_herd(x) & forms_strong_bond(x)) -> social_animal(x)))",
+  "all x (zelda(x) -> ((gentle_nature(x) | aggressive_nature(x)) & -(gentle_nature(x) & aggressive_nature(x)) -> forms_strong_bond(x)))",
+  "-zelda(zelda) | -has_companions(zelda)",
+  "all x (zelda(x) -> ((lives_in_stables(x) | forms_herd(x)) & -(lives_in_stables(x) & forms_herd(x)) -> thrives_in_company(x)))"
+ ],
+ "conclusion": "-gentle_nature(zelda)",
+ "answer": "PREMISES\nall x (zelda(x) -> ((roams_freely(x) | lives_in_stables(x)) & -(roams_freely(x) & lives_in_stables(x)))).\nall x (zelda(x) -> ((forms_herd(x) | forms_strong_bond(x)) & -(forms_herd(x) & forms_strong_bond(x)) -> social_animal(x))).\naggressive_nature(zelda) & -gentle_nature(zelda).\nroams_freely(zelda).\nall x (horse(x) -> (finds_companions(x) | forms_herd(x))).\nall x (zelda(x) -> ((social_animal(x) | solitary_creature(x)) & -(social_animal(x) & solitary_creature(x)))).\nall x (horse(x) -> (enjoys_company(x) | solitary(x))).\n-zelda(zelda) | -thrives_in_company(zelda).\nall x (horse(x) -> (solitary(x) | has_companions(x))).\nall x (brinley(x) -> ((forms_herd(x) | forms_strong_bond(x)) & -(forms_herd(x) & forms_strong_bond(x)) -> social_animal(x))).\nall x (zelda(x) -> ((gentle_nature(x) | aggressive_nature(x)) & -(gentle_nature(x) & aggressive_nature(x)) -> forms_strong_bond(x))).\n-zelda(zelda) | -has_companions(zelda).\nall x (zelda(x) -> ((lives_in_stables(x) | forms_herd(x)) & -(lives_in_stables(x) & forms_herd(x)) -> thrives_in_company(x))).\nCONCLUSION\n-gentle_nature(zelda).",
+ "requests": 1,
+ "seconds": 26.5
+}

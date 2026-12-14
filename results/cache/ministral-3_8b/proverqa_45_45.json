@@ -1,0 +1,29 @@
+{
+ "id": "proverqa_45_45",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "eats_insects(taytum)",
+  "(all x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x))",
+  "(resilient(maximo) -> (explores_environment(maximo) & regenerates_quickly(maximo)))",
+  "(all x (thrives(x) -> resilient(x)))",
+  "(all x ((explores_environment(x) & eats_insects(x)) -> balanced(x)))",
+  "(lives_in_ponds(taytum) | hibernates_seasonally(taytum))",
+  "((terrestrial_adaptation(inaya) | hibernates_seasonally(inaya)) & -(terrestrial_adaptation(inaya) & hibernates_seasonally(inaya)))",
+  "(webbed_feet(taytum) -> ((migrates_long_distances(taytum) | hibernates_seasonally(taytum)) & -(migrates_long_distances(taytum) & hibernates_seasonally(taytum))))",
+  "(strong_skin(taytum) -> (jumps_far(taytum) & explores_environment(taytum)))",
+  "(resilient(taytum) -> (explores_environment(taytum) & regenerates_quickly(taytum)))",
+  "-migrates_long_distances(taytum)",
+  "webbed_feet(taytum)",
+  "((terrestrial_adaptation(taytum) | hibernates_seasonally(taytum)) & -(terrestrial_adaptation(taytum) & hibernates_seasonally(taytum)))",
+  "(all x ((explores_environment(x) & eats_insects(x)) -> balanced(x)))",
+  "-balanced(taytum)",
+  "regenerates_quickly(taytum)",
+  "(all x ((gills(x) | lungs(x)) -> thrives(x)))"
+ ],
+ "conclusion": "aquatic_adaptation(taytum)",
+ "answer": "PREMISES\neats_insects(taytum).\n(all x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x)).\n(resilient(maximo) -> (explores_environment(maximo) & regenerates_quickly(maximo))).\n(all x (thrives(x) -> resilient(x))).\n(all x ((explores_environment(x) & eats_insects(x)) -> balanced(x))).\n(lives_in_ponds(taytum) | hibernates_seasonally(taytum)).\n((terrestrial_adaptation(inaya) | hibernates_seasonally(inaya)) & -(terrestrial_adaptation(inaya) & hibernates_seasonally(inaya))).\n(webbed_feet(taytum) -> ((migrates_long_distances(taytum) | hibernates_seasonally(taytum)) & -(migrates_long_distances(taytum) & hibernates_seasonally(taytum)))).\n(strong_skin(taytum) -> (jumps_far(taytum) & explores_environment(taytum))).\n(resilient(taytum) -> (explores_environment(taytum) & regenerates_quickly(taytum))).\n-migrates_long_distances(taytum).\nwebbed_feet(taytum).\n((terrestrial_adaptation(taytum) | hibernates_seasonally(taytum)) & -(terrestrial_adaptation(taytum) & hibernates_seasonally(taytum))).\n(all x ((explores_environment(x) & eats_insects(x)) -> balanced(x))).\n-balanced(taytum).\nregenerates_quickly(taytum).\n(all x ((gills(x) | lungs(x)) -> thrives(x))).\nCONCLUSION\naquatic_adaptation(taytum).",
+ "requests": 1,
+ "seconds": 17.3
+}

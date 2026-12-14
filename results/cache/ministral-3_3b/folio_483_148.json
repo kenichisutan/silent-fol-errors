@@ -1,0 +1,19 @@
+{
+ "id": "folio_483_148",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (can_register_vote_us(x) -> participates_election_2024_us(x))",
+  "all x (citizenship_us(x) -> can_register_vote_us(x))",
+  "all x ((citizenship_us(x) | citizenship_taiwan(x)))",
+  "all x (-citizenship_taiwan(x) -> -citizenship_russia(x))",
+  "-citizenship_taiwan(vladimir) & -manager_gazprom(vladimir)",
+  "all x (can_register_vote_us(x) | citizenship_russia(x))",
+  "can_register_vote_ekaterina"
+ ],
+ "conclusion": "(participates_election_2024_us(ekaterina) | manager_gazprom(vladimir))",
+ "answer": "PREMISES\nall x (can_register_vote_us(x) -> participates_election_2024_us(x)).\nall x (citizenship_us(x) -> can_register_vote_us(x)).\nall x ((citizenship_us(x) | citizenship_taiwan(x))).\nall x (-citizenship_taiwan(x) -> -citizenship_russia(x)).\n-citizenship_taiwan(vladimir) & -manager_gazprom(vladimir).\nall x (can_register_vote_us(x) | citizenship_russia(x)).\ncan_register_vote_ekaterina.\n\nCONCLUSION\n(participates_election_2024_us(ekaterina) | manager_gazprom(vladimir)).",
+ "requests": 1,
+ "seconds": 3.1
+}

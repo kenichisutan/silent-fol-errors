@@ -1,0 +1,19 @@
+{
+ "id": "folio_197_107",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "cost_gre(test) -> $205",
+  "$205 -> -($300)",
+  "all x (financial_aid(x) -> exists y (applicant(y) & economic_hardship(y)))",
+  "all x ((single_parent_family(y) | few_resources(y)) -> economic_hardship(y))",
+  "single_parent_family(tom)",
+  "-dad_out_of_work(tom_dad) & few_resources(tom)",
+  "applicant(tom) & gre_test(tom)"
+ ],
+ "conclusion": "all x (gre_test(x) -> -financial_aid(x))",
+ "answer": "PREMISES\ncost_gre(test) -> $205.\n$205 -> -($300).\nall x (financial_aid(x) -> exists y (applicant(y) & economic_hardship(y))).\nall x ((single_parent_family(y) | few_resources(y)) -> economic_hardship(y)).\nsingle_parent_family(tom).\n-dad_out_of_work(tom_dad) & few_resources(tom).\napplicant(tom) & gre_test(tom).\nCONCLUSION\nall x (gre_test(x) -> -financial_aid(x)).",
+ "requests": 2,
+ "seconds": 5.3
+}

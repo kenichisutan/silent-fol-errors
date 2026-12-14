@@ -1,0 +1,11 @@
+{
+ "id": "folio_386_172",
+ "model": "ministral-3:8b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "PREMISES\nall x (deadly_disease(x) -> low_survival_rate(x)).\nall x (severe_cancer(x) -> deadly_disease(x)).\nsevere_cancer(bile_duct_cancer).\nall x (cholangiocarcinoma(x) -> bile_duct_cancer(x)).\nlow_survival_rate(mild_flu).\n-(bile_duct_cancer(colorectal_cancer) & low_survival_rate(colorectal_cancer)).\n\nCONCLUSION\n(bile_duct_cancer(colorectal_cancer) & cholangiocarcinoma(colorectal_cancer)) |\n(low_survival_rate(colorectal_cancer) & mild_flu(colorectal_cancer)) |\n(bile_duct_cancer(colorectal_cancer) & cholangiocarcinoma(colorectal_cancer) & low_survival_rate(colorectal_cancer) & mild_flu(colorectal_cancer)).",
+ "requests": 1,
+ "seconds": 8.1
+}

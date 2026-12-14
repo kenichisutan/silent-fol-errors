@@ -1,0 +1,18 @@
+{
+ "id": "folio_350_42",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (adores_max(x) & zaha_hadid_design(x) -> interesting_geometries(x))",
+  "all x (adores_max(x) & brutalist(x) -> -interesting_geometries(x))",
+  "all x (adores_max(x) -> (zaha_hadid_design(x) | kelly_wearstler_design(x)))",
+  "all x (adores_max(x) & kelly_wearstler_design(x) -> evocative(x))",
+  "all x (adores_max(x) & kelly_wearstler_design(x) -> dreamy(x))",
+  "all x ((adores_max(x) & interesting_geometries(x)) -> (brutalist(x) & evocative(x)))"
+ ],
+ "conclusion": "exists x (adores_max(x) -> (evocative(x) | dreamy(x)))",
+ "answer": "PREMISES\nall x (adores_max(x) & zaha_hadid_design(x) -> interesting_geometries(x)).\nall x (adores_max(x) & brutalist(x) -> -interesting_geometries(x)).\nall x (adores_max(x) -> (zaha_hadid_design(x) | kelly_wearstler_design(x))).\nall x (adores_max(x) & kelly_wearstler_design(x) -> evocative(x)).\nall x (adores_max(x) & kelly_wearstler_design(x) -> dreamy(x)).\nall x ((adores_max(x) & interesting_geometries(x)) -> (brutalist(x) & evocative(x))).\nCONCLUSION\nexists x (adores_max(x) -> (evocative(x) | dreamy(x))).",
+ "requests": 2,
+ "seconds": 16.3
+}

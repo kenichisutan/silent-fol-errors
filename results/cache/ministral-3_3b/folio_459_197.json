@@ -1,0 +1,19 @@
+{
+ "id": "folio_459_197",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (-bark(x) -> -likes_jane(x))",
+  "all x (dog(x) -> (animal(x) & bark(x)))",
+  "all x (animal(x) -> jump(x))",
+  "all x ((legs(x) -> jump(x)))",
+  "all x ((terricolous(x) -> legs(x)))",
+  "animal(kiki)",
+  "all x ((-jump(x) & -legs(x)) -> (terricolous(x) | legs(x)))"
+ ],
+ "conclusion": "dog(kiki) & bark(kiki)",
+ "answer": "PREMISES\nall x (-bark(x) -> -likes_jane(x)).\nall x (dog(x) -> (animal(x) & bark(x))).\nall x (animal(x) -> jump(x)).\nall x ((legs(x) -> jump(x))).\nall x ((terricolous(x) -> legs(x))).\nanimal(kiki).\nall x ((-jump(x) & -legs(x)) -> (terricolous(x) | legs(x))).\nCONCLUSION\ndog(kiki) & bark(kiki).",
+ "requests": 1,
+ "seconds": 2.3
+}

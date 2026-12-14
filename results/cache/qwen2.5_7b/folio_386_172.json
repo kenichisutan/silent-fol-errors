@@ -1,0 +1,18 @@
+{
+ "id": "folio_386_172",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x ((deadly_disease(x) -> low_survival_rate(x)))",
+  "all x ((severe_cancer(x) -> deadly_disease(x)))",
+  "all x ((bile_duct_cancer(x) -> severe_cancer(x)))",
+  "all x ((cholangiocarcinoma(x) -> bile_duct_cancer(x)))",
+  "all x ((mild_flu(x) -> low_survival_rate(x)))",
+  "all x ((colorectal_cancer(x) -> -((bile_duct_cancer(x) & low_survival_rate(x)))))"
+ ],
+ "conclusion": "exists x (cholangiocarcinoma(x) & colorectal_cancer(x) & (mild_flu(x) | bile_duct_cancer(x)))",
+ "answer": "PREMISES\nall x ((deadly_disease(x) -> low_survival_rate(x))).\nall x ((severe_cancer(x) -> deadly_disease(x))).\nall x ((bile_duct_cancer(x) -> severe_cancer(x))).\nall x ((cholangiocarcinoma(x) -> bile_duct_cancer(x))).\nall x ((mild_flu(x) -> low_survival_rate(x))).\nall x ((colorectal_cancer(x) -> -((bile_duct_cancer(x) & low_survival_rate(x))))).\nCONCLUSION\nexists x (cholangiocarcinoma(x) & colorectal_cancer(x) & (mild_flu(x) | bile_duct_cancer(x))).",
+ "requests": 2,
+ "seconds": 12.6
+}

@@ -1,0 +1,18 @@
+{
+ "id": "folio_79_56",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "player(robert_lewandowski, bayern_munchen)",
+  "player(robert_lewandowski, soccer)",
+  "striker(robert_lewandowski)",
+  "strikers(robert_lewandowski)",
+  "left_team(robert_lewandowski, bayern_munchen)",
+  "no_longer_play_for_team(player, team) -> left_team(player, team)"
+ ],
+ "conclusion": "player(robert_lewandowski, bayern_munchen)",
+ "answer": "PREMISES\nplayer(robert_lewandowski, bayern_munchen).\nplayer(robert_lewandowski, soccer).\nstriker(robert_lewandowski).\nstrikers(robert_lewandowski).\nleft_team(robert_lewandowski, bayern_munchen).\nno_longer_play_for_team(player, team) -> left_team(player, team).\nCONCLUSION\nplayer(robert_lewandowski, bayern_munchen).",
+ "requests": 4,
+ "seconds": 3.5
+}

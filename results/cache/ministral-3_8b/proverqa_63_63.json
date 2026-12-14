@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_63_63",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "appreciates_beauty(enoch)",
+  "all x ((works_with_precision(x) | creates_intricate_designs(x)) & -(works_with_precision(x) & creates_intricate_designs(x)) -> crafts_beautiful_pieces(x))",
+  "-stroves_for_perfection(pet)",
+  "all x ((meets_high_standards(x) & strong_work_ethic(x)) -> good_reputation(x))",
+  "sets_high_goals(pet)",
+  "all x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x))",
+  "appreciates_beauty(raphael)",
+  "all x ((pursues_hobbies(x) | good_reputation(x)) & -(pursues_hobbies(x) & good_reputation(x)))",
+  "sets_high_goals(enoch)",
+  "all x (works_with_precision(x) -> (takes_pride(x) & meets_high_standards(x)))",
+  "-crafts_beautiful_pieces(enoch)",
+  "pursues_hobbies(enoch)",
+  "(creates_intricate_designs(enoch) | makes_artistic_pieces(enoch))",
+  "-crafts_beautiful_pieces(raphael)",
+  "all x (skilled_plasterer(x) -> creates_intricate_designs(x))",
+  "all x (skilled_plasterer(x) -> pays_attention_to_detail(x))",
+  "all x (skilled_plasterer(x) -> -(creates_intricate_designs(x) & pays_attention_to_detail(x)))",
+  "all x (sets_high_goals(x) -> (strong_work_ethic(x) & learns_quickly(x)))"
+ ],
+ "conclusion": "pays_attention_to_detail(enoch)",
+ "answer": "PREMISES\nappreciates_beauty(enoch).\nall x ((works_with_precision(x) | creates_intricate_designs(x)) & -(works_with_precision(x) & creates_intricate_designs(x)) -> crafts_beautiful_pieces(x)).\n-stroves_for_perfection(pet).\nall x ((meets_high_standards(x) & strong_work_ethic(x)) -> good_reputation(x)).\nsets_high_goals(pet).\nall x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x)).\nappreciates_beauty(raphael).\nall x ((pursues_hobbies(x) | good_reputation(x)) & -(pursues_hobbies(x) & good_reputation(x))).\nsets_high_goals(enoch).\nall x (works_with_precision(x) -> (takes_pride(x) & meets_high_standards(x))).\n-crafts_beautiful_pieces(enoch).\npursues_hobbies(enoch).\n(creates_intricate_designs(enoch) | makes_artistic_pieces(enoch)).\n-crafts_beautiful_pieces(raphael).\nall x (skilled_plasterer(x) -> creates_intricate_designs(x)).\nall x (skilled_plasterer(x) -> pays_attention_to_detail(x)).\nall x (skilled_plasterer(x) -> -(creates_intricate_designs(x) & pays_attention_to_detail(x))).\nall x (sets_high_goals(x) -> (strong_work_ethic(x) & learns_quickly(x))).\n\nCONCLUSION\npays_attention_to_detail(enoch).",
+ "requests": 3,
+ "seconds": 54.8
+}

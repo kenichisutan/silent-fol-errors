@@ -1,0 +1,14 @@
+{
+ "id": "p05_squares",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (square(x) -> four_sided(x))",
+  "all x (four_sided(x) -> shape(x))"
+ ],
+ "conclusion": "all x (square(x) -> shape(x))",
+ "answer": "PREMISES\nall x (square(x) -> four_sided(x)).\nall x (four_sided(x) -> shape(x)).\nCONCLUSION\nall x (square(x) -> shape(x)).",
+ "requests": 1,
+ "seconds": 0.9
+}

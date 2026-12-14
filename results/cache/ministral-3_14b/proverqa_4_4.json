@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_4_4",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((curious(x) & explores_questions(x) & seeks_answers(x)) -> curious(x))",
+  "all x (curious(x) -> ((philosophical_thinker(x) | pragmatic_approach(x)) & -(philosophical_thinker(x) & pragmatic_approach(x))))",
+  "explores_questions(aubree)",
+  "seeks_answers(aubree)",
+  "pragmatic_approach(aubree)",
+  "all x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x))))",
+  "all x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x))",
+  "all x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x)))",
+  "follows_established_rules(aubree)",
+  "logical_analyzer(aubree)",
+  "all x ((outside_the_box_thinker(x) | conventional_thinker(x)) & -(outside_the_box_thinker(x) & conventional_thinker(x)))",
+  "all x (open_minded(x) -> unconventional_thinker(x))",
+  "all x ((philosophical_thinker(x) | astrophysicist(x)) & -(philosophical_thinker(x) & astrophysicist(x)))",
+  "all x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x)))",
+  "all x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x))))",
+  "all x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x))",
+  "all x (explores_questions(x) & seeks_answers(x) -> curious(x))",
+  "curious(aubree)",
+  "all x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x)))",
+  "all x ((outside_the_box_thinker(x) | conventional_thinker(x)) & -(outside_the_box_thinker(x) & conventional_thinker(x)))"
+ ],
+ "conclusion": "innovative(aubree)",
+ "answer": "PREMISES\nall x ((curious(x) & explores_questions(x) & seeks_answers(x)) -> curious(x)).\nall x (curious(x) -> ((philosophical_thinker(x) | pragmatic_approach(x)) & -(philosophical_thinker(x) & pragmatic_approach(x)))).\nexplores_questions(aubree).\nseeks_answers(aubree).\npragmatic_approach(aubree).\nall x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x)))).\nall x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x)).\nall x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x))).\nfollows_established_rules(aubree).\nlogical_analyzer(aubree).\nall x ((outside_the_box_thinker(x) | conventional_thinker(x)) & -(outside_the_box_thinker(x) & conventional_thinker(x))).\nall x (open_minded(x) -> unconventional_thinker(x)).\nall x ((philosophical_thinker(x) | astrophysicist(x)) & -(philosophical_thinker(x) & astrophysicist(x))).\nall x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x))).\nall x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x)))).\nall x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x)).\nall x (explores_questions(x) & seeks_answers(x) -> curious(x)).\ncurious(aubree).\nall x ((follows_established_rules(x) | unconventional_thinker(x)) & -(follows_established_rules(x) & unconventional_thinker(x))).\nall x ((outside_the_box_thinker(x) | conventional_thinker(x)) & -(outside_the_box_thinker(x) & conventional_thinker(x))).\n\nCONCLUSION\ninnovative(aubree).",
+ "requests": 2,
+ "seconds": 78.3
+}

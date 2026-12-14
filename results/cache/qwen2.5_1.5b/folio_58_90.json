@@ -1,0 +1,11 @@
+{
+ "id": "folio_58_90",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (book(x) -> contains_knowledge(x)).\nall x (reads(x, y) -> gains_knowledge(x, y)).\nall x (gains_knowledge(x) -> becomes_smarter(x)).\nreads(harry, 'Walden', 'Henry Thoreau').\nCONCLUSION\nexists x (gains_knowledge(x) & becomes_smarter(x)).",
+ "requests": 1,
+ "seconds": 1.1
+}

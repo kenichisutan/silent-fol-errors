@@ -1,0 +1,19 @@
+{
+ "id": "folio_120_70",
+ "model": "ministral-3:14b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "sitcom(badults)",
+  "all x (sitcom(x) -> (all y (starring(x, y) -> pappys_member(y)) & british(x)))",
+  "piloted(badults, july_2013, bbc_three)",
+  "working_title(badults, the_secret_dude_society)",
+  "script_editor(badults, andrew_collins)",
+  "all x (piloted(x, _, bbc_two) -> -exists y (starring(x, y) & pappys_member(y)))",
+  "all x (piloted(x, _, bbc_three) -> -exists y (starring(x, y) & pappys_member(y)))"
+ ],
+ "conclusion": "all x (pappys_member(x) -> -exists y (starring(y, x) & (piloted(y, _, bbc_two) | piloted(y, _, bbc_three))))",
+ "answer": "PREMISES\nsitcom(badults).\nall x (sitcom(x) -> (all y (starring(x, y) -> pappys_member(y)) & british(x))).\npiloted(badults, july_2013, bbc_three).\nworking_title(badults, the_secret_dude_society).\nscript_editor(badults, andrew_collins).\nall x (piloted(x, _, bbc_two) -> -exists y (starring(x, y) & pappys_member(y))).\nall x (piloted(x, _, bbc_three) -> -exists y (starring(x, y) & pappys_member(y))).\n\nCONCLUSION\nall x (pappys_member(x) -> -exists y (starring(y, x) & (piloted(y, _, bbc_two) | piloted(y, _, bbc_three)))).",
+ "requests": 4,
+ "seconds": 42.3
+}

@@ -1,0 +1,15 @@
+{
+ "id": "p10_susan",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (flies_to(x, lga) -> -flies_to(x, lga))",
+  "all x (flies_to(x, lga) | flies_to(john, lga))",
+  "flies_to(susan, lga)"
+ ],
+ "conclusion": "flies_to(susan, lga)",
+ "answer": "PREMISES\nall x (flies_to(x, lga) -> -flies_to(x, lga)).\nall x (flies_to(x, lga) | flies_to(john, lga)).\nflies_to(susan, lga).\nCONCLUSION\nflies_to(susan, lga).",
+ "requests": 1,
+ "seconds": 1.4
+}

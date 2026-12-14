@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_25_25",
+ "model": "qwen2.5:7b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (inspired(x) -> (thinks_outside_box(x) | values_Creativity(x)))",
+  "all x ((expresses_emotions(x) & values_Creativity(x)) -> artistic(x))",
+  "-not performs_well(edith)",
+  "expresses_emotions(edith)",
+  "all x (taps_into_emotions(x) -> (understands_human_experience(x) | values_Creativity(x)))",
+  "all x (taps_into_emotions(x) -> (artistic(x) | understands_human_experience(x)))",
+  "all x ((takes_risks(x) & thinks_outside_box(x)) -> can_achieve_success(x))",
+  "inspired(edith) | pursues_passions(edith)",
+  "-not performs_well(emanuel)",
+  "not feels_fulfilled(edith)",
+  "not feels_fulfilled(cheyenne)",
+  "all x ((performs_well(x) | can_achieve_success(x)) & -(performs_well(x) & can_achieve_success(x)) -> feels_fulfilled(x))",
+  "not has_intuition(cheyenne)",
+  "all x ((performs_well(x) | can_achieve_success(x)) & -(performs_well(x) & can_achieve_success(x)) -> feels_fulfilled(x))",
+  "takes_risks(edith)",
+  "takes_risks(cheyenne)",
+  "not pursues_passions(edith)",
+  "expresses_emotions(emanuel)"
+ ],
+ "conclusion": "-not artistic(edith)",
+ "answer": "PREMISES\nall x (inspired(x) -> (thinks_outside_box(x) | values_Creativity(x))).\nall x ((expresses_emotions(x) & values_Creativity(x)) -> artistic(x)).\n-not performs_well(edith).\nexpresses_emotions(edith).\nall x (taps_into_emotions(x) -> (understands_human_experience(x) | values_Creativity(x))).\nall x (taps_into_emotions(x) -> (artistic(x) | understands_human_experience(x))).\nall x ((takes_risks(x) & thinks_outside_box(x)) -> can_achieve_success(x)).\ninspired(edith) | pursues_passions(edith).\n-not performs_well(emanuel).\nnot feels_fulfilled(edith).\nnot feels_fulfilled(cheyenne).\nall x ((performs_well(x) | can_achieve_success(x)) & -(performs_well(x) & can_achieve_success(x)) -> feels_fulfilled(x)).\nnot has_intuition(cheyenne).\nall x ((performs_well(x) | can_achieve_success(x)) & -(performs_well(x) & can_achieve_success(x)) -> feels_fulfilled(x)).\ntakes_risks(edith).\ntakes_risks(cheyenne).\nnot pursues_passions(edith).\nexpresses_emotions(emanuel).\nCONCLUSION\n-not artistic(edith).",
+ "requests": 4,
+ "seconds": 33.1
+}

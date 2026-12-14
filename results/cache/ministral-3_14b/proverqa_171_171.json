@@ -1,0 +1,26 @@
+{
+ "id": "proverqa_171_171",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "connects_with_others(keira)",
+  "follows_tradition(aiden)",
+  "all x ((human(x) & inspiring_artist(x)) -> (emotionally_resonant_work(x) | visually_stunning_creations(x)))",
+  "((emotionally_resonant_work(aiden) | understated_pieces(aiden)) & -(emotionally_resonant_work(aiden) & understated_pieces(aiden)))",
+  "((naturally_charismatic(aiden) & creative_vision(aiden)) -> inspiring_artist(aiden))",
+  "confident_body_language(bryson)",
+  "all x ((confident_body_language(x) & connects_with_others(x)) -> naturally_charismatic(x))",
+  "confident_body_language(aiden)",
+  "connects_with_others(aiden)",
+  "all x (appreciates_art(x) | values_originality(x))",
+  "understated_pieces(aiden)",
+  "all x ((artist(x) & speaks_from_heart(x)) -> emotionally_resonant_work(x))",
+  "thinks_outside_the_box(bryson)",
+  "((follows_tradition(aiden) | values_originality(aiden)) & -(follows_tradition(aiden) & values_originality(aiden)))"
+ ],
+ "conclusion": "visually_stunning_creations(aiden)",
+ "answer": "PREMISES\nconnects_with_others(keira).\nfollows_tradition(aiden).\nall x ((human(x) & inspiring_artist(x)) -> (emotionally_resonant_work(x) | visually_stunning_creations(x))).\n((emotionally_resonant_work(aiden) | understated_pieces(aiden)) & -(emotionally_resonant_work(aiden) & understated_pieces(aiden))).\n((naturally_charismatic(aiden) & creative_vision(aiden)) -> inspiring_artist(aiden)).\nconfident_body_language(bryson).\nall x ((confident_body_language(x) & connects_with_others(x)) -> naturally_charismatic(x)).\nconfident_body_language(aiden).\nconnects_with_others(aiden).\nall x (appreciates_art(x) | values_originality(x)).\nunderstated_pieces(aiden).\nall x ((artist(x) & speaks_from_heart(x)) -> emotionally_resonant_work(x)).\nthinks_outside_the_box(bryson).\n((follows_tradition(aiden) | values_originality(aiden)) & -(follows_tradition(aiden) & values_originality(aiden))).\nCONCLUSION\nvisually_stunning_creations(aiden).",
+ "requests": 1,
+ "seconds": 18.4
+}

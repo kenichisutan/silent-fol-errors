@@ -1,0 +1,11 @@
+{
+ "id": "folio_318_165",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "exists x (show(x) & airing(x) & time(x, \"8 pm\") & Monday(x) & gives_out_roses(x) & -is_real_tv(x) & -is_episode_of_the_bachelor(x)).",
+ "requests": 1,
+ "seconds": 0.5
+}

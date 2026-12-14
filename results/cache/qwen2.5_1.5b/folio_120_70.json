@@ -1,0 +1,11 @@
+{
+ "id": "folio_120_70",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (members_of_Pappy(x) -> starring_in_Badults(x)).\nstarring_in_Badults(badults).\npiloted(BBC_Two, badults).\npiloted(BBC_Three, badults).\nworking_title(badults, \"The Secret Dude Society\").\nscript_editor(badults, andrew_collins).\nexists x (members_of_Pappy(x) & starring_in_Badults(x)).\npiloted(BBC_Two, badults).\npiloted(BBC_Three, badults).",
+ "requests": 1,
+ "seconds": 1.5
+}

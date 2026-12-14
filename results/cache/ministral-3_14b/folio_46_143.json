@@ -1,0 +1,19 @@
+{
+ "id": "folio_46_143",
+ "model": "ministral-3:14b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (breeding_back(x) -> artificial_selection(x))",
+  "all x (breeding_back(x) -> deliberate_selective_breeding(x))",
+  "breeding_back(heck_cattle_project)",
+  "resembles(heck_cattle_project, aurochs)",
+  "animal(heck_cattle)",
+  "animal(aurochs)",
+  "exists x exists y (breeding_back(x) & animal(y) & resembles(y, extinct_animal) & extinct(extinct_animal))"
+ ],
+ "conclusion": "exists x (artificial_selection(x) & heck_cattle(x) & animal(x))",
+ "answer": "PREMISES\nall x (breeding_back(x) -> artificial_selection(x)).\nall x (breeding_back(x) -> deliberate_selective_breeding(x)).\nbreeding_back(heck_cattle_project).\nresembles(heck_cattle_project, aurochs).\nanimal(heck_cattle).\nanimal(aurochs).\nexists x exists y (breeding_back(x) & animal(y) & resembles(y, extinct_animal) & extinct(extinct_animal)).\nCONCLUSION\nexists x (artificial_selection(x) & heck_cattle(x) & animal(x)).",
+ "requests": 4,
+ "seconds": 26.8
+}

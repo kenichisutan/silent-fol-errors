@@ -1,0 +1,25 @@
+{
+ "id": "proverqa_157_157",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (horse(x) -> ((companions(x) | herd(x)) & -(companions(x) & herd(x))))",
+  "all x (horse(x) -> ((enjoys_company(x) | solitary(x)) & -(enjoys_company(x) & solitary(x))))",
+  "all x (horse(x) -> ((solitary(x) | companions(x)) & -(solitary(x) & companions(x))))",
+  "all x ((herd(x) | strong_bond_humans(x)) -> social_animal(x))",
+  "all x ((gentle_nature(x) | aggressive_nature(x)) -> strong_bond_humans(x))",
+  "all x ((stables(x) | herd(x)) -> thrives_company(x))",
+  "horse(zelda) & -companions(zelda) & roams_free(zelda) & -works_in_stables(zelda)",
+  "aggressive_nature(zelda)",
+  "all x (horse(x) -> ((roams_free(x) | stables(x)) & -(roams_free(x) & stables(x))))",
+  "all x (horse(x) -> ((social_animal(x) | solitary(x)) & -(social_animal(x) & solitary(x))))",
+  "-enjoys_company(zelda)",
+  "all x ((herd(x) | strong_bond_humans(x)) -> social_animal(x))",
+  "all x ((plays_chess(x) | studies(x)) -> patient(x)) & -works(x) & -studies(x) & plays_chess(anna) & student(anna)"
+ ],
+ "conclusion": "-aggressive_nature(zelda) -> -gentle_nature(zelda)",
+ "answer": "PREMISES\nall x (horse(x) -> ((companions(x) | herd(x)) & -(companions(x) & herd(x)))).\nall x (horse(x) -> ((enjoys_company(x) | solitary(x)) & -(enjoys_company(x) & solitary(x)))).\nall x (horse(x) -> ((solitary(x) | companions(x)) & -(solitary(x) & companions(x)))).\nall x ((herd(x) | strong_bond_humans(x)) -> social_animal(x)).\nall x ((gentle_nature(x) | aggressive_nature(x)) -> strong_bond_humans(x)).\nall x ((stables(x) | herd(x)) -> thrives_company(x)).\nhorse(zelda) & -companions(zelda) & roams_free(zelda) & -works_in_stables(zelda).\naggressive_nature(zelda).\nall x (horse(x) -> ((roams_free(x) | stables(x)) & -(roams_free(x) & stables(x)))).\nall x (horse(x) -> ((social_animal(x) | solitary(x)) & -(social_animal(x) & solitary(x)))).\n-enjoys_company(zelda).\nall x ((herd(x) | strong_bond_humans(x)) -> social_animal(x)).\nall x ((plays_chess(x) | studies(x)) -> patient(x)) & -works(x) & -studies(x) & plays_chess(anna) & student(anna).\n\nCONCLUSION\n-aggressive_nature(zelda) -> -gentle_nature(zelda).",
+ "requests": 1,
+ "seconds": 7.1
+}

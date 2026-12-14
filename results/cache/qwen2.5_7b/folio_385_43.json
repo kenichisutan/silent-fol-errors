@@ -1,0 +1,19 @@
+{
+ "id": "folio_385_43",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((wta_highly_ranked(x) -> most_active_in_major_tennis(x)))",
+  "all x ((lost_to_iga(x) -> wta_highly_ranked(x)))",
+  "all x (female_tennis_player(x) -> lost_to_iga(x))",
+  "all x (tennis_player(x) -> (female_tennis_player(x) | male_tennis_player(x)))",
+  "all x (male_tennis_player(x) -> lost_to_rafael(x))",
+  "all x ((wta_highly_ranked(x) | lost_to_rafael(x)) -> -male_tennis_player(x))",
+  "tennis_player(coco)"
+ ],
+ "conclusion": "most_active_in_major_tennis(coco)",
+ "answer": "PREMISES\nall x ((wta_highly_ranked(x) -> most_active_in_major_tennis(x))).\nall x ((lost_to_iga(x) -> wta_highly_ranked(x))).\nall x (female_tennis_player(x) -> lost_to_iga(x)).\nall x (tennis_player(x) -> (female_tennis_player(x) | male_tennis_player(x))).\nall x (male_tennis_player(x) -> lost_to_rafael(x)).\nall x ((wta_highly_ranked(x) | lost_to_rafael(x)) -> -male_tennis_player(x)).\ntennis_player(coco).\nCONCLUSION\nmost_active_in_major_tennis(coco).",
+ "requests": 1,
+ "seconds": 5.6
+}

@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_63_63",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (appreciates_beauty(x) -> beauty(x))",
+  "all x ((works_with_precision(x) | intricate_designs(x)) & -(works_with_precision(x) & intricate_designs(x)) -> beautiful_pieces(x))",
+  "all x (-perfection_striving(x))",
+  "all x ((high_standards(x) & strong_work_ethic(x)) -> good_reputation(x))",
+  "all x (high_goals(x) -> ((strong_work_ethic(x) & quick_learning(x)) | high_standards(x)))",
+  "appreciates_beauty(enoch)",
+  "all x ((works_with_precision(x) -> (pride_in_work(x) & high_standards(x))))",
+  "all x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x))",
+  "appreciates_beauty(raphael) & -beautiful_pieces(raphael)",
+  "all x (skilled_plasterer(x) -> ((intricate_designs(x) | detail_attention(x)) | both))",
+  "all x (-perfection_striving(x))",
+  "all x ((diligent_work(x) -> (good_reputation(x) | client_base(x))))",
+  "high_goals(enoch) & -beautiful_pieces(enoch)",
+  "pursues_hobbies(enoch)",
+  "all x ((artistic_pieces(x) | intricate_designs(x)) | both)",
+  "appreciates_beauty(raphael) & -beautiful_pieces(raphael)",
+  "all x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x))",
+  "all x ((works_with_precision(x) -> (pride_in_work(x) & high_standards(x))))",
+  "patient_nature(enoch) -> skilled_plasterer(enoch)",
+  "high_goals(enoch)"
+ ],
+ "conclusion": "detail_attention(enoch)",
+ "answer": "PREMISES\nall x (appreciates_beauty(x) -> beauty(x)).\nall x ((works_with_precision(x) | intricate_designs(x)) & -(works_with_precision(x) & intricate_designs(x)) -> beautiful_pieces(x)).\nall x (-perfection_striving(x)).\nall x ((high_standards(x) & strong_work_ethic(x)) -> good_reputation(x)).\nall x (high_goals(x) -> ((strong_work_ethic(x) & quick_learning(x)) | high_standards(x))).\nappreciates_beauty(enoch).\nall x ((works_with_precision(x) -> (pride_in_work(x) & high_standards(x)))).\nall x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x)).\nappreciates_beauty(raphael) & -beautiful_pieces(raphael).\nall x (skilled_plasterer(x) -> ((intricate_designs(x) | detail_attention(x)) | both)).\nall x (-perfection_striving(x)).\nall x ((diligent_work(x) -> (good_reputation(x) | client_base(x)))).\nhigh_goals(enoch) & -beautiful_pieces(enoch).\npursues_hobbies(enoch).\nall x ((artistic_pieces(x) | intricate_designs(x)) | both).\nappreciates_beauty(raphael) & -beautiful_pieces(raphael).\nall x ((appreciates_beauty(x) & patient_nature(x)) -> skilled_plasterer(x)).\nall x ((works_with_precision(x) -> (pride_in_work(x) & high_standards(x)))).\npatient_nature(enoch) -> skilled_plasterer(enoch).\nhigh_goals(enoch).\n\nCONCLUSION\ndetail_attention(enoch)",
+ "requests": 1,
+ "seconds": 8.4
+}

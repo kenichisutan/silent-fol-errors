@@ -1,0 +1,14 @@
+{
+ "id": "p04_events",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x (event(x) -> ((happy(x) | sad(x)) & -(happy(x) & sad(x))))",
+  "exists x (event(x) & happy(x))"
+ ],
+ "conclusion": "all x (event(x) -> sad(x))",
+ "answer": "PREMISES\nall x (event(x) -> ((happy(x) | sad(x)) & -(happy(x) & sad(x)))).\nexists x (event(x) & happy(x)).\nCONCLUSION\nall x (event(x) -> sad(x)).",
+ "requests": 1,
+ "seconds": 1.2
+}

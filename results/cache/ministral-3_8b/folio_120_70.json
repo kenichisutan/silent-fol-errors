@@ -1,0 +1,17 @@
+{
+ "id": "folio_120_70",
+ "model": "ministral-3:8b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "badults",
+  "all x (badults -> (starring_members(x, pappys) & sitcom(x) & british(x) & series(x)))",
+  "piloted(badults, july_2013)",
+  "piloted_on(bbc_three, badults)",
+  "script_editor(andrew_collins, badults)"
+ ],
+ "conclusion": "all x (member_of(x, pappys) -> -exists y ((piloted(y, july_2013) & piloted_on(y, bbc_two)) | (piloted(y, july_2013) & piloted_on(y, bbc_three))))",
+ "answer": "PREMISES\nbadults.\nall x (badults -> (starring_members(x, pappys) & sitcom(x) & british(x) & series(x))).\npiloted(badults, july_2013).\npiloted_on(bbc_three, badults).\nscript_editor(andrew_collins, badults).\nCONCLUSION\nall x (member_of(x, pappys) -> -exists y ((piloted(y, july_2013) & piloted_on(y, bbc_two)) | (piloted(y, july_2013) & piloted_on(y, bbc_three)))).",
+ "requests": 4,
+ "seconds": 21.3
+}

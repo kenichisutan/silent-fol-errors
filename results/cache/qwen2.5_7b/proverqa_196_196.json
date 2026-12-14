@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_196_196",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "has_real_world_impact(joaquin)",
+  "intelligent(kenna) | innovative(kenna)",
+  "all x (software_engineer(x) -> ((theoretically_sound(x) | has_practical_experience(x)) & -(theoretically_sound(x) & has_practical_experience(x))))",
+  "learns_programming(kenna)",
+  "joaquin_theoretically_sound_or_real_world_impact -> (theoretically_sound(joaquin) | has_real_world_impact(joaquin)) & -(theoretically_sound(joaquin) & has_real_world_impact(joaquin))",
+  "all x (intelligent(x) | has_practical_experience(x)) & -(intelligent(x) & has_practical_experience(x))",
+  "has_specialized_knowledge(kenna) -> theoretically_sound(kenna) & passionate(kenna)",
+  "works_on_projects(x) -> has_practical_experience(x)",
+  "learns_programming(x) & enjoys_problem_solving(x) -> writes_code(x)",
+  "writes_code(x) -> software_engineer(x)",
+  "software_engineer(x) -> ((theoretically_sound(x) | has_practical_experience(x)) & -(theoretically_sound(x) & has_practical_experience(x)))",
+  "kenna_theoretically_sound_or_real_world_impact -> (theoretically_sound(kenna) | has_real_world_impact(kenna)) & -(theoretically_sound(kenna) & has_real_world_impact(kenna))",
+  "joaquin_has_real_world_impact -> has_real_world_impact(joaquin) & -theoretically_sound(joaquin)",
+  "kenna_theoretically_sound_or_real_world_impact -> (theoretically_sound(kenna) | has_real_world_impact(kenna)) & -(theoretically_sound(kenna) & has_real_world_impact(kenna))",
+  "enjoys_problem_solving(kenna)",
+  "enjoys_problem_solving(caroline)",
+  "writes_code(caroline) -> software_engineer(caroline)",
+  "reads_widely_and_thinks_critically(x) -> intelligent(x)",
+  "learns_programming(joaquin)",
+  "has_real_world_impact(kenna)"
+ ],
+ "conclusion": "- innovative(kenna)",
+ "answer": "PREMISES\nhas_real_world_impact(joaquin).\nintelligent(kenna) | innovative(kenna).\nall x (software_engineer(x) -> ((theoretically_sound(x) | has_practical_experience(x)) & -(theoretically_sound(x) & has_practical_experience(x)))).\nlearns_programming(kenna).\njoaquin_theoretically_sound_or_real_world_impact -> (theoretically_sound(joaquin) | has_real_world_impact(joaquin)) & -(theoretically_sound(joaquin) & has_real_world_impact(joaquin)).\nall x (intelligent(x) | has_practical_experience(x)) & -(intelligent(x) & has_practical_experience(x)).\nhas_specialized_knowledge(kenna) -> theoretically_sound(kenna) & passionate(kenna).\nworks_on_projects(x) -> has_practical_experience(x).\nlearns_programming(x) & enjoys_problem_solving(x) -> writes_code(x).\nwrites_code(x) -> software_engineer(x).\nsoftware_engineer(x) -> ((theoretically_sound(x) | has_practical_experience(x)) & -(theoretically_sound(x) & has_practical_experience(x))).\nkenna_theoretically_sound_or_real_world_impact -> (theoretically_sound(kenna) | has_real_world_impact(kenna)) & -(theoretically_sound(kenna) & has_real_world_impact(kenna)).\njoaquin_has_real_world_impact -> has_real_world_impact(joaquin) & -theoretically_sound(joaquin).\nkenna_theoretically_sound_or_real_world_impact -> (theoretically_sound(kenna) | has_real_world_impact(kenna)) & -(theoretically_sound(kenna) & has_real_world_impact(kenna)).\nenjoys_problem_solving(kenna).\nenjoys_problem_solving(caroline).\nwrites_code(caroline) -> software_engineer(caroline).\nreads_widely_and_thinks_critically(x) -> intelligent(x).\nlearns_programming(joaquin).\nhas_real_world_impact(kenna).\nCONCLUSION\n- innovative(kenna).",
+ "requests": 1,
+ "seconds": 15.6
+}

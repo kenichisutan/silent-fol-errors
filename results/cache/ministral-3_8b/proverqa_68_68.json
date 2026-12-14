@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_68_68",
+ "model": "ministral-3:8b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "-strives_for_recognition(dallas)",
+  "-strives_for_recognition(noel_person)",
+  "all x (noel_person(x) -> ((values_durability(x) | appreciates_impermanence(x)) & -(values_durability(x) & appreciates_impermanence(x))))",
+  "all x (appreciates_impermanence(noel_person(x)) -> ((creates_timeless_masterpieces(x) | finds_moments_of_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_moments_of_beauty(x))))",
+  "demands_high_standards(noel_person)",
+  "dedicates_self_to_craft(noel_person)",
+  "all x (pursues_excellence(noel_person(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x))))",
+  "(seeks_perfection(kaitlyn) | finds_moments_of_beauty(kaitlyn)) & -(seeks_perfection(kaitlyn) & finds_moments_of_beauty(kaitlyn))",
+  "all x (passionate_artist(noel_person(x)) -> (seeks_perfection(x) & demands_high_standards(x)))",
+  "(seeks_perfection(noel_person) | finds_moments_of_beauty(noel_person)) & -(seeks_perfection(noel_person) & finds_moments_of_beauty(noel_person))",
+  "all x (passionate_artist(dallas(x)) -> (seeks_perfection(x) & demands_high_standards(x)))",
+  "-values_durability(kaitlyn)",
+  "all x ((sets_high_goals(x) | dedicates_self_to_craft(x)) -> pursues_excellence(x))",
+  "sets_high_goals(noel_person)",
+  "dedicates_self_to_craft(kaitlyn)",
+  "demands_high_standards(kaitlyn)",
+  "all x ((pours_heart_into_work(x) | expresses_creativity(x)) -> passionate_artist(x))",
+  "all x (pursues_excellence(dallas(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x))))",
+  "(all x ((innovates_recipes(x) | perfects_techniques(x)) & -(innovates_recipes(x) & perfects_techniques(x))) -> pursues_excellence(noel_person(x)))",
+  "all x (appreciates_impermanence(kaitlyn(x)) -> ((creates_timeless_masterpieces(x) | finds_moments_of_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_moments_of_beauty(x))))",
+  "-values_durability(noel_person)"
+ ],
+ "conclusion": "creates_timeless_masterpieces(noel_person)",
+ "answer": "PREMISES\n-strives_for_recognition(dallas).\n-strives_for_recognition(noel_person).\nall x (noel_person(x) -> ((values_durability(x) | appreciates_impermanence(x)) & -(values_durability(x) & appreciates_impermanence(x)))).\nall x (appreciates_impermanence(noel_person(x)) -> ((creates_timeless_masterpieces(x) | finds_moments_of_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_moments_of_beauty(x)))).\ndemands_high_standards(noel_person).\ndedicates_self_to_craft(noel_person).\nall x (pursues_excellence(noel_person(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x)))).\n(seeks_perfection(kaitlyn) | finds_moments_of_beauty(kaitlyn)) & -(seeks_perfection(kaitlyn) & finds_moments_of_beauty(kaitlyn)).\nall x (passionate_artist(noel_person(x)) -> (seeks_perfection(x) & demands_high_standards(x))).\n(seeks_perfection(noel_person) | finds_moments_of_beauty(noel_person)) & -(seeks_perfection(noel_person) & finds_moments_of_beauty(noel_person)).\nall x (passionate_artist(dallas(x)) -> (seeks_perfection(x) & demands_high_standards(x))).\n-values_durability(kaitlyn).\nall x ((sets_high_goals(x) | dedicates_self_to_craft(x)) -> pursues_excellence(x)).\nsets_high_goals(noel_person).\ndedicates_self_to_craft(kaitlyn).\ndemands_high_standards(kaitlyn).\nall x ((pours_heart_into_work(x) | expresses_creativity(x)) -> passionate_artist(x)).\nall x (pursues_excellence(dallas(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x)))).\n(all x ((innovates_recipes(x) | perfects_techniques(x)) & -(innovates_recipes(x) & perfects_techniques(x))) -> pursues_excellence(noel_person(x))).\nall x (appreciates_impermanence(kaitlyn(x)) -> ((creates_timeless_masterpieces(x) | finds_moments_of_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_moments_of_beauty(x)))).\n-values_durability(noel_person).\n\nCONCLUSION\ncreates_timeless_masterpieces(noel_person).",
+ "requests": 4,
+ "seconds": 84.3
+}

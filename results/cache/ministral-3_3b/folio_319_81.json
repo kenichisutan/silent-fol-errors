@@ -1,0 +1,18 @@
+{
+ "id": "folio_319_81",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (baked_sweet(x) -> -spicy(x))",
+  "all x (cupcake(x) -> baked_sweet(x))",
+  "all x (mala_hotpot(x) -> spicy(x))",
+  "all x (baked_by_melissa(x) -> cupcake(x))",
+  "exists x (dried_thai_chilies(x) & (spicy(x) | mala_hotpot(x)))",
+  "exists x (dried_thai_chilies(x) & -baked_sweet(x))"
+ ],
+ "conclusion": "all x (dried_thai_chilies(x) -> mala_hotpot(x))",
+ "answer": "PREMISES\nall x (baked_sweet(x) -> -spicy(x)).\nall x (cupcake(x) -> baked_sweet(x)).\nall x (mala_hotpot(x) -> spicy(x)).\nall x (baked_by_melissa(x) -> cupcake(x)).\nexists x (dried_thai_chilies(x) & (spicy(x) | mala_hotpot(x))).\nexists x (dried_thai_chilies(x) & -baked_sweet(x)).\n\nCONCLUSION\nall x (dried_thai_chilies(x) -> mala_hotpot(x)).",
+ "requests": 3,
+ "seconds": 7.8
+}

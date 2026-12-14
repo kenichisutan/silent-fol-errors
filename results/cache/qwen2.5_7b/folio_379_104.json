@@ -1,0 +1,18 @@
+{
+ "id": "folio_379_104",
+ "model": "qwen2.5:7b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (multiple_birth(x) & siblings(x) -> spend_time_hanging_out(x, siblings(x)))",
+  "all x (siblings(x, y) & multiple_birth(y) -> multiple_birth(x))",
+  "all x (complain_often(x, y) & siblings(x, y) -> multiple_birth(y))",
+  "all x (live_at_home(x) -> -live_with_strangers(x))",
+  "all x (spend_time_hanging_out(x, siblings(x)) -> live_at_home(x))",
+  "(exists y (multiple_birth(y) & live_with_strangers(luke)) | -multiple_birth(luke) & -live_with_strangers(luke))"
+ ],
+ "conclusion": "-multiple_birth(luke) & -complain_often(luke, z)",
+ "answer": "PREMISES\nall x (multiple_birth(x) & siblings(x) -> spend_time_hanging_out(x, siblings(x))).\nall x (siblings(x, y) & multiple_birth(y) -> multiple_birth(x)).\nall x (complain_often(x, y) & siblings(x, y) -> multiple_birth(y)).\nall x (live_at_home(x) -> -live_with_strangers(x)).\nall x (spend_time_hanging_out(x, siblings(x)) -> live_at_home(x)).\n(exists y (multiple_birth(y) & live_with_strangers(luke)) | -multiple_birth(luke) & -live_with_strangers(luke)).\nCONCLUSION\n-multiple_birth(luke) & -complain_often(luke, z).",
+ "requests": 4,
+ "seconds": 16.8
+}

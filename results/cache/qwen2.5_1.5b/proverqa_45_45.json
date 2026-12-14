@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_45_45",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "taytum_eats_insects",
+  "((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x)",
+  "resilient(maximo) -> explores_environments(x) & regenerates_quickly(x)",
+  "thriving_frogs -> resilient(x)",
+  "duke_explores_environments(x) & eats_insects(x) -> balanced(x)",
+  "taytum_lives_in_ponds_or_hibernates_seasonally",
+  "inaya_terrestrial_adaptation(x) | inaya_hibernates_seasonally & -(inaya_terrestrial_adaptation(x) & inaya_hibernates_seasonally) -> terrestrial_adaptation(x)",
+  "webbed_feet(taytum) -> migrates_long_distances(x) | hibernates_seasonally(x) & -(webbed_feet(taytum) & hibernates_seasonally(x)) -> terrestrial_adaptation(x)",
+  "strong_skin(taytum) -> jumps_far(x) & explores_environments(x)",
+  "resilient(taytum) -> explores_environments(x) & regenerates_quickly(x)",
+  "taytum_does_not_migrate_long_distances",
+  "taytum_has_webbed_feet",
+  "taytum_terrestrial_adaptation(x) | taytum_hibernates_seasonally & -(taytum_terrestrial_adaptation(x) & taytum_hibernates_seasonally) -> terrestrial_adaptation(x)",
+  "thriving_frogs -> resilient(x)",
+  "taytum_eats_insects(x) -> balanced(x)",
+  "taytum_is_not_balanced",
+  "taytum_regenerates_quickly",
+  "webbed_feet(taytum) -> (gills(x) | lungs(x)) & -(webbed_feet(taytum) & (gills(x) | lungs(x))) -> thriving(x)"
+ ],
+ "conclusion": "webbed_feet(taytum)",
+ "answer": "PREMISES\ntaytum_eats_insects.\n((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x).\nresilient(maximo) -> explores_environments(x) & regenerates_quickly(x).\nthriving_frogs -> resilient(x).\nduke_explores_environments(x) & eats_insects(x) -> balanced(x).\ntaytum_lives_in_ponds_or_hibernates_seasonally.\ninaya_terrestrial_adaptation(x) | inaya_hibernates_seasonally & -(inaya_terrestrial_adaptation(x) & inaya_hibernates_seasonally) -> terrestrial_adaptation(x).\nwebbed_feet(taytum) -> migrates_long_distances(x) | hibernates_seasonally(x) & -(webbed_feet(taytum) & hibernates_seasonally(x)) -> terrestrial_adaptation(x).\nstrong_skin(taytum) -> jumps_far(x) & explores_environments(x).\nresilient(taytum) -> explores_environments(x) & regenerates_quickly(x).\ntaytum_does_not_migrate_long_distances.\ntaytum_has_webbed_feet.\ntaytum_terrestrial_adaptation(x) | taytum_hibernates_seasonally & -(taytum_terrestrial_adaptation(x) & taytum_hibernates_seasonally) -> terrestrial_adaptation(x).\nthriving_frogs -> resilient(x).\ntaytum_eats_insects(x) -> balanced(x).\ntaytum_is_not_balanced.\ntaytum_regenerates_quickly.\nwebbed_feet(taytum) -> (gills(x) | lungs(x)) & -(webbed_feet(taytum) & (gills(x) | lungs(x))) -> thriving(x).\nCONCLUSION\nwebbed_feet(taytum).",
+ "requests": 4,
+ "seconds": 12.8
+}

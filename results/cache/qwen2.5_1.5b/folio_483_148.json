@@ -1,0 +1,11 @@
+{
+ "id": "folio_483_148",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "PREMISES\nall x (can_vote_us(x) -> can_participate_us_presidential_election(x)).\nall x (citizenship_us(x) -> can_register_us(x)).\neither citizenship_us(x) | taiwanish_citizenship(x).\nno taiwanish_citizenship(x) -> russian_federation_official(x).\nno russian_federation_official(x) -> taiwanish_citizenship(x).\nnot russian_federation_official(y) & not manager_gazprom(y) -> not taiwanish_citizenship(y).\ncan_vote_us(anna) | -works(anna).\nnot works(anna) & citizenship_us(anna) -> can_register_us(anna).\ncan_vote_us(vladimir) -> manager_gazprom(vladimir).\nCONCLUSION\nexists x (can_participate_us_presidential_election(x) & (can_vote_us(x) | -works(x))).\nexists x (can_participate_us_presidential_election(x) & (can_vote_us(x) | -works(x))) & (can_vote_us(vladimir) -> manager_gazprom(vladimir)).",
+ "requests": 1,
+ "seconds": 2.4
+}

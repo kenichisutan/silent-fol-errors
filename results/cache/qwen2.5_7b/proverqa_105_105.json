@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_105_105",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (established_professional(x) | emerging_talent(x)) & -(established_professional(x) & emerging_talent(x))",
+  "all x ((original_ideas(x) & (lasts_impact(x) | inspires_others(x))) & (lasts_impact(x) | inspires_others(x)))",
+  "-works(damon)",
+  "all x (wins_awards(x) -> (recognition(x) | rising_star(x)))",
+  "all x (gifted_individual(x) -> (creative(x) & values_innovation(x)))",
+  "all x (demonstrates_skill(x) -> (recognition(x) | emerging_talent(x)))",
+  "all x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x)",
+  "-damon_lasts_impact",
+  "-fiona_lasts_impact",
+  "all x (enters_industry(x) & strives_recognition(x) -> faces_competition(x))",
+  "-damon_overcomes_obstacles",
+  "all x (established_professional(x) | emerging_talent(x)) & -(established_professional(x) & emerging_talent(x))",
+  "-rog_overcomes_obstacles",
+  "all x (possesses_skill(x) & demonstrates_passion(x) -> gifted_individual(x))",
+  "all x (rising_star(x) & faces_competition(x)) & -(rising_star(x) & faces_competition(x))",
+  "all x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x)",
+  "-damon_inspires_others",
+  "emerging_talent(roger) | rising_star(roger) & -(emerging_talent(roger) & rising_star(roger))",
+  "all x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x)",
+  "-damon_inspires_others"
+ ],
+ "conclusion": "established_professional(damon)",
+ "answer": "PREMISES\nall x (established_professional(x) | emerging_talent(x)) & -(established_professional(x) & emerging_talent(x)).\nall x ((original_ideas(x) & (lasts_impact(x) | inspires_others(x))) & (lasts_impact(x) | inspires_others(x))).\n-works(damon).\nall x (wins_awards(x) -> (recognition(x) | rising_star(x))).\nall x (gifted_individual(x) -> (creative(x) & values_innovation(x))).\nall x (demonstrates_skill(x) -> (recognition(x) | emerging_talent(x))).\nall x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x).\n-damon_lasts_impact.\n-fiona_lasts_impact.\nall x (enters_industry(x) & strives_recognition(x) -> faces_competition(x)).\n-damon_overcomes_obstacles.\nall x (established_professional(x) | emerging_talent(x)) & -(established_professional(x) & emerging_talent(x)).\n-rog_overcomes_obstacles.\nall x (possesses_skill(x) & demonstrates_passion(x) -> gifted_individual(x)).\nall x (rising_star(x) & faces_competition(x)) & -(rising_star(x) & faces_competition(x)).\nall x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x).\n-damon_inspires_others.\nemerging_talent(roger) | rising_star(roger) & -(emerging_talent(roger) & rising_star(roger)).\nall x (emerging_talent(x) | rising_star(x)) & -(emerging_talent(x) & rising_star(x)) -> gifted_individual(x).\n-damon_inspires_others.\nCONCLUSION\nestablished_professional(damon).",
+ "requests": 1,
+ "seconds": 15.0
+}

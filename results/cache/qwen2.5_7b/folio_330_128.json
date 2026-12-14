@@ -1,0 +1,18 @@
+{
+ "id": "folio_330_128",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x (makes_wedding_plans(x) -> engaged(x))",
+  "all x (invites_others(x) -> makes_wedding_plans(x))",
+  "all x (well_attended_wedding(x) -> invites_others(x))",
+  "exists x (well_attended_wedding(x) & larger_family(x))",
+  "engaged(john) -> -invites_others(john) & -makes_wedding_plans(john)",
+  "larger_family(john) -> (well_attended_wedding(john) | invites_others(john))"
+ ],
+ "conclusion": "larger_family(john)",
+ "answer": "PREMISES\nall x (makes_wedding_plans(x) -> engaged(x)).\nall x (invites_others(x) -> makes_wedding_plans(x)).\nall x (well_attended_wedding(x) -> invites_others(x)).\nexists x (well_attended_wedding(x) & larger_family(x)).\nengaged(john) -> -invites_others(john) & -makes_wedding_plans(john).\nlarger_family(john) -> (well_attended_wedding(john) | invites_others(john)).\nCONCLUSION\nlarger_family(john).",
+ "requests": 1,
+ "seconds": 4.8
+}

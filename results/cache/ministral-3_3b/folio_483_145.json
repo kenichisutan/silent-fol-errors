@@ -1,0 +1,19 @@
+{
+ "id": "folio_483_145",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (can_register(x) -> participates_2024(x))",
+  "all x (citizenship_us(x) -> can_register(x))",
+  "all x ((citizenship_us(x) | citizenship_taiwan(x)))",
+  "all x (-citizenship_taiwan(x) -> -citizenship_us(x))",
+  "-citizenship_taiwan(vladimir) & -manager_gazprom(vladimir)",
+  "all x (can_register(x) | official_russia(x))",
+  "can_register(ekaterina)"
+ ],
+ "conclusion": "official_russia(vladimir)",
+ "answer": "PREMISES\nall x (can_register(x) -> participates_2024(x)).\nall x (citizenship_us(x) -> can_register(x)).\nall x ((citizenship_us(x) | citizenship_taiwan(x))).\nall x (-citizenship_taiwan(x) -> -citizenship_us(x)).\n-citizenship_taiwan(vladimir) & -manager_gazprom(vladimir).\nall x (can_register(x) | official_russia(x)).\ncan_register(ekaterina).\nCONCLUSION\nofficial_russia(vladimir).",
+ "requests": 1,
+ "seconds": 2.5
+}

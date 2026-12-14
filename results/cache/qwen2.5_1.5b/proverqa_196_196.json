@@ -1,0 +1,32 @@
+{
+ "id": "proverqa_196_196",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (everyone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience)))",
+  "all x (intelligent(x) | has_practical_experience(x)) & -(intelligent(x) & has_practical_experience(x))",
+  "kenna_is_intelligent_or_innovative(kenna)",
+  "if_caroline_is_software_engineer(caroline) -> (theoretically_sound(caroline) | practical_experience(caroline)) & -(theoretically_sound(caroline) & practical_experience(caroline))",
+  "kenna_leads_programming",
+  "joaquin_is_theoretically_sound_or_has_real_world_impact(joaquin)",
+  "everyone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience))",
+  "if_kenna_has_specialized_knowledge -> (theoretically_sound(kenna) & passionate(kenna))",
+  "anyone_who_works_on_projects_has_practical_experience",
+  "if_kenna_writes_code -> kenna_is_software_engineer",
+  "if_kenna_writes_code -> kenna_is_software_engineer",
+  "if_kenna_is_software_engineer -> (theoretically_sound(kenna) | practical_experience(kenna)) & -(theoretically_sound(kenna) & practical_experience(kenna))",
+  "kenna_is_theoretically_sound_or_has_a_real_world_impact(joaquin)",
+  "kenna_is_theoretically_sound_or_has_a_real_world_impact(kenna)",
+  "kenna_enjoys_problem_solving",
+  "caroline_enjoys_problem_solving",
+  "if_caroline_writes_code -> kenna_is_software_engineer",
+  "if_caroline_reads_widely_and_thinks_critically -> intelligent(kenna)",
+  "joaquin_leads_programming",
+  "kenna_has_a_real_world_impact(joaquin)"
+ ],
+ "conclusion": "exists x (everyone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience)))",
+ "answer": "PREMISES\nall x (everyone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience))).\nall x (intelligent(x) | has_practical_experience(x)) & -(intelligent(x) & has_practical_experience(x)).\nkenna_is_intelligent_or_innovative(kenna).\nif_caroline_is_software_engineer(caroline) -> (theoretically_sound(caroline) | practical_experience(caroline)) & -(theoretically_sound(caroline) & practical_experience(caroline)).\nkenna_leads_programming.\njoaquin_is_theoretically_sound_or_has_real_world_impact(joaquin).\neveryone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience)).\nif_kenna_has_specialized_knowledge -> (theoretically_sound(kenna) & passionate(kenna)).\nanyone_who_works_on_projects_has_practical_experience.\nif_kenna_writes_code -> kenna_is_software_engineer.\nif_kenna_writes_code -> kenna_is_software_engineer.\nif_kenna_is_software_engineer -> (theoretically_sound(kenna) | practical_experience(kenna)) & -(theoretically_sound(kenna) & practical_experience(kenna)).\nkenna_is_theoretically_sound_or_has_a_real_world_impact(joaquin).\nkenna_is_theoretically_sound_or_has_a_real_world_impact(kenna).\nkenna_enjoys_problem_solving.\ncaroline_enjoys_problem_solving.\nif_caroline_writes_code -> kenna_is_software_engineer.\nif_caroline_reads_widely_and_thinks_critically -> intelligent(kenna).\njoaquin_leads_programming.\nkenna_has_a_real_world_impact(joaquin).\nCONCLUSION\nexists x (everyone_is_intelligent_or_has_practical_experience -> (not mutually_exclusive(intelligent, practical_experience))).",
+ "requests": 4,
+ "seconds": 11.4
+}

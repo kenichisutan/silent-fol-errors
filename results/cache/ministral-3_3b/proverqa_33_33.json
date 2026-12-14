@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_33_33",
+ "model": "ministral-3:3b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x ((passionate(x) -> ((successful(x) | inspirational(x)) & -(successful(x) & inspirational(x)))))",
+  "all x ((fruit_farmer(x) -> ((down_to_earth(x) | visionary(x)) & -(down_to_earth(x) & visionary(x)))))",
+  "all x ((down_to_earth(rio) | inspirational(rio)) & -(down_to_earth(rio) & inspirational(rio)))",
+  "all x ((common_sense(rio) | visionary(rio)))",
+  "all x (socializing(rio))",
+  "all x ((passionate(x) -> ((successful(x) | inspirational(x)) & -(successful(x) & inspirational(x)))))",
+  "fruit_farmer(rio)",
+  "all x (exists y (practical_thinker(y) | visionary(y)))",
+  "fruit_farmer(mara)",
+  "all x ((practical_thinker(x) | visionary(x)))",
+  "all x (public_figure(rio) -> (socializing(rio) | values_privacy(rio)))",
+  "socializing(ayleen)",
+  "all x ((determined(rio) | passionate(rio)))",
+  "all x (exists y (practical_thinker(rio) | takes_risk(rio)) & -(practical_thinker(rio) & takes_risk(rio)))",
+  "-all x (takes_risk(x))",
+  "all x ((follows_dreams(x) & helps_others(x)) -> inspirational(x))",
+  "all x ((down_to_earth(x) | inspirational(x)) & -(down_to_earth(x) & inspirational(x)))",
+  "all x ((fruit_farmer(mara) -> (down_to_earth(mara) | visionary(mara)) & -(down_to_earth(mara) & visionary(mara))))"
+ ],
+ "conclusion": "successful(rio) & passionate(rio) & -practical_thinker(rio) & -takes_risk(rio)",
+ "answer": "PREMISES\nall x ((passionate(x) -> ((successful(x) | inspirational(x)) & -(successful(x) & inspirational(x))))).\nall x ((fruit_farmer(x) -> ((down_to_earth(x) | visionary(x)) & -(down_to_earth(x) & visionary(x))))).\nall x ((down_to_earth(rio) | inspirational(rio)) & -(down_to_earth(rio) & inspirational(rio))).\nall x ((common_sense(rio) | visionary(rio))).\nall x (socializing(rio)).\nall x ((passionate(x) -> ((successful(x) | inspirational(x)) & -(successful(x) & inspirational(x))))).\nfruit_farmer(rio).\nall x (exists y (practical_thinker(y) | visionary(y))).\nfruit_farmer(mara).\nall x ((practical_thinker(x) | visionary(x))).\nall x (public_figure(rio) -> (socializing(rio) | values_privacy(rio))).\nsocializing(ayleen).\nall x ((determined(rio) | passionate(rio))).\nall x (exists y (practical_thinker(rio) | takes_risk(rio)) & -(practical_thinker(rio) & takes_risk(rio))).\n-all x (takes_risk(x)).\nall x ((follows_dreams(x) & helps_others(x)) -> inspirational(x)).\nall x ((down_to_earth(x) | inspirational(x)) & -(down_to_earth(x) & inspirational(x))).\nall x ((fruit_farmer(mara) -> (down_to_earth(mara) | visionary(mara)) & -(down_to_earth(mara) & visionary(mara)))).\n\nCONCLUSION\nsuccessful(rio) & passionate(rio) & -practical_thinker(rio) & -takes_risk(rio)",
+ "requests": 4,
+ "seconds": 29.3
+}

@@ -1,0 +1,11 @@
+{
+ "id": "proverqa_50_50",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "PREMISES\n-rudy_examines_soccer.\n-kitten_investigates_human_nature.\n-paislee_never_shapes_minds.\n-paislee_studies_anthropology_or_teaches_philosophy.\n-rudy_never_studies_cosmology.\n-if_rudy_develops_theories, then_he_teaches_philosophy.\n-if_rudy_examines_human_nature, then_he_never_studies_anthropology_or_examines_soccer, but not both.\n-rudy_never_studies_anthropology_or_teaches_philosophy, but not both.\n-briggs_publishes_research.\n-rudy_publishes_research.\n-if_rudy_publishes_research, then_he_never_teaches_philosophy_or_exploring_metaphysics, but not both.\n-if_paislee_understands_existence, then_he_never_studies_cosmology, but both.\n-if_rudy_investigates_human_nature, then_he_never_studies_anthropology_or_examines_soccer, but not both.\n-if_paislee_publishes_research, then_he_never_teaches_philosophy_or_exploring_metaphysics, but not both.\n-if_kitten_investigates_human_nature, then_he_never_studies_anthropology_or_examines_soccer, but not both.\n-rudy_never_studies_anthropology_or_teaches_philosophy, but not both.\n-briggs_never_studies_cosmology.\n-kitten_ponders_questions.\n-if_rudy_understands_existence, then_he_never_shapes_minds, but both.\n-if_rudy_reads_ancient_texts, then_he_never_studies_anthropology_or_develops_theories, but both.\n-if_rudy_ponders_questions, then_he_never_seeks_truth, but both.\n-if_rudy_examines_human_nature, then_he_never_studies_anthropology_or_examines_soccer, but not both.\n-conclusion\n-rudy_never_writes_influential_books.",
+ "requests": 1,
+ "seconds": 4.4
+}

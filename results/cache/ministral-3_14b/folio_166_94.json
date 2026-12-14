@@ -1,0 +1,33 @@
+{
+ "id": "folio_166_94",
+ "model": "ministral-3:14b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "exists x (managed_building(x) & allowed_pet(x))",
+  "all x (rent_apartment_in_managed_building(x) -> requires_deposit(x))",
+  "all x all y (",
+  "(managed_building(x) & rent_apartment_in_managed_building(y, x)) ->",
+  "(security_deposit(y, x) = monthly_rent(x) | security_deposit(y, x) > monthly_rent(x))",
+  ")",
+  "pet(fluffy)",
+  "cat(fluffy)",
+  "pet_owner(tom, fluffy)",
+  "managed_building(olive_garden)",
+  "monthly_rent(olive_garden, dollar_2000)",
+  "dollar_2000 > dollar_1500",
+  "all x all y all z (",
+  "(pet_owner(x, z) & pet(z) & allowed_pet(y) & y = olive_garden &",
+  "security_deposit(x, y) <= dollar_1500) ->",
+  "rent_apartment_in_managed_building(x, y)",
+  ")",
+  "all x all y (",
+  "(managed_building(x) & allowed_pet(x)) ->",
+  "all z (pet(z) -> allowed_move_in_with_pet(z, x))",
+  ")"
+ ],
+ "conclusion": "allowed_move_in_with_pet(fluffy, olive_garden)",
+ "answer": "PREMISES\nexists x (managed_building(x) & allowed_pet(x)).\n\nall x (rent_apartment_in_managed_building(x) -> requires_deposit(x)).\n\nall x all y (\n    (managed_building(x) & rent_apartment_in_managed_building(y, x)) ->\n    (security_deposit(y, x) = monthly_rent(x) | security_deposit(y, x) > monthly_rent(x))\n).\n\npet(fluffy).\ncat(fluffy).\npet_owner(tom, fluffy).\nmanaged_building(olive_garden).\nmonthly_rent(olive_garden, dollar_2000).\ndollar_2000 > dollar_1500.\n\nall x all y all z (\n    (pet_owner(x, z) & pet(z) & allowed_pet(y) & y = olive_garden &\n     security_deposit(x, y) <= dollar_1500) ->\n    rent_apartment_in_managed_building(x, y)\n).\n\nall x all y (\n    (managed_building(x) & allowed_pet(x)) ->\n    all z (pet(z) -> allowed_move_in_with_pet(z, x))\n).\n\nCONCLUSION\nallowed_move_in_with_pet(fluffy, olive_garden).",
+ "requests": 4,
+ "seconds": 52.0
+}

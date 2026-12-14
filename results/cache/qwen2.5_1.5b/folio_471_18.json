@@ -1,0 +1,19 @@
+{
+ "id": "folio_471_18",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (rabbit(x) -> can_be_spotted_near_campus(x) -> cute(x))",
+  "some x (turtle(x) & can_be_spotted_near_campus(x))",
+  "all x ((rabbit(x) | squirrel(x)) & can_be_spotted_near_campus(x) -> (rabbit(x) | squirrel(x)))",
+  "if x (skittish(x) -> not calm(x))",
+  "all x ((plays_chess(x) & can_be_spotted_near_campus(x)) -> not calm(x))",
+  "can_be_spotted_near_campus(rocker)",
+  "not calm(rocker)"
+ ],
+ "conclusion": "not turtle(rocker)",
+ "answer": "PREMISES\nall x (rabbit(x) -> can_be_spotted_near_campus(x) -> cute(x)).\nsome x (turtle(x) & can_be_spotted_near_campus(x)).\nall x ((rabbit(x) | squirrel(x)) & can_be_spotted_near_campus(x) -> (rabbit(x) | squirrel(x))).\nif x (skittish(x) -> not calm(x)).\nall x ((plays_chess(x) & can_be_spotted_near_campus(x)) -> not calm(x)).\ncan_be_spotted_near_campus(rocker).\nnot calm(rocker).\nCONCLUSION\nnot turtle(rocker).",
+ "requests": 4,
+ "seconds": 4.0
+}

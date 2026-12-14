@@ -1,0 +1,17 @@
+{
+ "id": "folio_46_143",
+ "model": "ministral-3:8b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (breeding_back(x) -> artificial_selection(x))",
+  "deliberate_breeding(heck, aurochs) & time_period(1920s)",
+  "animal(heck(x))",
+  "animal(aurochs(x))",
+  "exists x (animal(x) & extinct(x) & resembles(x, aurochs(x)) & breeding_back(x))"
+ ],
+ "conclusion": "exists x (heck(x) & artificial_selection(x))",
+ "answer": "PREMISES\nall x (breeding_back(x) -> artificial_selection(x)).\ndeliberate_breeding(heck, aurochs) & time_period(1920s).\nanimal(heck(x)).\nanimal(aurochs(x)).\nexists x (animal(x) & extinct(x) & resembles(x, aurochs(x)) & breeding_back(x)).\nCONCLUSION\nexists x (heck(x) & artificial_selection(x)).",
+ "requests": 4,
+ "seconds": 13.7
+}

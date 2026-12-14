@@ -1,0 +1,16 @@
+{
+ "id": "folio_58_90",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "book(walden_by_henry_thoreau) & contains_knowledge(walden_by_henry_thoreau)",
+  "all x (reads_book(x, walden_by_henry_thoreau) -> gains_knowledge(x))",
+  "all x (gains_knowledge(x) -> smarter(x))",
+  "reads_book(harry, walden_by_henry_thoreau)"
+ ],
+ "conclusion": "exists x (smarter(x) & gains_knowledge(x))",
+ "answer": "PREMISES\nbook(walden_by_henry_thoreau) & contains_knowledge(walden_by_henry_thoreau).\nall x (reads_book(x, walden_by_henry_thoreau) -> gains_knowledge(x)).\nall x (gains_knowledge(x) -> smarter(x)).\nreads_book(harry, walden_by_henry_thoreau).\nCONCLUSION\nexists x (smarter(x) & gains_knowledge(x)).",
+ "requests": 1,
+ "seconds": 4.5
+}

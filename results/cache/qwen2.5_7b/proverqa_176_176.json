@@ -1,0 +1,24 @@
+{
+ "id": "proverqa_176_176",
+ "model": "qwen2.5:7b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "-learn(pudding)",
+  "all x (cat(x) & lives_in_luxury(x) -> (charming_companion(x) | playful_side(x)))",
+  "all x (many_hobbies(x) -> (curious_nature(x) | learn(x)))",
+  "all x (purr_frequently(x) -> affectionate(x))",
+  "all x (affectionate(x) -> (charming_companion(x) | mischief(x)))",
+  "-(play_outside(pudding) & mischief(pudding))",
+  "all x (charismatic(x) -> (various_interests(x) & charming_companion(x)))",
+  "many_hobbies(pudding)",
+  "all x (curious_nature(x) -> various_interests(x))",
+  "-not healthy",
+  "purr_frequently(pudding)",
+  "all x (play_outside(x) -> healthy(x))"
+ ],
+ "conclusion": "charismatic(pudding)",
+ "answer": "PREMISES\n-learn(pudding).\nall x (cat(x) & lives_in_luxury(x) -> (charming_companion(x) | playful_side(x))).\nall x (many_hobbies(x) -> (curious_nature(x) | learn(x))).\nall x (purr_frequently(x) -> affectionate(x)).\nall x (affectionate(x) -> (charming_companion(x) | mischief(x))).\n-(play_outside(pudding) & mischief(pudding)).\nall x (charismatic(x) -> (various_interests(x) & charming_companion(x))).\nmany_hobbies(pudding).\nall x (curious_nature(x) -> various_interests(x)).\n-not healthy.\npurr_frequently(pudding).\nall x (play_outside(x) -> healthy(x)).\nCONCLUSION\ncharismatic(pudding).",
+ "requests": 4,
+ "seconds": 20.4
+}

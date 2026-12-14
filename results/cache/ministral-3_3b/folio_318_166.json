@@ -1,0 +1,17 @@
+{
+ "id": "folio_318_166",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "exists x (show(x) & airs_at(x, \"8 pm\") & day_of_week(x, \"Monday\") -> gives_roses(x))",
+  "all x ((gives_roses(x) -> bachelor_episode(x)) & bachelor_episode(x) -> real_lives(x))",
+  "all x (real_lives(x) -> reality_tv(x))",
+  "show(breaking_bad)",
+  "-reality_tv(breaking_bad)"
+ ],
+ "conclusion": "all x ((gives_roses(x) -> (airs_at(x, \"8 pm\") & day_of_week(x, \"Monday\"))))",
+ "answer": "PREMISES\nexists x (show(x) & airs_at(x, \"8 pm\") & day_of_week(x, \"Monday\") -> gives_roses(x)).\nall x ((gives_roses(x) -> bachelor_episode(x)) & bachelor_episode(x) -> real_lives(x)).\nall x (real_lives(x) -> reality_tv(x)).\nshow(breaking_bad).\n-reality_tv(breaking_bad).\nCONCLUSION\nall x ((gives_roses(x) -> (airs_at(x, \"8 pm\") & day_of_week(x, \"Monday\")))).",
+ "requests": 1,
+ "seconds": 2.6
+}

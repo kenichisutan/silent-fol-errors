@@ -1,0 +1,27 @@
+{
+ "id": "proverqa_68_68",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "-dallas_strives_for_recognition",
+  "-noel_strives_for_recognition",
+  "all x ((x = noel) -> ((values_durability(x) | appreciates_impermanence(x)) & -(values_durability(x) & appreciates_impermanence(x))))",
+  "all x ((x = noel & appreciates_impermanence(x)) -> ((creates_timeless_masterpieces(x) | finds_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_beauty(x))))",
+  "noel_demands_high_standards",
+  "noel_dedicates_herself_to_craft",
+  "all x ((x = noel & pursues_excellence(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x))))",
+  "kaitlyn_seeks_perfection_or_beauty -> (kaitlyn_seeks_perfection(kaitlyn) | finds_beauty(kaitlyn)) & -(kaitlyn_seeks_perfection(kaitlyn) & finds_beauty(kaitlyn))",
+  "all x ((x = noel & passionate_artist(x)) -> (seeks_perfection(x) & demands_high_standards(x)))",
+  "all x ((x = noel & pursues_excellence(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x))))",
+  "all x ((x = noel & innovates_recipes(x) | perfects_techniques(x)) -> pursues_excellence(x))",
+  "all x ((x = noel & appreciates_impermanence(x)) -> ((creates_timeless_masterpieces(x) | finds_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_beauty(x))))",
+  "noel_sets_high_goals",
+  "kaitlyn_dedicates_herself_to_craft",
+  "kaitlyn_demands_high_standards"
+ ],
+ "conclusion": "creates_timeless_masterpieces(noel)",
+ "answer": "PREMISES\n-dallas_strives_for_recognition.\n-noel_strives_for_recognition.\nall x ((x = noel) -> ((values_durability(x) | appreciates_impermanence(x)) & -(values_durability(x) & appreciates_impermanence(x)))).\nall x ((x = noel & appreciates_impermanence(x)) -> ((creates_timeless_masterpieces(x) | finds_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_beauty(x)))).\nnoel_demands_high_standards.\nnoel_dedicates_herself_to_craft.\nall x ((x = noel & pursues_excellence(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x)))).\nkaitlyn_seeks_perfection_or_beauty -> (kaitlyn_seeks_perfection(kaitlyn) | finds_beauty(kaitlyn)) & -(kaitlyn_seeks_perfection(kaitlyn) & finds_beauty(kaitlyn)).\nall x ((x = noel & passionate_artist(x)) -> (seeks_perfection(x) & demands_high_standards(x))).\nall x ((x = noel & pursues_excellence(x)) -> ((passionate_artist(x) | strives_for_recognition(x)) & -(passionate_artist(x) & strives_for_recognition(x)))).\nall x ((x = noel & innovates_recipes(x) | perfects_techniques(x)) -> pursues_excellence(x)).\nall x ((x = noel & appreciates_impermanence(x)) -> ((creates_timeless_masterpieces(x) | finds_beauty(x)) & -(creates_timeless_masterpieces(x) & finds_beauty(x)))).\nnoel_sets_high_goals.\nkaitlyn_dedicates_herself_to_craft.\nkaitlyn_demands_high_standards.\nCONCLUSION\ncreates_timeless_masterpieces(noel).",
+ "requests": 1,
+ "seconds": 15.2
+}

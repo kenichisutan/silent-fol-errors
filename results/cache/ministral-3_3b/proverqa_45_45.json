@@ -1,0 +1,27 @@
+{
+ "id": "proverqa_45_45",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "eats_insects(taytum)",
+  "all x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x)) -> thrives(x))",
+  "all x (resilient(x) -> ((explores_env(x) & regenerates(x)) & -regenerates(x)))",
+  "all x (thrives(x) -> resilient(x))",
+  "all x ((explores_env(x) & eats_insects(x)) -> balanced(x))",
+  "all x ((lives_in_ponds(x) | hibernates(x)) & -(lives_in_ponds(x) & hibernates(x)))",
+  "all x ((terrestrial_adaptation(x) | hibernates(x)) & -(terrestrial_adaptation(x) & hibernates(x)))",
+  "all x ((webbed_feet(x) -> ((migrates_long(x) | hibernates(x)) & -(migrates_long(x) & hibernates(x)))))",
+  "all x ((strong_skin(x) -> (jumps_far(x) & explores_env(x))))",
+  "all x (resilient(x) -> (explores_env(x) & regenerates(x)))",
+  "-migrates_long(taytum)",
+  "webbed_feet(taytum)",
+  "all x ((aquatic_adaptation(x) | lungs(x)) -> thrives(x))",
+  "balanced(taytum) -> false",
+  "regenerates(taytum)"
+ ],
+ "conclusion": "aquatic_adaptation(taytum)",
+ "answer": "PREMISES\neats_insects(taytum).\nall x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x)) -> thrives(x)).\nall x (resilient(x) -> ((explores_env(x) & regenerates(x)) & -regenerates(x))).\nall x (thrives(x) -> resilient(x)).\nall x ((explores_env(x) & eats_insects(x)) -> balanced(x)).\nall x ((lives_in_ponds(x) | hibernates(x)) & -(lives_in_ponds(x) & hibernates(x))).\nall x ((terrestrial_adaptation(x) | hibernates(x)) & -(terrestrial_adaptation(x) & hibernates(x))).\nall x ((webbed_feet(x) -> ((migrates_long(x) | hibernates(x)) & -(migrates_long(x) & hibernates(x))))).\nall x ((strong_skin(x) -> (jumps_far(x) & explores_env(x)))).\nall x (resilient(x) -> (explores_env(x) & regenerates(x))).\n-migrates_long(taytum).\nwebbed_feet(taytum).\nall x ((aquatic_adaptation(x) | lungs(x)) -> thrives(x)).\nbalanced(taytum) -> false.\nregenerates(taytum).\nCONCLUSION\naquatic_adaptation(taytum).",
+ "requests": 1,
+ "seconds": 6.4
+}

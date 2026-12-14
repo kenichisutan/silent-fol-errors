@@ -1,0 +1,17 @@
+{
+ "id": "folio_442_64",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (brown_swiss_cattle(x) -> cow(x))",
+  "exists x (pet(x) & brown_swiss_cattle(x))",
+  "all x (cow(x) -> domesticated_animal(x))",
+  "all x (-domesticated_animal(x) -> -cow(x))",
+  "alligator(ted)"
+ ],
+ "conclusion": "pet(ted) & brown_swiss_cattle(ted)",
+ "answer": "PREMISES\nall x (brown_swiss_cattle(x) -> cow(x)).\nexists x (pet(x) & brown_swiss_cattle(x)).\nall x (cow(x) -> domesticated_animal(x)).\nall x (-domesticated_animal(x) -> -cow(x)).\nalligator(ted).\nCONCLUSION\npet(ted) & brown_swiss_cattle(ted).",
+ "requests": 1,
+ "seconds": 1.8
+}

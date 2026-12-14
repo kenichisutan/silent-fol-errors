@@ -1,0 +1,18 @@
+{
+ "id": "folio_350_42",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (zaha_adores(x) -> interesting_geometries(x))",
+  "all x (brutalist(x) & max_adores(x) -> -interesting_geometries(x))",
+  "all x (max_adores(x) -> (zaha_adores(x) | kelly_adores(x)))",
+  "all x (kelly_adores(x) -> evocative(x))",
+  "all x (kelly_adores(x) -> dreamy(x))",
+  "all x ((max_adores(x) & interesting_geometries(x)) -> (brutalist(x) & evocative(x)))"
+ ],
+ "conclusion": "exists x (max_adores(x) -> (evocative(x) | dreamy(x)))",
+ "answer": "PREMISES\nall x (zaha_adores(x) -> interesting_geometries(x)).\nall x (brutalist(x) & max_adores(x) -> -interesting_geometries(x)).\nall x (max_adores(x) -> (zaha_adores(x) | kelly_adores(x))).\nall x (kelly_adores(x) -> evocative(x)).\nall x (kelly_adores(x) -> dreamy(x)).\nall x ((max_adores(x) & interesting_geometries(x)) -> (brutalist(x) & evocative(x))).\nCONCLUSION\nexists x (max_adores(x) -> (evocative(x) | dreamy(x))).",
+ "requests": 1,
+ "seconds": 5.5
+}

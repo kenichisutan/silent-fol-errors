@@ -1,0 +1,22 @@
+{
+ "id": "folio_379_103",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (born_in_multiple_birth(x) -> spends_time_with_siblings(x))",
+  "all x ((born_in_multiple_birth(x) & has_siblings(x)) -> born_in_multiple_birth(x))",
+  "all x ((complains_about_siblings(x) & has_siblings(x)) -> born_in_multiple_birth(x))",
+  "all x ((lives_at_home(x) -> does_not_live_with_strangers(x)))",
+  "all x ((spends_time_with_siblings(x) -> often_lives_at_home(x)))",
+  "luke(born_in_multiple_birth(x) -> (lives_with_strangers(x) | -(born_in_multiple_birth(x) & lives_with_strangers(x))))",
+  "luke(not_born_in_multiple_birth(x) -> -(born_in_multiple_birth(x) & not_lives_with_strangers(x)))",
+  "luke(complains_about_siblings(x) -> has_siblings(x))",
+  "luke(lives_at_home(x) -> -(lives_at_home(x) & lives_with_strangers(x)))",
+  "luke(spend_time_with_siblings(x) -> often_lives_at_home(x))"
+ ],
+ "conclusion": "exists x (luke(x) -> (complains_about_siblings(x) & has_siblings(x)))",
+ "answer": "PREMISES\nall x (born_in_multiple_birth(x) -> spends_time_with_siblings(x)).\nall x ((born_in_multiple_birth(x) & has_siblings(x)) -> born_in_multiple_birth(x)).\nall x ((complains_about_siblings(x) & has_siblings(x)) -> born_in_multiple_birth(x)).\nall x ((lives_at_home(x) -> does_not_live_with_strangers(x))).\nall x ((spends_time_with_siblings(x) -> often_lives_at_home(x))).\nluke(born_in_multiple_birth(x) -> (lives_with_strangers(x) | -(born_in_multiple_birth(x) & lives_with_strangers(x)))).\nluke(not_born_in_multiple_birth(x) -> -(born_in_multiple_birth(x) & not_lives_with_strangers(x))).\nluke(complains_about_siblings(x) -> has_siblings(x)).\nluke(lives_at_home(x) -> -(lives_at_home(x) & lives_with_strangers(x))).\nluke(spend_time_with_siblings(x) -> often_lives_at_home(x)).\nCONCLUSION\nexists x (luke(x) -> (complains_about_siblings(x) & has_siblings(x))).",
+ "requests": 4,
+ "seconds": 7.4
+}

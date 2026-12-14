@@ -1,0 +1,11 @@
+{
+ "id": "folio_219_39",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "Premises:\nmusic_piece(Symphony No. 9).\nwrites_music(Composers).\nwrites(Symphony No. 9, Beethoven).\npremiered(Symphony No. 9, Vienna Music Society).\norchestra(Vienna Music Society).\nleads(Vienna Music Society, Beethoven).\nconductors(Orchestra).\nCONCLUSION\nnot(conductors(Beethoven)).",
+ "requests": 1,
+ "seconds": 1.2
+}

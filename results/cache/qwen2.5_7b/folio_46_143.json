@@ -1,0 +1,17 @@
+{
+ "id": "folio_46_143",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (breeding_back(x) -> artificial_selection(x))",
+  "artificial_selection(heck_cattle_bred_back_in_1920s)",
+  "all x (heck_cattle(x) -> animal(x))",
+  "all x (aurochs(x) -> animal(x))",
+  "exists x (animal(x) & to_be_bred_back(x) & resembles_extinct_animal(x))"
+ ],
+ "conclusion": "exists x (heck_cattle(x) & artificial_selection(x))",
+ "answer": "PREMISES\nall x (breeding_back(x) -> artificial_selection(x)).\nartificial_selection(heck_cattle_bred_back_in_1920s).\nall x (heck_cattle(x) -> animal(x)).\nall x (aurochs(x) -> animal(x)).\nexists x (animal(x) & to_be_bred_back(x) & resembles_extinct_animal(x)).\nCONCLUSION\nexists x (heck_cattle(x) & artificial_selection(x)).",
+ "requests": 1,
+ "seconds": 3.6
+}

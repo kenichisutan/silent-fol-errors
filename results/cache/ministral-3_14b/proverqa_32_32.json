@@ -1,0 +1,31 @@
+{
+ "id": "proverqa_32_32",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "hides_in_vegetation(ariana)",
+  "all x ((frog(x) & damp_environment(x)) -> (hides_in_vegetation(x) | burrows_into_soil(x)))",
+  "inhabits_forests(cairo)",
+  "all x ((small_sized(x) & frog(x)) -> (lives_on_land(x) & eats_insects(x)))",
+  "-jumps_long_distance(cairo)",
+  "agile(ariana)",
+  "all x ((agile(x) & frog(x)) -> ((swims_efficiently(x) | jumps_long_distance(x)) & -(swims_efficiently(x) & jumps_long_distance(x))))",
+  "(frog(cairo) & (burrows_into_soil(cairo) | hibernates_underground(cairo)))",
+  "hides_in_vegetation(cairo)",
+  "all x (((breathes_air(x) | inhabits_forests(x)) & -(breathes_air(x) & inhabits_forests(x))) -> lives_on_land(x))",
+  "agile(cairo)",
+  "all x ((has_webbed_feet(x) & frog(x)) -> ((hibernates_underground(x) | breathes_air(x)) & -(hibernates_underground(x) & breathes_air(x))))",
+  "all x ((swims_efficiently(x) & frog(x)) -> has_webbed_feet(x))",
+  "all x (((has_powerful_legs(x) | uses_stream_current(x)) & -(has_powerful_legs(x) & uses_stream_current(x))) -> swims_efficiently(x))",
+  "damp_environment(cairo)",
+  "all x ((agile(x) & frog(x)) -> ((swims_efficiently(x) | jumps_long_distance(x)) & -(swims_efficiently(x) & jumps_long_distance(x))))",
+  "((lives_on_land(cairo) | lives_in_water(cairo)) & -(lives_on_land(cairo) & lives_in_water(cairo)))",
+  "all x ((small_sized(x) & frog(x)) -> (hibernates_underground(x) & eats_insects(x)))",
+  "frog(cairo)"
+ ],
+ "conclusion": "lives_in_water(cairo)",
+ "answer": "PREMISES\nhides_in_vegetation(ariana).\nall x ((frog(x) & damp_environment(x)) -> (hides_in_vegetation(x) | burrows_into_soil(x))).\ninhabits_forests(cairo).\nall x ((small_sized(x) & frog(x)) -> (lives_on_land(x) & eats_insects(x))).\n-jumps_long_distance(cairo).\nagile(ariana).\nall x ((agile(x) & frog(x)) -> ((swims_efficiently(x) | jumps_long_distance(x)) & -(swims_efficiently(x) & jumps_long_distance(x)))).\n(frog(cairo) & (burrows_into_soil(cairo) | hibernates_underground(cairo))).\nhides_in_vegetation(cairo).\nall x (((breathes_air(x) | inhabits_forests(x)) & -(breathes_air(x) & inhabits_forests(x))) -> lives_on_land(x)).\nagile(cairo).\nall x ((has_webbed_feet(x) & frog(x)) -> ((hibernates_underground(x) | breathes_air(x)) & -(hibernates_underground(x) & breathes_air(x)))).\nall x ((swims_efficiently(x) & frog(x)) -> has_webbed_feet(x)).\nall x (((has_powerful_legs(x) | uses_stream_current(x)) & -(has_powerful_legs(x) & uses_stream_current(x))) -> swims_efficiently(x)).\ndamp_environment(cairo).\nall x ((agile(x) & frog(x)) -> ((swims_efficiently(x) | jumps_long_distance(x)) & -(swims_efficiently(x) & jumps_long_distance(x)))).\n((lives_on_land(cairo) | lives_in_water(cairo)) & -(lives_on_land(cairo) & lives_in_water(cairo))).\nall x ((small_sized(x) & frog(x)) -> (hibernates_underground(x) & eats_insects(x))).\nfrog(cairo).\nCONCLUSION\nlives_in_water(cairo).",
+ "requests": 1,
+ "seconds": 30.9
+}

@@ -1,0 +1,18 @@
+{
+ "id": "folio_380_1",
+ "model": "ministral-3:3b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (club_member(x) -> (talent_show(x) -> (attends(x) & engaged(x)))))",
+  "all x (club_member(x) -> (talent_show(x) | -talent_show(x)))",
+  "all x (club_member(x) -> -chaperone(x) -> all y (-student(y) | -attends(y)))",
+  "all x ((-inactive(x) & -disinterested(x)) -> chaperone(x))",
+  "all x ((young_child(x) | teenager(x)) & academic_career(x) -> student(x))",
+  "club_member(bonnie) & (attends(bonnie) & engaged(bonnie) & student(bonnie))"
+ ],
+ "conclusion": "talent_show(bonnie)",
+ "answer": "PREMISES\nall x (club_member(x) -> (talent_show(x) -> (attends(x) & engaged(x))))).\nall x (club_member(x) -> (talent_show(x) | -talent_show(x))).\nall x (club_member(x) -> -chaperone(x) -> all y (-student(y) | -attends(y))).\nall x ((-inactive(x) & -disinterested(x)) -> chaperone(x)).\nall x ((young_child(x) | teenager(x)) & academic_career(x) -> student(x)).\nclub_member(bonnie) & (attends(bonnie) & engaged(bonnie) & student(bonnie)).\n\nCONCLUSION\ntalent_show(bonnie).",
+ "requests": 4,
+ "seconds": 11.2
+}

@@ -1,0 +1,16 @@
+{
+ "id": "folio_58_90",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "contains_tons_of_knowledge(book(x))",
+  "all x all y (reads(x, y) -> gains_knowledge(x))",
+  "all x (gains_knowledge(x) -> becomes_smarter(x))",
+  "reads(harry, walden)"
+ ],
+ "conclusion": "all x (becomes_smarter(x) -> gains_knowledge(x))",
+ "answer": "PREMISES\ncontains_tons_of_knowledge(book(x)).\nall x all y (reads(x, y) -> gains_knowledge(x)).\nall x (gains_knowledge(x) -> becomes_smarter(x)).\nreads(harry, walden).\nCONCLUSION\nall x (becomes_smarter(x) -> gains_knowledge(x)).",
+ "requests": 1,
+ "seconds": 2.7
+}

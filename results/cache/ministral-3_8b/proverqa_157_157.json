@@ -1,0 +1,26 @@
+{
+ "id": "proverqa_157_157",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "((roams_freely(zelda) | lives_in_stables(zelda)) & -(roams_freely(zelda) & lives_in_stables(zelda)))",
+  "((roams_freely(zelda) | lives_in_stables(zelda)) & -(roams_freely(zelda) & lives_in_stables(zelda)))",
+  "(all x ((forms_herd(x) | forms_strong_bond_with_humans(x)) & -(forms_herd(x) & forms_strong_bond_with_humans(x))) -> social_animal(x))",
+  "aggressive_nature(zelda)",
+  "roams_freely(zelda)",
+  "(all x (finds_companions(x) | forms_herd(x)))",
+  "((social_animal(zelda) | solitary_creature(zelda)) & -(social_animal(zelda) & solitary_creature(zelda)))",
+  "(all x (enjoys_company(x) | solitary(x)))",
+  "-succeeds_in_company(zelda)",
+  "(all x (solitary(x) | has_companions(x)))",
+  "((forms_herd(brinley) | forms_strong_bond_with_humans(brinley)) & -(forms_herd(brinley) & forms_strong_bond_with_humans(brinley))) -> social_animal(brinley)",
+  "((gentle_nature(zelda) | aggressive_nature(zelda)) & -(gentle_nature(zelda) & aggressive_nature(zelda))) -> forms_strong_bond_with_humans(zelda)",
+  "-no_companions(zelda)",
+  "((lives_in_stables(zelda) | forms_herd(zelda)) & -(lives_in_stables(zelda) & forms_herd(zelda))) -> succeeds_in_company(zelda)"
+ ],
+ "conclusion": "-gentle_nature(zelda)",
+ "answer": "PREMISES\n((roams_freely(zelda) | lives_in_stables(zelda)) & -(roams_freely(zelda) & lives_in_stables(zelda))).\n((roams_freely(zelda) | lives_in_stables(zelda)) & -(roams_freely(zelda) & lives_in_stables(zelda))).\n(all x ((forms_herd(x) | forms_strong_bond_with_humans(x)) & -(forms_herd(x) & forms_strong_bond_with_humans(x))) -> social_animal(x)).\naggressive_nature(zelda).\nroams_freely(zelda).\n(all x (finds_companions(x) | forms_herd(x))).\n((social_animal(zelda) | solitary_creature(zelda)) & -(social_animal(zelda) & solitary_creature(zelda))).\n(all x (enjoys_company(x) | solitary(x))).\n-succeeds_in_company(zelda).\n(all x (solitary(x) | has_companions(x))).\n((forms_herd(brinley) | forms_strong_bond_with_humans(brinley)) & -(forms_herd(brinley) & forms_strong_bond_with_humans(brinley))) -> social_animal(brinley).\n((gentle_nature(zelda) | aggressive_nature(zelda)) & -(gentle_nature(zelda) & aggressive_nature(zelda))) -> forms_strong_bond_with_humans(zelda).\n-no_companions(zelda).\n((lives_in_stables(zelda) | forms_herd(zelda)) & -(lives_in_stables(zelda) & forms_herd(zelda))) -> succeeds_in_company(zelda).\n\nCONCLUSION\n-gentle_nature(zelda).",
+ "requests": 1,
+ "seconds": 17.9
+}

@@ -1,0 +1,19 @@
+{
+ "id": "folio_435_159",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((student(x) & works_in_library(x)) -> -from_cs_dept(x))",
+  "all x ((student(x) & has_university_pt_job(x)) -> works_in_library(x))",
+  "all x (taking_database_course(x) -> from_cs_dept(x))",
+  "all x (taking_david_class(x) -> taking_database_course(x))",
+  "all x (works_in_lab(x) -> taking_david_class(x))",
+  "student(james) & works_in_lab(james)",
+  "-(works_in_lab(james) & has_university_pt_job(james))"
+ ],
+ "conclusion": "(taking_database_course(james) | has_university_pt_job(james))",
+ "answer": "PREMISES\nall x ((student(x) & works_in_library(x)) -> -from_cs_dept(x)).\nall x ((student(x) & has_university_pt_job(x)) -> works_in_library(x)).\nall x (taking_database_course(x) -> from_cs_dept(x)).\nall x (taking_david_class(x) -> taking_database_course(x)).\nall x (works_in_lab(x) -> taking_david_class(x)).\nstudent(james) & works_in_lab(james).\n-(works_in_lab(james) & has_university_pt_job(james)).\nCONCLUSION\n(taking_database_course(james) | has_university_pt_job(james)).",
+ "requests": 1,
+ "seconds": 10.4
+}

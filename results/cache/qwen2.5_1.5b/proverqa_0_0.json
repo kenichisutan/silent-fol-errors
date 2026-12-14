@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_0_0",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (legend_has_distinctive_marking_or_no_distinctive_marking, but not both)",
+  "legend_is_well-trained",
+  "legend_is_well-trained",
+  "if_legend_has_strong_muscles_or_has_athletic_build, then_legend_is_competitive",
+  "either_araya_has_distinctive_marking_or_no_distinctive_marking, but not both",
+  "if_lucian_has_strong_muscles_or_has_athletic_build, then_lucian_is_competitive",
+  "if_legend_has_strong_hooves_and_powerful_gait, then_legend_can_be_a_champion",
+  "legend_either_eats_nutritious_food_or_has_strong_muscles",
+  "all_large_breed_horses_have_strong_muscles",
+  "if_legend_has_powerful_strides_or_is_highly_energetic, then_he_has_a_racing_background",
+  "araya_has_a_good_temperament",
+  "loyal_is_either_fast_or_has_a_good_temperament, but not both",
+  "loyal_does_not_have_an_athletic_build",
+  "legend_is_either_well-trained_or_has_a_racing_background, but not both",
+  "if_legend_is_a_champion, then_he_either_has_a_unique_color_or_has_a_distinctive_marking",
+  "legend_has_a_good_temperament",
+  "legend_does_not_have_an_athletic_build",
+  "if_legend_has_a_unique_color, then_he_is_either_a_large_breed_or_has_a_racing_background, but not both",
+  "legend_is_either_a_champion_or_fast",
+  "legend_either_has_noble_bloodline_or_a_unique_color",
+  "legend_is_either_fast_or_has_a_good_temperament, but not both"
+ ],
+ "conclusion": "legend_has_a_distinctive_marking",
+ "answer": "PREMISES\nall x (legend_has_distinctive_marking_or_no_distinctive_marking, but not both).\nlegend_is_well-trained.\nlegend_is_well-trained.\nif_legend_has_strong_muscles_or_has_athletic_build, then_legend_is_competitive.\neither_araya_has_distinctive_marking_or_no_distinctive_marking, but not both.\nif_lucian_has_strong_muscles_or_has_athletic_build, then_lucian_is_competitive.\nif_legend_has_strong_hooves_and_powerful_gait, then_legend_can_be_a_champion.\nlegend_either_eats_nutritious_food_or_has_strong_muscles.\nall_large_breed_horses_have_strong_muscles.\nif_legend_has_powerful_strides_or_is_highly_energetic, then_he_has_a_racing_background.\naraya_has_a_good_temperament.\nloyal_is_either_fast_or_has_a_good_temperament, but not both.\nloyal_does_not_have_an_athletic_build.\nlegend_is_either_well-trained_or_has_a_racing_background, but not both.\nif_legend_is_a_champion, then_he_either_has_a_unique_color_or_has_a_distinctive_marking.\nlegend_has_a_good_temperament.\nlegend_does_not_have_an_athletic_build.\nif_legend_has_a_unique_color, then_he_is_either_a_large_breed_or_has_a_racing_background, but not both.\nlegend_is_either_a_champion_or_fast.\nlegend_either_has_noble_bloodline_or_a_unique_color.\nlegend_is_either_fast_or_has_a_good_temperament, but not both.\nCONCLUSION\nlegend_has_a_distinctive_marking.",
+ "requests": 4,
+ "seconds": 10.9
+}

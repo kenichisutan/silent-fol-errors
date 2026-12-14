@@ -1,0 +1,16 @@
+{
+ "id": "folio_79_56",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "striker(robert_lewandowski)",
+  "all x (striker(x) -> soccer_player(x))",
+  "left_bayern(robert_lewandowski)",
+  "all x ((player(x) & left_team(x, y)) -> -plays_for(x, y))"
+ ],
+ "conclusion": "-plays_for(robert_lewandowski, bayern_munchen)",
+ "answer": "PREMISES\nstriker(robert_lewandowski).\nall x (striker(x) -> soccer_player(x)).\nleft_bayern(robert_lewandowski).\nall x ((player(x) & left_team(x, y)) -> -plays_for(x, y)).\n\nCONCLUSION\n-plays_for(robert_lewandowski, bayern_munchen).",
+ "requests": 1,
+ "seconds": 16.9
+}

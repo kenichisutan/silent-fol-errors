@@ -1,0 +1,29 @@
+{
+ "id": "proverqa_32_32",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (frog(x) -> damp_env(x))",
+  "all x (damp_env(x) -> ((vegetation(x) | burrow(x)) & -(vegetation(x) & burrow(x))))",
+  "inhabits(cairo, forest)",
+  "all x (small_frog(x) -> (land_lives(x) & insect_eats(x)))",
+  "all x (-long_jump(cairo))",
+  "all x (agile(cairo))",
+  "burrow(cairo) | hibernates(cairo)",
+  "vegetation(cairo)",
+  "all x (inhabits(x, forest) -> breathes_air(x))",
+  "all x ((breathes_air(x) | inhabits(x, forest)) -> land_lives(x))",
+  "all x (agile(x) -> ((swims_efficiently(x) | long_jump(x)) & -(swims_efficiently(x) & long_jump(x))))",
+  "all x (webbed_feet(x) -> ((hibernates(x) | breathes_air(x)) & -(hibernates(x) & breathes_air(x))))",
+  "all x (swims_efficiently(x) -> webbed_feet(x))",
+  "all x ((powerful_legs(x) | stream_current(x)) -> swims_efficiently(x))",
+  "damp_env(cairo)",
+  "all x ((land_lives(x) | water_lives(x)) & -(land_lives(x) & water_lives(x)))",
+  "vegetation(ariana)"
+ ],
+ "conclusion": "water_lives(cairo)",
+ "answer": "PREMISES\nall x (frog(x) -> damp_env(x)).\nall x (damp_env(x) -> ((vegetation(x) | burrow(x)) & -(vegetation(x) & burrow(x)))).\ninhabits(cairo, forest).\nall x (small_frog(x) -> (land_lives(x) & insect_eats(x))).\nall x (-long_jump(cairo)).\nall x (agile(cairo)).\nburrow(cairo) | hibernates(cairo).\nvegetation(cairo).\nall x (inhabits(x, forest) -> breathes_air(x)).\nall x ((breathes_air(x) | inhabits(x, forest)) -> land_lives(x)).\nall x (agile(x) -> ((swims_efficiently(x) | long_jump(x)) & -(swims_efficiently(x) & long_jump(x)))).\nall x (webbed_feet(x) -> ((hibernates(x) | breathes_air(x)) & -(hibernates(x) & breathes_air(x)))).\nall x (swims_efficiently(x) -> webbed_feet(x)).\nall x ((powerful_legs(x) | stream_current(x)) -> swims_efficiently(x)).\ndamp_env(cairo).\nall x ((land_lives(x) | water_lives(x)) & -(land_lives(x) & water_lives(x))).\nvegetation(ariana).\nCONCLUSION\nwater_lives(cairo).",
+ "requests": 3,
+ "seconds": 25.9
+}

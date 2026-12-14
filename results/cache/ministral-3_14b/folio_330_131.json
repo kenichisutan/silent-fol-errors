@@ -1,0 +1,19 @@
+{
+ "id": "folio_330_131",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((make_wedding_plans(x) & person(x)) -> engaged(x))",
+  "all x (invites_to_ceremony(x) -> make_wedding_plans(x))",
+  "all x (well_attended_wedding(x) -> invites_to_ceremony(x))",
+  "exists x (well_attended_wedding(x) & larger_family(x))",
+  "(engaged(john) -> (-invites_to_ceremony(john) & -make_wedding_plans(john)))",
+  "all x ((larger_family(x) & person(x)) -> (well_attended_wedding(x) | invites_to_ceremony(x)))",
+  "person(john)"
+ ],
+ "conclusion": "-(larger_family(john) | invites_to_ceremony(john))",
+ "answer": "PREMISES\nall x ((make_wedding_plans(x) & person(x)) -> engaged(x)).\nall x (invites_to_ceremony(x) -> make_wedding_plans(x)).\nall x (well_attended_wedding(x) -> invites_to_ceremony(x)).\nexists x (well_attended_wedding(x) & larger_family(x)).\n(engaged(john) -> (-invites_to_ceremony(john) & -make_wedding_plans(john))).\nall x ((larger_family(x) & person(x)) -> (well_attended_wedding(x) | invites_to_ceremony(x))).\nperson(john).\nCONCLUSION\n-(larger_family(john) | invites_to_ceremony(john)).",
+ "requests": 1,
+ "seconds": 10.3
+}

@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_105_105",
+ "model": "ministral-3:8b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "(established_professional(roger) | emerging_talent(roger)) & -(established_professional(roger) & emerging_talent(roger))",
+  "all(u_x)(original_ideas(u_x) -> ((lasting_impact(u_x) | inspires_others(u_x)) & (lasting_impact(u_x) | inspires_others(u_x)))))",
+  "-successful(damon)",
+  "all(u_x)(wins_awards(u_x) -> ((gains_recognition(u_x) | rising_star(u_x)) & (gains_recognition(u_x) | rising_star(u_x)))))",
+  "-creative(damon)",
+  "-inspires_others(roger)",
+  "all(u_x)((rising_star(u_x) & strong_competition(u_x)) -> -u_x)",
+  "all(u_x)((overcomes_obstacles(u_x) | strong_competition(u_x)) & -(overcomes_obstacles(u_x) & strong_competition(u_x)) -> successful(u_x))",
+  "all(u_x)(experienced(u_x) -> ((visionary(u_x) | original_ideas(u_x)) & -(visionary(u_x) & original_ideas(u_x))))",
+  "all(u_x)(gifted(u_x) -> (creative(u_x) & values_innovation(u_x)))",
+  "all(u_x)((demonstrates_skill(damon) -> ((gains_recognition(damon) | emerging_talent(damon)) & (gains_recognition(damon) | emerging_talent(damon)))))",
+  "all(u_x)((emerging_talent(u_x) | rising_star(u_x)) & -(emerging_talent(u_x) & rising_star(u_x)) -> gifted(u_x))",
+  "-lasting_impact(damon)",
+  "-lasting_impact(fiona)",
+  "all(u_x)((enters_industry(u_x) & strives_for_recognition(u_x)) -> strong_competition(u_x))",
+  "-overcomes_obstacles(damon)",
+  "(established_professional(damon) | emerging_talent(damon)) & -(established_professional(damon) & emerging_talent(damon))",
+  "-overcomes_obstacles(roger)",
+  "all(u_x)((possesses_skill(u_x) & demonstrates_passion(u_x)) -> gifted(u_x))",
+  "(rising_star(damon) & strong_competition(damon)) -> -damon",
+  "all(u_x)((emerging_talent(u_x) | rising_star(u_x)) & -(emerging_talent(u_x) & rising_star(u_x)) -> gifted(u_x))"
+ ],
+ "conclusion": "established_professional(damon)",
+ "answer": "PREMISES\n(established_professional(roger) | emerging_talent(roger)) & -(established_professional(roger) & emerging_talent(roger)).\nall(u_x)(original_ideas(u_x) -> ((lasting_impact(u_x) | inspires_others(u_x)) & (lasting_impact(u_x) | inspires_others(u_x))))).\n-successful(damon).\nall(u_x)(wins_awards(u_x) -> ((gains_recognition(u_x) | rising_star(u_x)) & (gains_recognition(u_x) | rising_star(u_x))))).\n-creative(damon).\n-inspires_others(roger).\nall(u_x)((rising_star(u_x) & strong_competition(u_x)) -> -u_x).\nall(u_x)((overcomes_obstacles(u_x) | strong_competition(u_x)) & -(overcomes_obstacles(u_x) & strong_competition(u_x)) -> successful(u_x)).\nall(u_x)(experienced(u_x) -> ((visionary(u_x) | original_ideas(u_x)) & -(visionary(u_x) & original_ideas(u_x)))).\nall(u_x)(gifted(u_x) -> (creative(u_x) & values_innovation(u_x))).\nall(u_x)((demonstrates_skill(damon) -> ((gains_recognition(damon) | emerging_talent(damon)) & (gains_recognition(damon) | emerging_talent(damon))))).\nall(u_x)((emerging_talent(u_x) | rising_star(u_x)) & -(emerging_talent(u_x) & rising_star(u_x)) -> gifted(u_x)).\n-lasting_impact(damon).\n-lasting_impact(fiona).\nall(u_x)((enters_industry(u_x) & strives_for_recognition(u_x)) -> strong_competition(u_x)).\n-overcomes_obstacles(damon).\n(established_professional(damon) | emerging_talent(damon)) & -(established_professional(damon) & emerging_talent(damon)).\n-overcomes_obstacles(roger).\nall(u_x)((possesses_skill(u_x) & demonstrates_passion(u_x)) -> gifted(u_x)).\n(rising_star(damon) & strong_competition(damon)) -> -damon.\nall(u_x)((emerging_talent(u_x) | rising_star(u_x)) & -(emerging_talent(u_x) & rising_star(u_x)) -> gifted(u_x)).\n\nCONCLUSION\nestablished_professional(damon).",
+ "requests": 4,
+ "seconds": 70.4
+}

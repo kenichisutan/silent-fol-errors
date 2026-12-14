@@ -1,0 +1,14 @@
+{
+ "id": "p01_hawks",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x (hawk(x) -> -swims(x))",
+  "exists x (bird(x) & hawk(x))"
+ ],
+ "conclusion": "all x (bird(x) -> swims(x))",
+ "answer": "PREMISES\nall x (hawk(x) -> -swims(x)).\nexists x (bird(x) & hawk(x)).\nCONCLUSION\nall x (bird(x) -> swims(x)).",
+ "requests": 1,
+ "seconds": 1.0
+}

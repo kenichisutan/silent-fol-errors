@@ -1,0 +1,23 @@
+{
+ "id": "proverqa_126_126",
+ "model": "ministral-3:3b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [
+  "king_cruz(x) -> -evaluates_options(x)",
+  "all x ((leadership_skills(x) -> ((wise_decision(x) | empathy(x)) & -(wise_decision(x) & empathy(x)))))",
+  "all x (((analyzes_situations(x) | considers_alternatives(x)) & -(analyzes_situations(x) & considers_alternatives(x))) -> wise_decision(x)))",
+  "leadership_skills(king_cruz)",
+  "all x (good_judgment(x) -> wise_decision(x))",
+  "all x ((seeks_counsel(x) -> (evaluates_options(x) | good_judgment(x)))))",
+  "king_quinn(x) -> -rules_wisely(x)",
+  "all x ((leadership_skills(x) -> ((wise_decision(x) | empathy(x)) & -(wise_decision(x) & empathy(x)))))",
+  "king_cruz(seeks_counsel)",
+  "king_adriana(x) -> -evaluates_options(x)",
+  "all x ((consider_others(x) | understands_feelings(x)) -> empathy(x))"
+ ],
+ "conclusion": "king_cruz(x) -> ((prosperity(x) | unity(x)))",
+ "answer": "PREMISES\nking_cruz(x) -> -evaluates_options(x).\nall x (leadership_skills(x) -> ((wise_decision(x) | empathy(x)) & -(wise_decision(x) & empathy(x)))).\nall x (((analyzes_situations(x) | considers_alternatives(x)) & -(analyzes_situations(x) & considers_alternatives(x))) -> wise_decision(x)).\nleadership_skills(king_cruz).\nall x (good_judgment(x) -> wise_decision(x)).\nall x ((seeks_counsel(x) -> (evaluates_options(x) | good_judgment(x)))).\nking_quinn(x) -> -rules_wisely(x).\nall x (leadership_skills(x) -> ((wise_decision(x) | empathy(x)) & -(wise_decision(x) & empathy(x)))).\nking_cruz(seeks_counsel).\nking_adriana(x) -> -evaluates_options(x).\nall x ((consider_others(x) | understands_feelings(x)) -> empathy(x)).\n\nCONCLUSION\nking_cruz(x) -> ((just_ruler(x) -> (prosperity(x) | unity(x)))).\n\n*(Note: Assuming \"just ruler\" implies the given conditions, and \"just_ruler(x)\" is a placeholder for the conclusion's premise.)*\n\n---\n**Corrected version for clarity and Prover9 compatibility:**\n\nPREMISES\nking_cruz(x) -> -evaluates_options(x).\nall x (leadership_skills(x) -> ((wise_decision(x) | empathy(x)) & -(wise_decision(x) & empathy(x)))).\nall x (((analyzes_situations(x) | considers_alternatives(x)) & -(analyzes_situations(x) & considers_alternatives(x))) -> wise_decision(x)).\nleadership_skills(king_cruz).\nall x (good_judgment(x) -> wise_decision(x)).\nall x ((seeks_counsel(x) -> (evaluates_options(x) | good_judgment(x)))).\nking_quinn(x) -> -rules_wisely(x).\nking_cruz(seeks_counsel).\nking_adriana(x) -> -evaluates_options(x).\nall x ((consider_others(x) | understands_feelings(x)) -> empathy(x)).\n\nCONCLUSION\nking_cruz(x) -> just_ruler(x) -> ((prosperity(x) | unity(x))).\n\n*(If \"just ruler\" is a predicate, replace with `all x (just_ruler(x) -> ((prosperity(x) | unity(x))))`.)*",
+ "requests": 2,
+ "seconds": 16.4
+}

@@ -1,0 +1,18 @@
+{
+ "id": "folio_330_128",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((makes_wedding_plans(x) -> engaged(x)))",
+  "all x (invites_to_ceremony(x) -> makes_wedding_plans(x))",
+  "all x ((has_well_attended_wedding(x) -> invites_to_ceremony(x)))",
+  "exists x ((has_well_attended_wedding(x) & has_larger_family(x)))",
+  "all x ((engaged(john) -> -(invites_friends_to_ceremony(john) & makes_wedding_plans(john))))",
+  "all x ((has_larger_family(john) -> (has_well_attended_wedding(john) | invites_friends_to_ceremony(john))))"
+ ],
+ "conclusion": "has_larger_family(john)",
+ "answer": "PREMISES\nall x ((makes_wedding_plans(x) -> engaged(x))).\nall x (invites_to_ceremony(x) -> makes_wedding_plans(x)).\nall x ((has_well_attended_wedding(x) -> invites_to_ceremony(x))).\nexists x ((has_well_attended_wedding(x) & has_larger_family(x))).\nall x ((engaged(john) -> -(invites_friends_to_ceremony(john) & makes_wedding_plans(john)))).\nall x ((has_larger_family(john) -> (has_well_attended_wedding(john) | invites_friends_to_ceremony(john)))).\nCONCLUSION\nhas_larger_family(john).",
+ "requests": 1,
+ "seconds": 6.8
+}

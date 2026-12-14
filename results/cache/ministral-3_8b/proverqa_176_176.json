@@ -1,0 +1,24 @@
+{
+ "id": "proverqa_176_176",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x (cat(x) -> (lives_in_luxury(x) -> ((charming_companion(x) | playful_side(x)) & -(charming_companion(x) & playful_side(x)))))",
+  "all x ((many_hobbies(pudding) -> ((curious_nature(pudding) | enjoys_learning(pudding)) & -(curious_nature(pudding) & enjoys_learning(pudding)))))",
+  "all x ((purrs_frequently(x) & cat(x)) -> affectionate(x))",
+  "all x ((affectionate(pudding) -> ((charming_companion(pudding) | gets_into_mischief(pudding)) & -(charming_companion(pudding) & gets_into_mischief(pudding)))))",
+  "(plays_outside(pudding) | gets_into_mischief(pudding))",
+  "all x ((charismatic(pudding) -> (explores_various_interests(pudding) & charming_companion(pudding))))",
+  "many_hobbies(pudding)",
+  "all x ((curious_nature(pudding) -> explores_various_interests(pudding)))",
+  "-healthy(pudding)",
+  "purrs_frequently(pudding) & cat(pudding)",
+  "all x ((plays_outside(pudding) -> healthy(pudding)))",
+  "-enjoys_learning(pudding)"
+ ],
+ "conclusion": "charismatic(pudding)",
+ "answer": "PREMISES\nall x (cat(x) -> (lives_in_luxury(x) -> ((charming_companion(x) | playful_side(x)) & -(charming_companion(x) & playful_side(x))))).\nall x ((many_hobbies(pudding) -> ((curious_nature(pudding) | enjoys_learning(pudding)) & -(curious_nature(pudding) & enjoys_learning(pudding))))).\nall x ((purrs_frequently(x) & cat(x)) -> affectionate(x)).\nall x ((affectionate(pudding) -> ((charming_companion(pudding) | gets_into_mischief(pudding)) & -(charming_companion(pudding) & gets_into_mischief(pudding))))).\n(plays_outside(pudding) | gets_into_mischief(pudding)).\nall x ((charismatic(pudding) -> (explores_various_interests(pudding) & charming_companion(pudding)))).\nmany_hobbies(pudding).\nall x ((curious_nature(pudding) -> explores_various_interests(pudding))).\n-healthy(pudding).\npurrs_frequently(pudding) & cat(pudding).\nall x ((plays_outside(pudding) -> healthy(pudding))).\n-enjoys_learning(pudding).\nCONCLUSION\ncharismatic(pudding).",
+ "requests": 3,
+ "seconds": 43.2
+}

@@ -1,0 +1,23 @@
+{
+ "id": "proverqa_126_126",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "-levaluates_options(king_cruz)",
+  "all x ((has_leadership_skills(x) & -levaluates_options(x)) -> ((makes_wise_decisions(x) | shows_empathy(x)) & -(makes_wise_decisions(x) & shows_empathy(x))))",
+  "all x (((analyzes_situations(x) | considers_alternatives(x)) & -(analyzes_situations(x) & considers_alternatives(x))) -> makes_wise_decisions(x))",
+  "has_leadership_skills(king_cruz)",
+  "all x (possesses_good_judgment(x) -> makes_wise_decisions(x))",
+  "all x (seeks_counsel(x) -> (evaluates_options(x) | possesses_good_judgment(x) | (evaluates_options(x) & possesses_good_judgment(x))))",
+  "-rules_wisely(king_quinn)",
+  "all x ((has_leadership_skills(x) & -levaluates_options(x)) -> ((makes_wise_decisions(x) | shows_empathy(x)) & -(makes_wise_decisions(x) & shows_empathy(x))))",
+  "seeks_counsel(king_cruz)",
+  "-levaluates_options(king_adriana)",
+  "all x ((considers_others(x) | understands_feelings(x)) -> shows_empathy(x))"
+ ],
+ "conclusion": "all x ((is_just_ruler(x) & x = king_cruz) -> (brings_prosperity(x) | forges_unity(x) | (brings_prosperity(x) & forges_unity(x))))",
+ "answer": "PREMISES\n-levaluates_options(king_cruz).\nall x ((has_leadership_skills(x) & -levaluates_options(x)) -> ((makes_wise_decisions(x) | shows_empathy(x)) & -(makes_wise_decisions(x) & shows_empathy(x)))).\nall x (((analyzes_situations(x) | considers_alternatives(x)) & -(analyzes_situations(x) & considers_alternatives(x))) -> makes_wise_decisions(x)).\nhas_leadership_skills(king_cruz).\nall x (possesses_good_judgment(x) -> makes_wise_decisions(x)).\nall x (seeks_counsel(x) -> (evaluates_options(x) | possesses_good_judgment(x) | (evaluates_options(x) & possesses_good_judgment(x)))).\n-rules_wisely(king_quinn).\nall x ((has_leadership_skills(x) & -levaluates_options(x)) -> ((makes_wise_decisions(x) | shows_empathy(x)) & -(makes_wise_decisions(x) & shows_empathy(x)))).\nseeks_counsel(king_cruz).\n-levaluates_options(king_adriana).\nall x ((considers_others(x) | understands_feelings(x)) -> shows_empathy(x)).\n\nCONCLUSION\nall x ((is_just_ruler(x) & x = king_cruz) -> (brings_prosperity(x) | forges_unity(x) | (brings_prosperity(x) & forges_unity(x)))).",
+ "requests": 1,
+ "seconds": 23.2
+}

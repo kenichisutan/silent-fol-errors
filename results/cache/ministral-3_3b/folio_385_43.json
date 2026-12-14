@@ -1,0 +1,19 @@
+{
+ "id": "folio_385_43",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (ranked_highly_wta(x) -> active_major(x))",
+  "all x (lost_to_igat_roland(x) -> ranked_highly_wta(x))",
+  "all x (female_roland(x) -> lost_to_igat_roland(x))",
+  "all x (tennis_roland(x) -> (female_roland(x) | male_roland(x)))",
+  "all x (male_roland(x) -> lost_to_nadal(x))",
+  "all x ((ranked_highly_wta(x) | lost_to_nadal(x)) -> -male_roland(x))",
+  "tennis_roland(coco_gauff)"
+ ],
+ "conclusion": "active_major(coco_gauff)",
+ "answer": "PREMISES\nall x (ranked_highly_wta(x) -> active_major(x)).\nall x (lost_to_igat_roland(x) -> ranked_highly_wta(x)).\nall x (female_roland(x) -> lost_to_igat_roland(x)).\nall x (tennis_roland(x) -> (female_roland(x) | male_roland(x))).\nall x (male_roland(x) -> lost_to_nadal(x)).\nall x ((ranked_highly_wta(x) | lost_to_nadal(x)) -> -male_roland(x)).\ntennis_roland(coco_gauff).\nCONCLUSION\nactive_major(coco_gauff).",
+ "requests": 1,
+ "seconds": 3.3
+}

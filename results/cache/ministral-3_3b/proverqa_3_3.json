@@ -1,0 +1,22 @@
+{
+ "id": "proverqa_3_3",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (reads_often(x) -> exists y (follows_experience(y) | trusts_instinct(y)))",
+  "all x (follows_experience(x) -> -trusts_instinct(x))",
+  "all x (-follows_experience(x) -> -analytical(x))",
+  "all x ((learns_quickly(x) | good_memory(x)) -> analytical(x))",
+  "all x (good_memory(x) -> ((rational(x) | intuitive(x)) & -(rational(x) & intuitive(x))))",
+  "reads_often(marlon) & -follows_experience(marlon)",
+  "all x ((values_insight(x) -> ((listens_carefully(x) & trusts_instinct(x)))))",
+  "all x (trusts_instinct(x) -> intuitive(x))",
+  "all x (rational(x) | emotional(x))",
+  "learns_quickly(marlon)"
+ ],
+ "conclusion": "exists x (patient(x) & emotional(x))",
+ "answer": "PREMISES\nall x (reads_often(x) -> exists y (follows_experience(y) | trusts_instinct(y))).\nall x (follows_experience(x) -> -trusts_instinct(x)).\nall x (-follows_experience(x) -> -analytical(x)).\nall x ((learns_quickly(x) | good_memory(x)) -> analytical(x)).\nall x (good_memory(x) -> ((rational(x) | intuitive(x)) & -(rational(x) & intuitive(x)))).\nreads_often(marlon) & -follows_experience(marlon).\nall x ((values_insight(x) -> ((listens_carefully(x) & trusts_instinct(x))))).\nall x (trusts_instinct(x) -> intuitive(x)).\nall x (rational(x) | emotional(x)).\nlearns_quickly(marlon).\n\nCONCLUSION\nexists x (patient(x) & emotional(x)).",
+ "requests": 1,
+ "seconds": 4.2
+}

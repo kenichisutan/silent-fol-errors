@@ -1,0 +1,18 @@
+{
+ "id": "folio_379_104",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((multiple_birth(x) & siblings(x)) -> ((hangs_out(x) | plays_with(x)) & -siblings(x)))",
+  "all x ((siblings_born_together(x) -> multiple_birth(x)))",
+  "all x ((complains_annoying(x) -> siblings_born_together(x)))",
+  "all x ((lives_at_home(x) -> -lives_with_strangers(x)))",
+  "all x ((hangs_out(x) | plays_with(x)) -> lives_at_home(x))",
+  "multiple_birth(luke) & lives_with_strangers(luke) | -multiple_birth(luke) & -lives_with_strangers(luke)"
+ ],
+ "conclusion": "-(multiple_birth(luke) & complains_annoying(luke))",
+ "answer": "PREMISES\nall x ((multiple_birth(x) & siblings(x)) -> ((hangs_out(x) | plays_with(x)) & -siblings(x))).\nall x ((siblings_born_together(x) -> multiple_birth(x))).\nall x ((complains_annoying(x) -> siblings_born_together(x))).\nall x ((lives_at_home(x) -> -lives_with_strangers(x))).\nall x ((hangs_out(x) | plays_with(x)) -> lives_at_home(x)).\nmultiple_birth(luke) & lives_with_strangers(luke) | -multiple_birth(luke) & -lives_with_strangers(luke).\n\nCONCLUSION\n-(multiple_birth(luke) & complains_annoying(luke)).",
+ "requests": 1,
+ "seconds": 3.2
+}

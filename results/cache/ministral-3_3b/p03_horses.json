@@ -1,0 +1,14 @@
+{
+ "id": "p03_horses",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (horse(x) -> has_hooves(x))",
+  "all x (human(x) -> -has_hooves(x))"
+ ],
+ "conclusion": "-plant(x)",
+ "answer": "PREMISES\nall x (horse(x) -> has_hooves(x)).\nall x (human(x) -> -has_hooves(x)).\nCONCLUSION\n-plant(x).",
+ "requests": 1,
+ "seconds": 0.8
+}

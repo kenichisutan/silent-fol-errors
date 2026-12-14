@@ -1,0 +1,26 @@
+{
+ "id": "proverqa_157_157",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "andi either roams freely | lives in stables",
+  "zelda either roams freely | lives in stables",
+  "if zelda either forms a herd | forms a strong bond with humans (but not both), then she is a social animal",
+  "zelda has an aggressive nature",
+  "zelda roams freely",
+  "every horse either finds companions | forms a herd",
+  "for zelda, she is either a social animal | a solitary creature, but not both",
+  "every horse either enjoys the company of others | is solitary",
+  "zelda does not thrive in company",
+  "every horse is either solitary | has companions",
+  "if brinley either forms a herd | forms a strong bond with humans (but not both), then she is a social animal",
+  "if zelda either has a gentle nature | an aggressive nature (but not both), then she forms a strong bond with humans",
+  "zelda does not have companions",
+  "if zelda either lives in stables | forms a herd (but not both), then she thrives in company"
+ ],
+ "conclusion": "exists x (andi x & -has_gentle_nature(x))",
+ "answer": "PREMISES\nandi either roams freely | lives in stables.\nzelda either roams freely | lives in stables.\nif zelda either forms a herd | forms a strong bond with humans (but not both), then she is a social animal.\nzelda has an aggressive nature.\nzelda roams freely.\nevery horse either finds companions | forms a herd.\nfor zelda, she is either a social animal | a solitary creature, but not both.\nevery horse either enjoys the company of others | is solitary.\nzelda does not thrive in company.\nevery horse is either solitary | has companions.\nif brinley either forms a herd | forms a strong bond with humans (but not both), then she is a social animal.\nif zelda either has a gentle nature | an aggressive nature (but not both), then she forms a strong bond with humans.\nzelda does not have companions.\nif zelda either lives in stables | forms a herd (but not both), then she thrives in company.\nCONCLUSION\nexists x (andi x & -has_gentle_nature(x)).",
+ "requests": 4,
+ "seconds": 6.8
+}

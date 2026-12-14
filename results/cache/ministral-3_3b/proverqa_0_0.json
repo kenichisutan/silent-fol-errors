@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_0_0",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (-competitive(x) -> -distinctive_marking(x))",
+  "all x ((distinctive_marking(x) | -distinctive_marking(x)) & -(distinctive_marking(x) & -distinctive_marking(x)))",
+  "all x ((loyal(x) -> well_trained(x)))",
+  "well_trained(legend)",
+  "all x (((strong_muscles(x) | athletic_build(x)) -> competitive(x)))",
+  "all x ((strong_hooves(x) & powerful_gait(x) -> champion(x)))",
+  "all x ((eats_nutritious_food(x) | strong_muscles(x)))",
+  "all x (large_breed(x) -> strong_muscles(x))",
+  "all x ((powerful_strides(x) | highly_energetic(x)) -> racing_background(x))",
+  "distinctive_marking(araya)",
+  "all x ((loyal(x) -> ((fast(x) | good_temperament(x)) & -(fast(x) & good_temperament(x)))))",
+  "all x ((well_trained(x) | racing_background(x)) & -(well_trained(x) & racing_background(x)))",
+  "all x ((champion(x) -> ((unique_color(x) | distinctive_marking(x)) & -(unique_color(x) & distinctive_marking(x)))))",
+  "good_temperament(legend)",
+  "-loyal(araya)",
+  "all x ((unique_color(x) -> ((large_breed(x) | racing_background(x)) & -(large_breed(x) & racing_background(x)))))",
+  "exists y (fast(y) | champion(y))",
+  "exists y (noble_bloodline(y) | unique_color(y))",
+  "well_trained(legend) & -racing_background(legend)",
+  "good_temperament(legend) & -fast(legend)",
+  "all x (loyal(x) -> -works(x))"
+ ],
+ "conclusion": "distinctive_marking(legend)",
+ "answer": "PREMISES\nall x (-competitive(x) -> -distinctive_marking(x)).\nall x ((distinctive_marking(x) | -distinctive_marking(x)) & -(distinctive_marking(x) & -distinctive_marking(x))).\nall x ((loyal(x) -> well_trained(x))).\nwell_trained(legend).\nall x (((strong_muscles(x) | athletic_build(x)) -> competitive(x))).\nall x ((strong_hooves(x) & powerful_gait(x) -> champion(x))).\nall x ((eats_nutritious_food(x) | strong_muscles(x))).\nall x (large_breed(x) -> strong_muscles(x)).\nall x ((powerful_strides(x) | highly_energetic(x)) -> racing_background(x)).\ndistinctive_marking(araya).\nall x ((loyal(x) -> ((fast(x) | good_temperament(x)) & -(fast(x) & good_temperament(x))))).\nall x ((well_trained(x) | racing_background(x)) & -(well_trained(x) & racing_background(x))).\nall x ((champion(x) -> ((unique_color(x) | distinctive_marking(x)) & -(unique_color(x) & distinctive_marking(x))))).\ngood_temperament(legend).\n-loyal(araya).\nall x ((unique_color(x) -> ((large_breed(x) | racing_background(x)) & -(large_breed(x) & racing_background(x))))).\nexists y (fast(y) | champion(y)).\nexists y (noble_bloodline(y) | unique_color(y)).\nwell_trained(legend) & -racing_background(legend).\ngood_temperament(legend) & -fast(legend).\nall x (loyal(x) -> -works(x)).\n\nCONCLUSION\ndistinctive_marking(legend).",
+ "requests": 3,
+ "seconds": 31.9
+}

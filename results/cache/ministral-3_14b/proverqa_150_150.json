@@ -1,0 +1,26 @@
+{
+ "id": "proverqa_150_150",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "-empowers_families(jemma)",
+  "all x (((drives_social_change(x) | advocates_for_rights(x)) & -(drives_social_change(x) & advocates_for_rights(x))) -> makes_difference(x))",
+  "all x (fosters_connection(x) -> (leads_by_example(x) | drives_social_change(x)))",
+  "all x (((designs_neighborhoods(x) | creates_communities(x)) & -(designs_neighborhoods(x) & creates_communities(x))) -> fosters_connection(x))",
+  "all x ((provides_shelter(x) -> (empowers_families(x) | builds_homes(x))))",
+  "all x (builds_homes(x) -> ((creates_communities(x) | inspires_others(x)) & -(creates_communities(x) & inspires_others(x))))",
+  "(pursues_innovation(jemma) | drives_social_change(jemma))",
+  "-makes_difference(jemma)",
+  "-supports_local_initiatives(jemma)",
+  "all x ((works_for_non_profit(x) -> ((provides_shelter(x) | supports_local_initiatives(x)) & -(provides_shelter(x) & supports_local_initiatives(x)))))",
+  "-advocates_for_rights(jemma)",
+  "-leads_by_example(jemma)",
+  "works_for_non_profit(jemma)",
+  "designs_neighborhoods(jemma)"
+ ],
+ "conclusion": "inspires_others(jemma)",
+ "answer": "PREMISES\n-empowers_families(jemma).\nall x (((drives_social_change(x) | advocates_for_rights(x)) & -(drives_social_change(x) & advocates_for_rights(x))) -> makes_difference(x)).\nall x (fosters_connection(x) -> (leads_by_example(x) | drives_social_change(x))).\nall x (((designs_neighborhoods(x) | creates_communities(x)) & -(designs_neighborhoods(x) & creates_communities(x))) -> fosters_connection(x)).\nall x ((provides_shelter(x) -> (empowers_families(x) | builds_homes(x)))).\nall x (builds_homes(x) -> ((creates_communities(x) | inspires_others(x)) & -(creates_communities(x) & inspires_others(x)))).\n(pursues_innovation(jemma) | drives_social_change(jemma)).\n-makes_difference(jemma).\n-supports_local_initiatives(jemma).\nall x ((works_for_non_profit(x) -> ((provides_shelter(x) | supports_local_initiatives(x)) & -(provides_shelter(x) & supports_local_initiatives(x))))).\n-advocates_for_rights(jemma).\n-leads_by_example(jemma).\nworks_for_non_profit(jemma).\ndesigns_neighborhoods(jemma).\nCONCLUSION\ninspires_others(jemma).",
+ "requests": 1,
+ "seconds": 21.4
+}

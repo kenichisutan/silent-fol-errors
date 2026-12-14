@@ -1,0 +1,17 @@
+{
+ "id": "folio_46_143",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (breed_back(x) -> (artificial_selection(x) & domestic_animal(x)))",
+  "breed_back(heck_cattle)",
+  "animal(heck_cattle)",
+  "all x (aurochs(x) -> extinct_animal(x))",
+  "exists x ((animal(x) & breed_back(x)) -> extinct_animal(x))"
+ ],
+ "conclusion": "exists x (artificial_selection(heck_cattle))",
+ "answer": "PREMISES\nall x (breed_back(x) -> (artificial_selection(x) & domestic_animal(x))).\nbreed_back(heck_cattle).\nanimal(heck_cattle).\nall x (aurochs(x) -> extinct_animal(x)).\nexists x ((animal(x) & breed_back(x)) -> extinct_animal(x)).\nCONCLUSION\nexists x (artificial_selection(heck_cattle)).",
+ "requests": 2,
+ "seconds": 3.7
+}

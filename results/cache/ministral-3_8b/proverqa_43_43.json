@@ -1,0 +1,25 @@
+{
+ "id": "proverqa_43_43",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((chemical_engineer(x) & solves_complex_problems(x)) -> (enhances_water_treatment(x) & improves_public_health(x)))",
+  "-advances_industrial_processes(luv)",
+  "-conducts_academic_research(luv)",
+  "solves_complex_problems(luv)",
+  "-conducts_academic_research(veronica)",
+  "all x (can_purify_contaminated_water(x) -> enhances_water_treatment(x))",
+  "all x ((chemical_engineer(x) & (creates_demulsifying_agents(x) | improves_environmental_sustainability(x))) -> reduces_pollution(x))",
+  "studies_emulsions(luv) | experiments_with_chemicals(luv) -> creates_demulsifying_agents(luv)",
+  "(creates_demulsifying_agents(koen) | enhances_water_treatment(koen))",
+  "all x (chemical_engineer(x) -> ((designs_ecofriendly_products(x) | conducts_academic_research(x)) & -(designs_ecofriendly_products(x) & conducts_academic_research(x))))",
+  "all x ((develops_innovative_techniques(luv) -> ((improves_environmental_sustainability(luv) | advances_industrial_processes(luv)) & -(improves_environmental_sustainability(luv) & advances_industrial_processes(luv)))))",
+  "solves_complex_problems(veronica)",
+  "(designs_ecofriendly_products(luv) | reduces_pollution(luv)) & -(designs_ecofriendly_products(luv) & reduces_pollution(luv))"
+ ],
+ "conclusion": "-develops_innovative_techniques(luv)",
+ "answer": "PREMISES\nall x ((chemical_engineer(x) & solves_complex_problems(x)) -> (enhances_water_treatment(x) & improves_public_health(x))).\n-advances_industrial_processes(luv).\n-conducts_academic_research(luv).\nsolves_complex_problems(luv).\n-conducts_academic_research(veronica).\nall x (can_purify_contaminated_water(x) -> enhances_water_treatment(x)).\nall x ((chemical_engineer(x) & (creates_demulsifying_agents(x) | improves_environmental_sustainability(x))) -> reduces_pollution(x)).\nstudies_emulsions(luv) | experiments_with_chemicals(luv) -> creates_demulsifying_agents(luv).\n(creates_demulsifying_agents(koen) | enhances_water_treatment(koen)).\nall x (chemical_engineer(x) -> ((designs_ecofriendly_products(x) | conducts_academic_research(x)) & -(designs_ecofriendly_products(x) & conducts_academic_research(x)))).\nall x ((develops_innovative_techniques(luv) -> ((improves_environmental_sustainability(luv) | advances_industrial_processes(luv)) & -(improves_environmental_sustainability(luv) & advances_industrial_processes(luv))))).\nsolves_complex_problems(veronica).\n(designs_ecofriendly_products(luv) | reduces_pollution(luv)) & -(designs_ecofriendly_products(luv) & reduces_pollution(luv)).\n\nCONCLUSION\n-develops_innovative_techniques(luv).",
+ "requests": 3,
+ "seconds": 51.0
+}

@@ -1,0 +1,23 @@
+{
+ "id": "folio_166_94",
+ "model": "ministral-3:8b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "exists x (managed_building(x) & pet(fluffy) & in_building(fluffy, x))",
+  "all x (rents_apartment(x) -> (managed_building(x) & requires_deposit(x)))",
+  "all x (managed_building(x) -> (deposit(x) = rent(x) | deposit(x) > rent(x)))",
+  "pet(fluffy)",
+  "cat(fluffy)",
+  "managed_building(olive_garden)",
+  "rent(olive_garden, two_thousand)",
+  "greater_than(two_thousand, fifteen_hundred)",
+  "all x ((allows_pet(x, fluffy) & deposit(x) <= fifteen_hundred) -> rents_apartment(tom))",
+  "all x ((managed_building(x) & pet(fluffy)) -> allows_pet(x, fluffy))",
+  "all x (managed_building(x) -> monthly_rent(x, rent(x)))"
+ ],
+ "conclusion": "rents_apartment(tom)",
+ "answer": "PREMISES\nexists x (managed_building(x) & pet(fluffy) & in_building(fluffy, x)).\nall x (rents_apartment(x) -> (managed_building(x) & requires_deposit(x))).\nall x (managed_building(x) -> (deposit(x) = rent(x) | deposit(x) > rent(x))).\npet(fluffy).\ncat(fluffy).\nmanaged_building(olive_garden).\nrent(olive_garden, two_thousand).\ngreater_than(two_thousand, fifteen_hundred).\nall x ((allows_pet(x, fluffy) & deposit(x) <= fifteen_hundred) -> rents_apartment(tom)).\nall x ((managed_building(x) & pet(fluffy)) -> allows_pet(x, fluffy)).\nall x (managed_building(x) -> monthly_rent(x, rent(x))).\n\nCONCLUSION\nrents_apartment(tom).",
+ "requests": 4,
+ "seconds": 26.3
+}

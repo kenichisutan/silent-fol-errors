@@ -1,0 +1,19 @@
+{
+ "id": "folio_385_43",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((ranked_highly_by_wta(x) -> most_active_major_tennis_player(x)))",
+  "all x ((lost_to_iga_swiatek_roland_garros_2022(x) -> ranked_highly_by_wta(x)))",
+  "all x (female_tennis_player_roland_garros_2022(x) -> lost_to_iga_swiatek_roland_garros_2022(x))",
+  "all x (tennis_player_roland_garros_2022(x) -> (female_tennis_player_roland_garros_2022(x) | male_tennis_player_roland_garros_2022(x)))",
+  "all x (male_tennis_player_roland_garros_2022(x) -> lost_to_rafael_nadal(x))",
+  "all x (((ranked_highly_by_wta(x) | lost_to_rafael_nadal(x)) -> -male_tennis_player_roland_garros_2022(x)))",
+  "tennis_player_roland_garros_2022(coco_gauff)"
+ ],
+ "conclusion": "most_active_major_tennis_player(coco_gauff)",
+ "answer": "PREMISES\nall x ((ranked_highly_by_wta(x) -> most_active_major_tennis_player(x))).\nall x ((lost_to_iga_swiatek_roland_garros_2022(x) -> ranked_highly_by_wta(x))).\nall x (female_tennis_player_roland_garros_2022(x) -> lost_to_iga_swiatek_roland_garros_2022(x)).\nall x (tennis_player_roland_garros_2022(x) -> (female_tennis_player_roland_garros_2022(x) | male_tennis_player_roland_garros_2022(x))).\nall x (male_tennis_player_roland_garros_2022(x) -> lost_to_rafael_nadal(x)).\nall x (((ranked_highly_by_wta(x) | lost_to_rafael_nadal(x)) -> -male_tennis_player_roland_garros_2022(x))).\ntennis_player_roland_garros_2022(coco_gauff).\nCONCLUSION\nmost_active_major_tennis_player(coco_gauff).",
+ "requests": 1,
+ "seconds": 18.4
+}

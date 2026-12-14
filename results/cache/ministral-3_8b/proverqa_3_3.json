@@ -1,0 +1,22 @@
+{
+ "id": "proverqa_3_3",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "reads_often(marlon)",
+  "(all x ((follows_experience(x) | trusts_instinct(x)) & -(follows_experience(x) & trusts_instinct(x))))",
+  "-follows_experience(marlon)",
+  "-analytical(marlon)",
+  "(all x ((learns_quickly(x) | good_memory(x)) -> analytical(x)))",
+  "(all x (good_memory(x) -> ((rational(x) | intuitive(x)) & -(rational(x) & intuitive(x)))))",
+  "(all x (reads_often(x) -> learns_quickly(x)))",
+  "(all x (values_insight(x) -> (listens_carefully(x) & trusts_instinct(x))))",
+  "(all x (trusts_instinct(x) -> intuitive(x)))",
+  "(all x ((rational(x) | emotional(x)) & -(rational(x) & emotional(x))))"
+ ],
+ "conclusion": "emotional(marlon_patients)",
+ "answer": "PREMISES\nreads_often(marlon).\n(all x ((follows_experience(x) | trusts_instinct(x)) & -(follows_experience(x) & trusts_instinct(x)))).\n-follows_experience(marlon).\n-analytical(marlon).\n(all x ((learns_quickly(x) | good_memory(x)) -> analytical(x))).\n(all x (good_memory(x) -> ((rational(x) | intuitive(x)) & -(rational(x) & intuitive(x))))).\n(all x (reads_often(x) -> learns_quickly(x))).\n(all x (values_insight(x) -> (listens_carefully(x) & trusts_instinct(x)))).\n(all x (trusts_instinct(x) -> intuitive(x))).\n(all x ((rational(x) | emotional(x)) & -(rational(x) & emotional(x)))).\nCONCLUSION\nemotional(marlon_patients).",
+ "requests": 1,
+ "seconds": 8.6
+}

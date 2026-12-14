@@ -1,0 +1,18 @@
+{
+ "id": "folio_386_172",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((deadly_disease(x) & low_survival_rate(x)) -> deadly_disease(x))",
+  "all x (severe_cancer(x) -> deadly_disease(x))",
+  "all x (bile_duct_cancer(x) -> severe_cancer(x))",
+  "all x (cholangiocarcinoma(x) -> bile_duct_cancer(x))",
+  "mild_flu(flu) & low_survival_rate(flu)",
+  "-(bile_duct_cancer(colorectal_cancer) & low_survival_rate(colorectal_cancer))"
+ ],
+ "conclusion": "(cholangiocarcinoma(colorectal_cancer) & (mild_flu(colorectal_cancer) | bile_duct_cancer(colorectal_cancer)))",
+ "answer": "PREMISES\nall x ((deadly_disease(x) & low_survival_rate(x)) -> deadly_disease(x)).\nall x (severe_cancer(x) -> deadly_disease(x)).\nall x (bile_duct_cancer(x) -> severe_cancer(x)).\nall x (cholangiocarcinoma(x) -> bile_duct_cancer(x)).\nmild_flu(flu) & low_survival_rate(flu).\n-(bile_duct_cancer(colorectal_cancer) & low_survival_rate(colorectal_cancer)).\nCONCLUSION\n(cholangiocarcinoma(colorectal_cancer) & (mild_flu(colorectal_cancer) | bile_duct_cancer(colorectal_cancer))).",
+ "requests": 1,
+ "seconds": 10.5
+}

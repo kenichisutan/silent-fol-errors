@@ -1,0 +1,20 @@
+{
+ "id": "folio_219_37",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "music_piece(symphony_no_9)",
+  "all x (composer(x) -> writes_music_piece(x))",
+  "writes_music_piece(beethoven)",
+  "premiered_by(vienna_music_society, symphony_no_9)",
+  "orchestra(vienna_music_society)",
+  "all x (orchestra(x) -> led_by_conductor(x))",
+  "all x (led_by(x) -> conductor(x))",
+  "leads(beethoven, vienna_music_society)"
+ ],
+ "conclusion": "composer(beethoven)",
+ "answer": "PREMISES\nmusic_piece(symphony_no_9).\nall x (composer(x) -> writes_music_piece(x)).\nwrites_music_piece(beethoven).\npremiered_by(vienna_music_society, symphony_no_9).\norchestra(vienna_music_society).\nall x (orchestra(x) -> led_by_conductor(x)).\nall x (led_by(x) -> conductor(x)).\nleads(beethoven, vienna_music_society).\nCONCLUSION\ncomposer(beethoven).",
+ "requests": 2,
+ "seconds": 4.9
+}

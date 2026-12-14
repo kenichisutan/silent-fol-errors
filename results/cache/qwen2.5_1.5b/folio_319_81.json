@@ -1,0 +1,11 @@
+{
+ "id": "folio_319_81",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "no x (baked_sweets(x) -> spicy(x)).\nall x (cupcake(x) -> baked_sweets(x)).\nall x (spicy(x) -> malay_hotpot(x)).\nall x (product_from_Baked_by_Melissa(x) -> cupcake(x)).\ndried_thai_chilies(spicy(x) | malay_hotpots(x) | -baked_sweets(x)).\nCONCLUSION\nmalay_hotpots(dried_thai_chilies).",
+ "requests": 1,
+ "seconds": 1.0
+}

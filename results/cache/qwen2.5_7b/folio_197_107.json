@@ -1,0 +1,18 @@
+{
+ "id": "folio_197_107",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "costs_gre_test(205) & (205 < 300)",
+  "all x ((costs_gre_test(x) & cheaper(x, 300)) -> provides_financial_aid(x))",
+  "all x (single_parent_family(x) | few_resources(x) -> economic_hardship(x))",
+  "single_parent_family(tom)",
+  "few_resources(tom) & out_of_work(tom_dad)",
+  "taking_gre_test(tom)"
+ ],
+ "conclusion": "-taking_gre_test(x) | -provides_financial_aid(x)",
+ "answer": "PREMISES\ncosts_gre_test(205) & (205 < 300).\nall x ((costs_gre_test(x) & cheaper(x, 300)) -> provides_financial_aid(x)).\nall x (single_parent_family(x) | few_resources(x) -> economic_hardship(x)).\nsingle_parent_family(tom).\nfew_resources(tom) & out_of_work(tom_dad).\ntaking_gre_test(tom).\nCONCLUSION\n-taking_gre_test(x) | -provides_financial_aid(x).",
+ "requests": 3,
+ "seconds": 13.7
+}

@@ -1,0 +1,31 @@
+{
+ "id": "proverqa_77_77",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x ((outperforms_others(x) | gets_recognition(x)) -> inspires_others(x))",
+  "all x ((has_endurance(x) | has_quick_reflexes(x)) -> performs_well(x))",
+  "-leads_team_successfully(jamari)",
+  "all x ((has_endurance(x) | has_good_speed(x)) & -(has_endurance(x) & has_good_speed(x)))",
+  "((excels_under_pressure(martin) | has_strong_technique(martin)) & -(excels_under_pressure(martin) & has_strong_technique(martin)))",
+  "has_quick_reflexes(jamari)",
+  "all x (footballer(x) -> ((has_good_speed(x) | has_good_agility(x)) & -(has_good_speed(x) & has_good_agility(x)) -> false))",
+  "has_strategic_skills(jamari)",
+  "((trains_regularly(jamari) | eats_nutritious_food(jamari)) & -(trains_regularly(jamari) & eats_nutritious_food(jamari))) -> has_endurance(jamari)",
+  "has_quick_reflexes(megan)",
+  "-inspires_others(jamari)",
+  "-inspires_others(aya)",
+  "(has_good_agility(jamari) & has_strong_technique(jamari)) -> outperforms_others(jamari)",
+  "(has_good_agility(martin) & has_strong_technique(martin)) -> outperforms_others(martin)",
+  "((excels_under_pressure(jamari) | has_strong_technique(jamari)) & -(excels_under_pressure(jamari) & has_strong_technique(jamari)))",
+  "-leads_team_successfully(jamari)",
+  "-leads_team_successfully(megan)",
+  "-leads_team_successfully(martin)",
+  "all x ((has_strategic_skills(x) & performs_well(x)) -> leads_team_successfully(x))"
+ ],
+ "conclusion": "footballer(jamari)",
+ "answer": "PREMISES\nall x ((outperforms_others(x) | gets_recognition(x)) -> inspires_others(x)).\nall x ((has_endurance(x) | has_quick_reflexes(x)) -> performs_well(x)).\n-leads_team_successfully(jamari).\nall x ((has_endurance(x) | has_good_speed(x)) & -(has_endurance(x) & has_good_speed(x))).\n((excels_under_pressure(martin) | has_strong_technique(martin)) & -(excels_under_pressure(martin) & has_strong_technique(martin))).\nhas_quick_reflexes(jamari).\nall x (footballer(x) -> ((has_good_speed(x) | has_good_agility(x)) & -(has_good_speed(x) & has_good_agility(x)) -> false)).\nhas_strategic_skills(jamari).\n((trains_regularly(jamari) | eats_nutritious_food(jamari)) & -(trains_regularly(jamari) & eats_nutritious_food(jamari))) -> has_endurance(jamari).\nhas_quick_reflexes(megan).\n-inspires_others(jamari).\n-inspires_others(aya).\n(has_good_agility(jamari) & has_strong_technique(jamari)) -> outperforms_others(jamari).\n(has_good_agility(martin) & has_strong_technique(martin)) -> outperforms_others(martin).\n((excels_under_pressure(jamari) | has_strong_technique(jamari)) & -(excels_under_pressure(jamari) & has_strong_technique(jamari))).\n-leads_team_successfully(jamari).\n-leads_team_successfully(megan).\n-leads_team_successfully(martin).\nall x ((has_strategic_skills(x) & performs_well(x)) -> leads_team_successfully(x)).\n\nCONCLUSION\nfootballer(jamari).",
+ "requests": 1,
+ "seconds": 19.1
+}

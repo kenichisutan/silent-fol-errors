@@ -1,0 +1,18 @@
+{
+ "id": "folio_483_148",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((can_register_to_vote_in_us(x) & us_citizen(x)) -> can_participate_in_2024_us_presidential_election(x))",
+  "all x (us_citizen(x) -> can_register_to_vote_in_us(x))",
+  "all x ((us_citizen(x) | taiwanese_citizen(x)) & -(us_citizen(x) & taiwanese_citizen(x)))",
+  "all x (russian_federation_official(x) -> -taiwanese_citizen(x))",
+  "-taiwanese_citizen(vladimir) & -manager_at_gazprom(vladimir)",
+  "(can_register_to_vote_in_us(ekaterina) | russian_federation_official(ekaterina))"
+ ],
+ "conclusion": "(can_participate_in_2024_us_presidential_election(ekaterina) | manager_at_gazprom(vladimir))",
+ "answer": "PREMISES\nall x ((can_register_to_vote_in_us(x) & us_citizen(x)) -> can_participate_in_2024_us_presidential_election(x)).\nall x (us_citizen(x) -> can_register_to_vote_in_us(x)).\nall x ((us_citizen(x) | taiwanese_citizen(x)) & -(us_citizen(x) & taiwanese_citizen(x))).\nall x (russian_federation_official(x) -> -taiwanese_citizen(x)).\n-taiwanese_citizen(vladimir) & -manager_at_gazprom(vladimir).\n(can_register_to_vote_in_us(ekaterina) | russian_federation_official(ekaterina)).\nCONCLUSION\n(can_participate_in_2024_us_presidential_election(ekaterina) | manager_at_gazprom(vladimir)).",
+ "requests": 1,
+ "seconds": 13.1
+}

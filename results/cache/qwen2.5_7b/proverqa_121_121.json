@@ -1,0 +1,19 @@
+{
+ "id": "proverqa_121_121",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "-gain_confidence(isaac)",
+  "all x ((has_unique_style(x) & -recognition(x)) -> deserves_acclaim(x))",
+  "all x ((deserves_acclaim(x) | praise(x)) -> gain_confidence(x))",
+  "all x (belief(x) | self_doubting(x))",
+  "has_unique_style(isaac)",
+  "(confidence(isaac) | self_doubting(isaac)) & -(confidence(isaac) & self_doubting(isaac))",
+  "self_doubting(isaac) -> -recognition(isaac)"
+ ],
+ "conclusion": "confidence(isaac)",
+ "answer": "PREMISES\n-gain_confidence(isaac).\nall x ((has_unique_style(x) & -recognition(x)) -> deserves_acclaim(x)).\nall x ((deserves_acclaim(x) | praise(x)) -> gain_confidence(x)).\nall x (belief(x) | self_doubting(x)).\nhas_unique_style(isaac).\n(confidence(isaac) | self_doubting(isaac)) & -(confidence(isaac) & self_doubting(isaac)).\nself_doubting(isaac) -> -recognition(isaac).\nCONCLUSION\nconfidence(isaac).",
+ "requests": 1,
+ "seconds": 4.4
+}

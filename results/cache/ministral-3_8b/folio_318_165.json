@@ -1,0 +1,18 @@
+{
+ "id": "folio_318_165",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "exists x (show(x) & airs_at_8pm_monday(x) & gives_roses_on_tv(x))",
+  "all x (gives_roses_on_tv(x) -> bachelor_episode(x))",
+  "all x (bachelor_episode(x) -> portrays_real_people(x))",
+  "all x (portrays_real_people(x) -> reality_tv_show(x))",
+  "show(breaking_bad)",
+  "-reality_tv_show(breaking_bad)"
+ ],
+ "conclusion": "show(breaking_bad) & airs_at_8pm_monday(breaking_bad) & gives_roses_on_tv(breaking_bad)",
+ "answer": "PREMISES\nexists x (show(x) & airs_at_8pm_monday(x) & gives_roses_on_tv(x)).\nall x (gives_roses_on_tv(x) -> bachelor_episode(x)).\nall x (bachelor_episode(x) -> portrays_real_people(x)).\nall x (portrays_real_people(x) -> reality_tv_show(x)).\nshow(breaking_bad).\n-reality_tv_show(breaking_bad).\nCONCLUSION\nshow(breaking_bad) & airs_at_8pm_monday(breaking_bad) & gives_roses_on_tv(breaking_bad).",
+ "requests": 2,
+ "seconds": 12.2
+}

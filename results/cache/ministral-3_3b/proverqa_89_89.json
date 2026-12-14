@@ -1,0 +1,27 @@
+{
+ "id": "proverqa_89_89",
+ "model": "ministral-3:3b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [
+  "all x ((takes_risk(x) | embraces_individuality(x)) -> finds_true_self(x))",
+  "loses_identity(abdullah)",
+  "all x ((artist(x) -> ((chases_passion(x) | pursues_stability(x)) & -(chases_passion(x) & pursues_stability(x)))))",
+  "settles_down(abdullah)",
+  "all x ((explores_cultures(x) | tries_new_adventures(x)) -> - (explores_cultures(x) & tries_new_adventures(x)) -> seeks_new_experiences(x))",
+  "all x ((builds_long_term_goals(x) | prioritizes_security(x)) -> values_stability(x))",
+  "-brefuses_convention(baboo)",
+  "all x ((breaks_rules(x) | conforms_to_society(x)) -> finds_true_self(x))",
+  "all x ((tries_new_adventures(x) & values_stability(x)) -> - (tries_new_adventures(x) & values_stability(x)))",
+  "all x (chases_passion(x) -> follows_heart(x))",
+  "explores_cultures(abdullah)",
+  "settles_down(jianna)",
+  "all x (settles_down(x) -> values_stability(x))",
+  "all x ((conforms_to_society(x) | expresses_freely(x)))",
+  "all x ((finds_true_self(x) -> -loses_identity(x)))"
+ ],
+ "conclusion": "all x ((conforms_to_society(x) | expresses_freely(x)) & -expresses_freely(abdullah) & conforms_to_society(abdullah))",
+ "answer": "PREMISES\nall x ((takes_risk(x) | embraces_individuality(x)) -> finds_true_self(x)).\nloses_identity(abdullah).\nall x (artist(x) -> ((chases_passion(x) | pursues_stability(x)) & -(chases_passion(x) & pursues_stability(x))))).\nsettles_down(abdullah).\nall x ((explores_cultures(x) | tries_new_adventures(x)) -> - (explores_cultures(x) & tries_new_adventures(x)) -> seeks_new_experiences(x)).\nall x ((builds_long_term_goals(x) | prioritizes_security(x)) -> values_stability(x)).\nall x (artist(x) -> ((chases_passion(x) | pursues_stability(x)) & -(chases_passion(x) & pursues_stability(x)))).\nsettles_down(abdullah) -> values_stability(abdullah).\nall x ((breaks_rules(x) | conforms_to_society(x)) -> finds_true_self(x)).\nall x ((tries_new_adventures(x) & values_stability(x)) -> - (tries_new_adventures(x) & values_stability(x))).\nall x (chases_passion(x) -> follows_heart(x)).\nexplores_cultures(abdullah).\nall x ((-brefuses_convention(x) | seeks_new_experiences(x)) -> chases_passion(x)).\nall x ((trusts_intuition(x) | listens_to_instincts(x)) -> - (trusts_intuition(x) & listens_to_instincts(x)) -> follows_heart(x)).\nall x (curious(x) -> seeks_new_experiences(x)).\nloses_identity(mylah).\nsettles_down(abdullah).\nall x ((conforms_to_society(x) | expresses_freely(x))).\nall x ((finds_true_self(x) -> -loses_identity(x))).\n\nCONCLUSION\nall x ((conforms_to_society(x) & -expresses_freely(x)) | finds_true_self(abdullah)).\n-expresses_freely(abdullah) & conforms_to_society(abdullah) & -finds_true_self(abdullah)",
+ "requests": 3,
+ "seconds": 27.7
+}

@@ -1,0 +1,14 @@
+{
+ "id": "p06_pets",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (cat(x) -> mammal(x))",
+  "exists x (pet(x) -> -mammal(x))"
+ ],
+ "conclusion": "all x (pet(x) -> -cat(x))",
+ "answer": "PREMISES\nall x (cat(x) -> mammal(x)).\nexists x (pet(x) -> -mammal(x)).\nCONCLUSION\nall x (pet(x) -> -cat(x)).",
+ "requests": 1,
+ "seconds": 0.9
+}

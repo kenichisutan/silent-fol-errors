@@ -1,0 +1,20 @@
+{
+ "id": "folio_219_37",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "music_piece(symphony_no_9)",
+  "all x (composer(x) -> writes_music_pieces(x))",
+  "writes_music_pieces(beethoven)",
+  "premiered_by(symphony_no_9, vienna_music_society)",
+  "orchestra(vienna_music_society)",
+  "leads(x, y) -> conductor_of(x, y)",
+  "leads(beethoven, vienna_music_society)",
+  "all x (orchestra(x) -> exists y (conductor_of(y, x)))"
+ ],
+ "conclusion": "composer(beethoven)",
+ "answer": "PREMISES\nmusic_piece(symphony_no_9).\nall x (composer(x) -> writes_music_pieces(x)).\nwrites_music_pieces(beethoven).\npremiered_by(symphony_no_9, vienna_music_society).\norchestra(vienna_music_society).\nleads(x, y) -> conductor_of(x, y).\nleads(beethoven, vienna_music_society).\nall x (orchestra(x) -> exists y (conductor_of(y, x))).\nCONCLUSION\ncomposer(beethoven).",
+ "requests": 1,
+ "seconds": 4.0
+}

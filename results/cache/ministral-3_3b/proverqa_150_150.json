@@ -1,0 +1,29 @@
+{
+ "id": "proverqa_150_150",
+ "model": "ministral-3:3b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (jefferson(x) -> -empowers_families(x))",
+  "all x (jefferson(x) -> ((social_change(x) | rights_advocacy(x)) & -(social_change(x) & rights_advocacy(x))) -> makes_difference(x))",
+  "all x (connection_fosters(x) -> (either_example(x) | social_change(x)))",
+  "all x (builds_homes(x) -> (either_communities(x) | inspires_others(x)) & -(communities_creates(x) & inspires_others(x)))",
+  "all x (provides_shelter(x) -> (empowers_families(x) | builds_homes(x)))",
+  "all x (empowers_families(x) | builds_homes(x) | both_empowers_and_builds(x))",
+  "all x (designs_neighborhoods(x) | communities_creates(x) -> connection_fosters(x))",
+  "all x (non_profit(x) -> (provides_shelter(x) | supports_local_initiatives(x)) & -(provides_shelter(x) & supports_local_initiatives(x)))",
+  "-jefferson -> -empowers_families(jefferson)",
+  "social_change(jefferson) | rights_advocacy(jefferson) -> makes_difference(jefferson)",
+  "-jefferson -> makes_difference(jefferson)",
+  "connection_fosters(jefferson) -> either_example(jefferson)",
+  "-jefferson -> rights_advocacy(jefferson)",
+  "-jefferson -> leads_by_example(jefferson)",
+  "designs_neighborhoods(jefferson)",
+  "jefferson -> (innovation_pursues(jefferson) | social_change(jefferson))",
+  "non_profit(jefferson)"
+ ],
+ "conclusion": "inspires_others(jefferson) & -communities_creates(jefferson)",
+ "answer": "PREMISES\nall x (jefferson(x) -> -empowers_families(x)).\nall x (jefferson(x) -> ((social_change(x) | rights_advocacy(x)) & -(social_change(x) & rights_advocacy(x))) -> makes_difference(x)).\nall x (connection_fosters(x) -> (either_example(x) | social_change(x))).\nall x (builds_homes(x) -> (either_communities(x) | inspires_others(x)) & -(communities_creates(x) & inspires_others(x))).\nall x (provides_shelter(x) -> (empowers_families(x) | builds_homes(x))).\nall x (empowers_families(x) | builds_homes(x) | both_empowers_and_builds(x)).\nall x (designs_neighborhoods(x) | communities_creates(x) -> connection_fosters(x)).\nall x (non_profit(x) -> (provides_shelter(x) | supports_local_initiatives(x)) & -(provides_shelter(x) & supports_local_initiatives(x))).\n-jefferson -> -empowers_families(jefferson).\nsocial_change(jefferson) | rights_advocacy(jefferson) -> makes_difference(jefferson).\n-jefferson -> makes_difference(jefferson).\nconnection_fosters(jefferson) -> either_example(jefferson).\n-jefferson -> rights_advocacy(jefferson).\n-jefferson -> leads_by_example(jefferson).\ndesigns_neighborhoods(jefferson).\njefferson -> (innovation_pursues(jefferson) | social_change(jefferson)).\nnon_profit(jefferson).\n\nCONCLUSION\ninspires_others(jefferson) & -communities_creates(jefferson).",
+ "requests": 4,
+ "seconds": 27.1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "folio_319_81",
+ "model": "ministral-3:8b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [
+  "all x (-spicy(x) -> -baked_sweets(x))",
+  "all x (cupcake(x) -> baked_sweets(x))",
+  "all x (mala_hotpot(x) -> spicy(x))",
+  "all x (from_baked_by_melissa(x) -> cupcake(x))",
+  "all x (spicy(x) | mala_hotpot(x) | -baked_sweets(x))",
+  "dried_thai_chilies(dried_thai_chilies)"
+ ],
+ "conclusion": "mala_hotpot(dried_thai_chilies)",
+ "answer": "PREMISES\nall x (-spicy(x) -> -baked_sweets(x)).\nall x (cupcake(x) -> baked_sweets(x)).\nall x (mala_hotpot(x) -> spicy(x)).\nall x (from_baked_by_melissa(x) -> cupcake(x)).\nall x ((spicy(x) | mala_hotpot(x)) | -baked_sweets(x)).\nCONCLUSION\nmala_hotpot(dried_thai_chilies).\n\n*(Note: Since \"Dried Thai chilies\" is a constant, it is not quantified. The error was due to treating it as a predicate. The corrected version treats it as a constant.)*",
+ "requests": 3,
+ "seconds": 17.1
+}

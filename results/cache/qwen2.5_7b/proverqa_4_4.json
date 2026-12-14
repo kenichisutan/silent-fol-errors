@@ -1,0 +1,31 @@
+{
+ "id": "proverqa_4_4",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (curious(x) -> ((philosophical_thinker(x) | pragmatic_approach(x)) & -(philosophical_thinker(x) & pragmatic_approach(x))))",
+  "explores_questions(aubree)",
+  "all x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x))))",
+  "either_conventional_or_outside_the_box_thinker(joseph)",
+  "explores_questions(steven)",
+  "all x (open_minded(x) -> unconventional_thinker(x))",
+  "all x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x))",
+  "logical_analyzer(joseph)",
+  "seeks_answers(aubree)",
+  "follows_established_rules(aubree)",
+  "all x (explores_questions(x) & seeks_answers(x) -> curious(x))",
+  "either_philosophical_or_astrophysicist(aubree)",
+  "either_conventional_or_unconventional_thinker(aubree)",
+  "follows_established_rules(joseph)",
+  "logical_analyzer(aubree)",
+  "all x (explores_questions(x) & seeks_answers(x) -> curious(x))",
+  "either_philosophical_or_astrophysicist(aubree)",
+  "either_conventional_or_unconventional_thinker(aubree)",
+  "all x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x))))"
+ ],
+ "conclusion": "innovative(aubree)",
+ "answer": "PREMISES\nall x (curious(x) -> ((philosophical_thinker(x) | pragmatic_approach(x)) & -(philosophical_thinker(x) & pragmatic_approach(x)))).\nexplores_questions(aubree).\nall x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x)))).\neither_conventional_or_outside_the_box_thinker(joseph).\nexplores_questions(steven).\nall x (open_minded(x) -> unconventional_thinker(x)).\nall x ((conventional_thinker(x) | unconventional_thinker(x)) & -(conventional_thinker(x) & unconventional_thinker(x)) -> innovative(x)).\nlogical_analyzer(joseph).\nseeks_answers(aubree).\nfollows_established_rules(aubree).\nall x (explores_questions(x) & seeks_answers(x) -> curious(x)).\neither_philosophical_or_astrophysicist(aubree).\neither_conventional_or_unconventional_thinker(aubree).\nfollows_established_rules(joseph).\nlogical_analyzer(aubree).\nall x (explores_questions(x) & seeks_answers(x) -> curious(x)).\neither_philosophical_or_astrophysicist(aubree).\neither_conventional_or_unconventional_thinker(aubree).\nall x (astrophysicist(x) -> ((logical_analyzer(x) | outside_the_box_thinker(x)) & -(logical_analyzer(x) & outside_the_box_thinker(x)))).\nCONCLUSION\ninnovative(aubree).",
+ "requests": 1,
+ "seconds": 12.6
+}

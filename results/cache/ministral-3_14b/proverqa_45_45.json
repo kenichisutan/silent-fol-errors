@@ -1,0 +1,28 @@
+{
+ "id": "proverqa_45_45",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "eats_insects(taytum)",
+  "all x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x)",
+  "all x (resilient(x) -> (explores_environments(x) & regenerates_quickly(x)))",
+  "all x (thrives(x) -> resilient(x))",
+  "all x ((explores_environments(x) & eats_insects(x)) -> balanced(x))",
+  "(ponds(taytum) | hibernates_seasonally(taytum))",
+  "((terrestrial_adaptation(taytum) | hibernates_seasonally(taytum)) & -(terrestrial_adaptation(taytum) & hibernates_seasonally(taytum)))",
+  "all x (webbed_feet(x) -> ((migrates_long_distances(x) | hibernates_seasonally(x)) & -(migrates_long_distances(x) & hibernates_seasonally(x))))",
+  "all x (strong_skin(x) -> (jumps_far(x) & explores_environments(x)))",
+  "all x (resilient(x) -> (explores_environments(x) & regenerates_quickly(x)))",
+  "-migrates_long_distances(taytum)",
+  "webbed_feet(taytum)",
+  "all x ((explores_environments(x) & eats_insects(x)) -> balanced(x))",
+  "-balanced(taytum)",
+  "regenerates_quickly(taytum)",
+  "all x ((gills(x) | lungs(x)) -> thrives(x))"
+ ],
+ "conclusion": "aquatic_adaptation(taytum)",
+ "answer": "PREMISES\neats_insects(taytum).\nall x ((aquatic_adaptation(x) | terrestrial_adaptation(x)) & -(aquatic_adaptation(x) & terrestrial_adaptation(x))) -> thrives(x).\nall x (resilient(x) -> (explores_environments(x) & regenerates_quickly(x))).\nall x (thrives(x) -> resilient(x)).\nall x ((explores_environments(x) & eats_insects(x)) -> balanced(x)).\n(ponds(taytum) | hibernates_seasonally(taytum)).\n((terrestrial_adaptation(taytum) | hibernates_seasonally(taytum)) & -(terrestrial_adaptation(taytum) & hibernates_seasonally(taytum))).\nall x (webbed_feet(x) -> ((migrates_long_distances(x) | hibernates_seasonally(x)) & -(migrates_long_distances(x) & hibernates_seasonally(x)))).\nall x (strong_skin(x) -> (jumps_far(x) & explores_environments(x))).\nall x (resilient(x) -> (explores_environments(x) & regenerates_quickly(x))).\n-migrates_long_distances(taytum).\nwebbed_feet(taytum).\nall x ((explores_environments(x) & eats_insects(x)) -> balanced(x)).\n-balanced(taytum).\nregenerates_quickly(taytum).\nall x ((gills(x) | lungs(x)) -> thrives(x)).\n\nCONCLUSION\naquatic_adaptation(taytum).",
+ "requests": 2,
+ "seconds": 51.3
+}

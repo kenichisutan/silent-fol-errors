@@ -1,0 +1,23 @@
+{
+ "id": "folio_166_94",
+ "model": "ministral-3:3b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (pet(x) -> exists y (managed(y) & allows_pets(y, x)))",
+  "all x (managed(y) -> deposit_required(y))",
+  "all x (managed(y) -> exists z (deposit(z) -> (monthly_rent(y) = z | z > monthly_rent(y))))",
+  "pet(fluffy)",
+  "cat(fluffy)",
+  "managed(olive_garden)",
+  "monthly_rent(olive_garden) = $2000",
+  "$2000 > $1500",
+  "exists x (tom(x) & owns(x, fluffy))",
+  "all x (managed(y) -> exists z (allows_pets(y, z) -> exists w (person(w) & allowed_move_in(y, w)) & allowed_move_in(y, z)))",
+  "all x ((tom(x) & exists y (managed(y) & allowed_move_in(y, fluffy)) & exists z (deposit_required(y) & deposit(z) <= $1500)) -> tom(x) & rents_apartment(y))"
+ ],
+ "conclusion": "exists x (tom(x) & rents_apartment(olive_garden) & allowed_move_in(olive_garden, fluffy))",
+ "answer": "PREMISES\nall x (pet(x) -> exists y (managed(y) & allows_pets(y, x))).\nall x (managed(y) -> deposit_required(y)).\nall x (managed(y) -> exists z (deposit(z) -> (monthly_rent(y) = z | z > monthly_rent(y)))).\npet(fluffy).\ncat(fluffy).\nmanaged(olive_garden).\nmonthly_rent(olive_garden) = $2000.\n$2000 > $1500.\nexists x (tom(x) & owns(x, fluffy)).\nall x (managed(y) -> exists z (allows_pets(y, z) -> exists w (person(w) & allowed_move_in(y, w)) & allowed_move_in(y, z))).\nall x ((tom(x) & exists y (managed(y) & allowed_move_in(y, fluffy)) & exists z (deposit_required(y) & deposit(z) <= $1500)) -> tom(x) & rents_apartment(y)).\nCONCLUSION\nexists x (tom(x) & rents_apartment(olive_garden) & allowed_move_in(olive_garden, fluffy)).",
+ "requests": 4,
+ "seconds": 15.9
+}

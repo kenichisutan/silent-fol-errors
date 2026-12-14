@@ -1,0 +1,16 @@
+{
+ "id": "folio_58_90",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (book(x) -> all y (contains_knowledge(x, y)))",
+  "all x (reads(x, z) -> gains_knowledge(x, z))",
+  "all x (gains_knowledge(x, z) -> smarter(x))",
+  "reads(harry, walden)"
+ ],
+ "conclusion": "all x (smarter(x) -> exists y (gains_knowledge(x, y)))",
+ "answer": "PREMISES\nall x (book(x) -> all y (contains_knowledge(x, y))).\nall x (reads(x, z) -> gains_knowledge(x, z)).\nall x (gains_knowledge(x, z) -> smarter(x)).\nreads(harry, walden).\nCONCLUSION\nall x (smarter(x) -> exists y (gains_knowledge(x, y))).",
+ "requests": 1,
+ "seconds": 1.8
+}

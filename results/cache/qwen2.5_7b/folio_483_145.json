@@ -1,0 +1,18 @@
+{
+ "id": "folio_483_145",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (can_register_to_vote_in_usa(x) -> can_participate_in_election_2024(x))",
+  "all x (has_us_citizenship(x) -> can_register_to_vote_in_usa(x))",
+  "all x (has_us_citizenship(x) | has_taiwanese_citizenship(x))",
+  "all x (has_taiwanese_citizenship(x) -> -has_russian_federation_citizenship(x))",
+  "has_taiwanese_citizenship(vladimir) & -is_manager_at_gazprom(vladimir)",
+  "can_register_to_vote_in_usa(ekaterina) | is_russian_federation_official(ekaterina)"
+ ],
+ "conclusion": "is_russian_federation_official(vladimir)",
+ "answer": "PREMISES\nall x (can_register_to_vote_in_usa(x) -> can_participate_in_election_2024(x)).\nall x (has_us_citizenship(x) -> can_register_to_vote_in_usa(x)).\nall x (has_us_citizenship(x) | has_taiwanese_citizenship(x)).\nall x (has_taiwanese_citizenship(x) -> -has_russian_federation_citizenship(x)).\nhas_taiwanese_citizenship(vladimir) & -is_manager_at_gazprom(vladimir).\ncan_register_to_vote_in_usa(ekaterina) | is_russian_federation_official(ekaterina).\nCONCLUSION\nis_russian_federation_official(vladimir).",
+ "requests": 1,
+ "seconds": 6.1
+}

@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_125_125",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "all x ((attentive_to_details(paloma) -> (understands_lighting(paloma) & visualizes_compositions(paloma))))",
+  "all x ((understands_lighting(x) -> -(composes_framing_well(x))) & (composes_framing_well(x) -> -(understands_lighting(x))))",
+  "all x ((good_eyesight(quinn) -> ((detail_oriented(quinn) | culturally_sensitive(quinn)) & -(detail_oriented(quinn) & culturally_sensitive(quinn)))))",
+  "-edits_images(paloma)",
+  "-no_artistic_talent(jordan)",
+  "all x ((good_eyesight(paloma) -> ((detail_oriented(paloma) | culturally_sensitive(paloma)) & -(detail_oriented(paloma) & culturally_sensitive(paloma)))))",
+  "(paloma_buys_quality_equipment(paloma) | paloma_has_creative_vision(paloma))",
+  "all x (((sees_beyond_appearance(paloma) | finds_unique_angles(paloma)) & -(sees_beyond_appearance(paloma) & finds_unique_angles(paloma))) -> paloma_has_creative_vision(paloma))",
+  "all x ((knows_photography_techniques(paloma) & paloma_buys_quality_equipment(paloma)) -> paloma_has_good_camera(paloma))",
+  "all x ((paloma_has_creative_vision(paloma) -> ((understands_lighting(paloma) | edits_images(paloma)) & -(understands_lighting(paloma) & edits_images(paloma)))))",
+  "-edits_images(quinn)",
+  "detail_oriented(paloma)",
+  "all x ((travels_extensively(paloma) & paloma_has_good_camera(paloma)) -> becomes_professional_photographer(paloma))",
+  "all x (becomes_professional_photographer(paloma) -> takes_stunning_photos(paloma))",
+  "culturally_sensitive(doobie)",
+  "-no_artistic_talent(paloma)",
+  "knows_photography_techniques(paloma)",
+  "all x ((takes_stunning_photos(paloma) -> ((good_eyesight(paloma) | no_artistic_talent(paloma)) & -(good_eyesight(paloma) & no_artistic_talent(paloma)))))",
+  "all x ((captures_intimate_moments(x) | tells_powerful_stories(x)) -> takes_stunning_photos(x))",
+  "composes_framing_well(paloma)",
+  "culturally_sensitive(paloma)"
+ ],
+ "conclusion": "travels_extensively(paloma)",
+ "answer": "PREMISES\nall x ((attentive_to_details(paloma) -> (understands_lighting(paloma) & visualizes_compositions(paloma)))).\nall x ((understands_lighting(x) -> -(composes_framing_well(x))) & (composes_framing_well(x) -> -(understands_lighting(x)))).\nall x ((good_eyesight(quinn) -> ((detail_oriented(quinn) | culturally_sensitive(quinn)) & -(detail_oriented(quinn) & culturally_sensitive(quinn))))).\n-edits_images(paloma).\n-no_artistic_talent(jordan).\nall x ((good_eyesight(paloma) -> ((detail_oriented(paloma) | culturally_sensitive(paloma)) & -(detail_oriented(paloma) & culturally_sensitive(paloma))))).\n(paloma_buys_quality_equipment(paloma) | paloma_has_creative_vision(paloma)).\nall x (((sees_beyond_appearance(paloma) | finds_unique_angles(paloma)) & -(sees_beyond_appearance(paloma) & finds_unique_angles(paloma))) -> paloma_has_creative_vision(paloma)).\nall x ((knows_photography_techniques(paloma) & paloma_buys_quality_equipment(paloma)) -> paloma_has_good_camera(paloma)).\nall x ((paloma_has_creative_vision(paloma) -> ((understands_lighting(paloma) | edits_images(paloma)) & -(understands_lighting(paloma) & edits_images(paloma))))).\n-edits_images(quinn).\ndetail_oriented(paloma).\nall x ((travels_extensively(paloma) & paloma_has_good_camera(paloma)) -> becomes_professional_photographer(paloma)).\nall x (becomes_professional_photographer(paloma) -> takes_stunning_photos(paloma)).\nculturally_sensitive(doobie).\n-no_artistic_talent(paloma).\nknows_photography_techniques(paloma).\nall x ((takes_stunning_photos(paloma) -> ((good_eyesight(paloma) | no_artistic_talent(paloma)) & -(good_eyesight(paloma) & no_artistic_talent(paloma))))).\nall x ((captures_intimate_moments(x) | tells_powerful_stories(x)) -> takes_stunning_photos(x)).\ncomposes_framing_well(paloma).\nculturally_sensitive(paloma).\n\nCONCLUSION\ntravels_extensively(paloma).",
+ "requests": 1,
+ "seconds": 25.9
+}

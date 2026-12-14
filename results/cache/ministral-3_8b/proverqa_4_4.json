@@ -1,0 +1,33 @@
+{
+ "id": "proverqa_4_4",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((curious(aubree) -> ((philosophical_thinker(aubree) | pragmatic_approach(aubree)) & -(philosophical_thinker(aubree) & pragmatic_approach(aubree)))))",
+  "explores_questions(aubree)",
+  "all x ((astrophysicist(aubree) -> ((logical_analyzer(aubree) | outside_the_box_thinker(aubree)) & -(logical_analyzer(aubree) & outside_the_box_thinker(aubree)))))",
+  "((outside_the_box_thinker(joseph) | conventional_thinker(joseph)) & -(outside_the_box_thinker(joseph) & conventional_thinker(joseph)))",
+  "explores_questions(steven)",
+  "all x ((open_minded(aubree) -> unconventional_thinker(aubree)))",
+  "((conventional_thinker(aubree) | unconventional_thinker(aubree)) & -(conventional_thinker(aubree) & unconventional_thinker(aubree)) -> innovative(aubree))",
+  "logical_analyzer(joseph)",
+  "seeks_answers(aubree)",
+  "follows_established_rules(aubree)",
+  "((conventional_thinker(joseph) | unconventional_thinker(joseph)) & -(conventional_thinker(joseph) & unconventional_thinker(joseph))) -> innovative(joseph)",
+  "pragmatic_approach(aubree)",
+  "((outside_the_box_thinker(aubree) | conventional_thinker(aubree)) & -(outside_the_box_thinker(aubree) & conventional_thinker(aubree)))",
+  "((follows_established_rules(tyler) | unconventional_thinker(tyler)) & -(follows_established_rules(tyler) & unconventional_thinker(tyler)))",
+  "((philosophical_thinker(steven) | astrophysicist(steven)) & -(philosophical_thinker(steven) & astrophysicist(steven)))",
+  "follows_established_rules(joseph)",
+  "logical_analyzer(aubree)",
+  "all x ((explores_questions(x) & seeks_answers(x)) -> curious(x))",
+  "((philosophical_thinker(aubree) | astrophysicist(aubree)) & -(philosophical_thinker(aubree) & astrophysicist(aubree)))",
+  "((follows_established_rules(aubree) | unconventional_thinker(aubree)) & -(follows_established_rules(aubree) & unconventional_thinker(aubree)))",
+  "all x ((astrophysicist(tyler) -> ((logical_analyzer(tyler) | outside_the_box_thinker(tyler)) & -(logical_analyzer(tyler) & outside_the_box_thinker(tyler)))))"
+ ],
+ "conclusion": "innovative(aubree)",
+ "answer": "PREMISES\nall x ((curious(aubree) -> ((philosophical_thinker(aubree) | pragmatic_approach(aubree)) & -(philosophical_thinker(aubree) & pragmatic_approach(aubree))))).\nexplores_questions(aubree).\nall x ((astrophysicist(aubree) -> ((logical_analyzer(aubree) | outside_the_box_thinker(aubree)) & -(logical_analyzer(aubree) & outside_the_box_thinker(aubree))))).\n((outside_the_box_thinker(joseph) | conventional_thinker(joseph)) & -(outside_the_box_thinker(joseph) & conventional_thinker(joseph))).\nexplores_questions(steven).\nall x ((open_minded(aubree) -> unconventional_thinker(aubree))).\n((conventional_thinker(aubree) | unconventional_thinker(aubree)) & -(conventional_thinker(aubree) & unconventional_thinker(aubree)) -> innovative(aubree)).\nlogical_analyzer(joseph).\nseeks_answers(aubree).\nfollows_established_rules(aubree).\n((conventional_thinker(joseph) | unconventional_thinker(joseph)) & -(conventional_thinker(joseph) & unconventional_thinker(joseph))) -> innovative(joseph).\npragmatic_approach(aubree).\n((outside_the_box_thinker(aubree) | conventional_thinker(aubree)) & -(outside_the_box_thinker(aubree) & conventional_thinker(aubree))).\n((follows_established_rules(tyler) | unconventional_thinker(tyler)) & -(follows_established_rules(tyler) & unconventional_thinker(tyler))).\n((philosophical_thinker(steven) | astrophysicist(steven)) & -(philosophical_thinker(steven) & astrophysicist(steven))).\nfollows_established_rules(joseph).\nlogical_analyzer(aubree).\nall x ((explores_questions(x) & seeks_answers(x)) -> curious(x)).\n((philosophical_thinker(aubree) | astrophysicist(aubree)) & -(philosophical_thinker(aubree) & astrophysicist(aubree))).\n((follows_established_rules(aubree) | unconventional_thinker(aubree)) & -(follows_established_rules(aubree) & unconventional_thinker(aubree))).\nall x ((astrophysicist(tyler) -> ((logical_analyzer(tyler) | outside_the_box_thinker(tyler)) & -(logical_analyzer(tyler) & outside_the_box_thinker(tyler))))).\n\nCONCLUSION\ninnovative(aubree).",
+ "requests": 1,
+ "seconds": 25.6
+}

@@ -1,0 +1,22 @@
+{
+ "id": "proverqa_157_157",
+ "model": "qwen2.5:7b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (roams_freely(x) | lives_in_stables(x) & -(roams_freely(x) & lives_in_stables(x)))",
+  "all y (roams_freely(y) | lives_in_stables(y) & -(roams_freely(y) & lives_in_stables(y)))",
+  "all z ((forms_herd(z) | forms_strong_bond(z) & -(forms_herd(z) & forms_strong_bond(z))) -> social_animal(z))",
+  "aggressive(z)",
+  "roams_freely(z)",
+  "all x (every_horse(x) -> (finds_companions(x) | forms_herd(x)))",
+  "(z & forms_herd(z) | forms_strong_bond(z) & -(forms_herd(z) & forms_strong_bond(z)) -> social_animal(z))",
+  "(z & has_gentle_nature(z) | aggressive(z) & -(has_gentle_nature(z) & aggressive(z)) -> forms_strong_bond(z))",
+  "-does_have_companions(z)",
+  "(z & lives_in_stables(z) | forms_herd(z) & -(lives_in_stables(z) & forms_herd(z)) -> thrives_in_company(z))"
+ ],
+ "conclusion": "-aggressive(z)",
+ "answer": "PREMISES\nall x (roams_freely(x) | lives_in_stables(x) & -(roams_freely(x) & lives_in_stables(x))).\nall y (roams_freely(y) | lives_in_stables(y) & -(roams_freely(y) & lives_in_stables(y))).\nall z ((forms_herd(z) | forms_strong_bond(z) & -(forms_herd(z) & forms_strong_bond(z))) -> social_animal(z)).\naggressive(z).\nroams_freely(z).\nall x (every_horse(x) -> (finds_companions(x) | forms_herd(x))).\n(z & forms_herd(z) | forms_strong_bond(z) & -(forms_herd(z) & forms_strong_bond(z)) -> social_animal(z)).\n(z & has_gentle_nature(z) | aggressive(z) & -(has_gentle_nature(z) & aggressive(z)) -> forms_strong_bond(z)).\n-does_have_companions(z).\n(z & lives_in_stables(z) | forms_herd(z) & -(lives_in_stables(z) & forms_herd(z)) -> thrives_in_company(z)).\nCONCLUSION\n-aggressive(z).",
+ "requests": 4,
+ "seconds": 30.1
+}

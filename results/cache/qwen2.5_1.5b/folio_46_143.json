@@ -1,0 +1,11 @@
+{
+ "id": "folio_46_143",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (breeding_back(x) -> (domestic_animal(x) & deliberate_selection(x))).\nbreeding_back(heck_cattle).\nheck_cattle(animal).\naurochs(animal).\nsome x (breeding_back(x) & resembles_extinct_animal(x)).\nCONCLUSION\nexists x (heck_cattle(x) & deliberate_selection(x)).",
+ "requests": 1,
+ "seconds": 0.8
+}

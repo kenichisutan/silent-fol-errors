@@ -1,0 +1,11 @@
+{
+ "id": "proverqa_138_138",
+ "model": "qwen2.5:1.5b",
+ "status": "FORMAT",
+ "label": null,
+ "premises": [],
+ "conclusion": "",
+ "answer": "all x (has_calm_demeanor(x) -> ((soothes_skittish_animals(x) | participates_in_therapy(x)) & -(soothes_skittish_animals(x) & participates_in_therapy(x)))).\nall x ((curious(x) -> learns_quickly(x))).\ncurious(esmeralda).\nkeen_instincts(esmeralda).\nstrong_instincts(esmeralda).\neven_temper_or_calm_under_pressure(esmeralda).\nsoothes_skittish_animals(esmeralda).\nconclusion\nexists x (keen_instincts(x) & learns_quickly(x)).",
+ "requests": 1,
+ "seconds": 1.8
+}

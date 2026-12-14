@@ -1,0 +1,17 @@
+{
+ "id": "folio_441_182",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x ((nice_to_animals(x) & mean_to_animals(x)) -> -true)",
+  "exists x (grumpy(x) & mean_to_animals(x))",
+  "all x (loves_animals(x) -> nice_to_animals(x))",
+  "all x (pet_owner(x) -> loves_animals(x))",
+  "pet_owner(tom)"
+ ],
+ "conclusion": "grumpy(tom)",
+ "answer": "PREMISES\nall x ((nice_to_animals(x) & mean_to_animals(x)) -> -true).\nexists x (grumpy(x) & mean_to_animals(x)).\nall x (loves_animals(x) -> nice_to_animals(x)).\nall x (pet_owner(x) -> loves_animals(x)).\npet_owner(tom).\nCONCLUSION\ngrumpy(tom).",
+ "requests": 1,
+ "seconds": 3.9
+}

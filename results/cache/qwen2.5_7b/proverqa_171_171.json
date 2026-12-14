@@ -1,0 +1,25 @@
+{
+ "id": "proverqa_171_171",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "connects_with_others(keira)",
+  "follows_tradition(aiden)",
+  "all x (human(x) -> (inspiring_artist(x) -> (emotionally_resonant_work(x) | visually_stunning_creations(x)) & -(emotionally_resonant_work(x) & visually_stunning_creations(x))))",
+  "(emotionally_resonant_work(aiden) | understated_pieces(aiden)) & -(emotionally_resonant_work(aiden) & understated_pieces(aiden))",
+  "(naturally_charismatic(aiden) & creative_vision(aiden)) -> inspiring_artist(aiden)",
+  "has_confident_body_language(bryson)",
+  "(all x (has_confident_body_language(x) & connects_with_others(x) -> naturally_charismatic(x)))",
+  "has_confident_body_language(aiden)",
+  "connects_with_others(aiden)",
+  "all x (human(x) -> (appreciates_art(x) | values_originality(x)))",
+  "understated_pieces(aiden)",
+  "(all x (speaks_from_the_heart(x) -> emotionally_resonant_work(x)))",
+  "follows_tradition(aiden) | values_originality(aiden) & -(follows_tradition(aiden) & values_originality(aiden))"
+ ],
+ "conclusion": "emotionally_resonant_work(aiden) | visually_stunning_creations(aiden)",
+ "answer": "PREMISES\nconnects_with_others(keira).\nfollows_tradition(aiden).\nall x (human(x) -> (inspiring_artist(x) -> (emotionally_resonant_work(x) | visually_stunning_creations(x)) & -(emotionally_resonant_work(x) & visually_stunning_creations(x)))).\n(emotionally_resonant_work(aiden) | understated_pieces(aiden)) & -(emotionally_resonant_work(aiden) & understated_pieces(aiden)).\n(naturally_charismatic(aiden) & creative_vision(aiden)) -> inspiring_artist(aiden).\nhas_confident_body_language(bryson).\n(all x (has_confident_body_language(x) & connects_with_others(x) -> naturally_charismatic(x))).\nhas_confident_body_language(aiden).\nconnects_with_others(aiden).\nall x (human(x) -> (appreciates_art(x) | values_originality(x))).\nunderstated_pieces(aiden).\n(all x (speaks_from_the_heart(x) -> emotionally_resonant_work(x))).\nfollows_tradition(aiden) | values_originality(aiden) & -(follows_tradition(aiden) & values_originality(aiden)).\nCONCLUSION\nemotionally_resonant_work(aiden) | visually_stunning_creations(aiden).",
+ "requests": 1,
+ "seconds": 10.9
+}

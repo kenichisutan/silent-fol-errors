@@ -1,0 +1,25 @@
+{
+ "id": "proverqa_176_176",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "False",
+ "premises": [
+  "-enjoys_learning(pudding)",
+  "all x ((cat(x) & luxury(x)) -> (charming_companion(x) | playful_side(x)))",
+  "all x ((many_hobbies(x) & cat(x)) -> (curious_nature(x) | enjoys_learning(x)))",
+  "all x ((purrs_frequently(x) & cat(x)) -> affectionate(x))",
+  "all x ((affectionate(x) & cat(x)) -> ((charming_companion(x) | mischief(x)) & -(charming_companion(x) & mischief(x))))",
+  "((plays_outside(pudding) | mischief(pudding)))",
+  "all x ((charismatic(x) & cat(x)) -> (explores_interests(x) & charming_companion(x)))",
+  "many_hobbies(pudding)",
+  "all x ((curious_nature(x) & cat(x)) -> explores_interests(x))",
+  "-cat(pudding) | -stays_healthy(pudding)",
+  "purrs_frequently(pudding)",
+  "all x ((plays_outside(x) & cat(x)) -> stays_healthy(x))",
+  "cat(pudding)"
+ ],
+ "conclusion": "charismatic(pudding)",
+ "answer": "PREMISES\n-enjoys_learning(pudding).\nall x ((cat(x) & luxury(x)) -> (charming_companion(x) | playful_side(x))).\nall x ((many_hobbies(x) & cat(x)) -> (curious_nature(x) | enjoys_learning(x))).\nall x ((purrs_frequently(x) & cat(x)) -> affectionate(x)).\nall x ((affectionate(x) & cat(x)) -> ((charming_companion(x) | mischief(x)) & -(charming_companion(x) & mischief(x)))).\n((plays_outside(pudding) | mischief(pudding))).\nall x ((charismatic(x) & cat(x)) -> (explores_interests(x) & charming_companion(x))).\nmany_hobbies(pudding).\nall x ((curious_nature(x) & cat(x)) -> explores_interests(x)).\n-cat(pudding) | -stays_healthy(pudding).\npurrs_frequently(pudding).\nall x ((plays_outside(x) & cat(x)) -> stays_healthy(x)).\ncat(pudding).\nCONCLUSION\ncharismatic(pudding).",
+ "requests": 1,
+ "seconds": 18.6
+}

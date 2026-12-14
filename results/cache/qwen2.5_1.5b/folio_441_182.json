@@ -1,0 +1,17 @@
+{
+ "id": "folio_441_182",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "all x (nice_to_animals(x) -> not_mean_to_animals(x))",
+  "some x (mean_to_animals(x) & grumpy(x))",
+  "all x (nice_to_animals(x) -> animal_lover(x))",
+  "all x (animal_lover(x) -> loves_animals(x))",
+  "pet_owner(tom)"
+ ],
+ "conclusion": "exists x (mean_to_animals(x) & grumpy(x))",
+ "answer": "PREMISES\nall x (nice_to_animals(x) -> not_mean_to_animals(x)).\nsome x (mean_to_animals(x) & grumpy(x)).\nall x (nice_to_animals(x) -> animal_lover(x)).\nall x (animal_lover(x) -> loves_animals(x)).\npet_owner(tom).\nCONCLUSION\nexists x (mean_to_animals(x) & grumpy(x)).",
+ "requests": 4,
+ "seconds": 2.9
+}

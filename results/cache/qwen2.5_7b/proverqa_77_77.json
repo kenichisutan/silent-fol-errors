@@ -1,0 +1,30 @@
+{
+ "id": "proverqa_77_77",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (outperforms_others(x) | gets_recognition(x) -> inspires_others(x))",
+  "all x ((has_endurance(x) | has_quick_reflexes(x)) -> performs_well(x))",
+  "cannot_lead_successfully(jamari)",
+  "all x (has_endurance(x) | has_good_speed(x) & -has_endurance(x) | -has_good_speed(x))",
+  "either_excels_pressure_or_technique(martin) & -both(martin)",
+  "has_quick_reflexes(jamari)",
+  "all x (good_fooballer(x) -> (has_good_speed(x) | has_good_agility(x)))",
+  "has_strategic_skills(jamari)",
+  "if_train_eat(jamari) -> has_endurance(jamari)",
+  "has_quick_reflexes(megan)",
+  "does_not_inspire_others(jamari)",
+  "does_not_inspire_others(aya)",
+  "all x (has_strategic_skills(x) & performs_well(x) -> can_lead_successfully(x))",
+  "cannot_lead_successfully(megan)",
+  "does_not_excels_pressure(jamari)",
+  "either_excels_pressure_or_technique(martin) & -both(martin)",
+  "does_not_excels_pressure(jamari)",
+  "all x (has_strategic_skills(x) & performs_well(x) -> can_lead_successfully(x))"
+ ],
+ "conclusion": "good_fooballer(jamari)",
+ "answer": "PREMISES\nall x (outperforms_others(x) | gets_recognition(x) -> inspires_others(x)).\nall x ((has_endurance(x) | has_quick_reflexes(x)) -> performs_well(x)).\ncannot_lead_successfully(jamari).\nall x (has_endurance(x) | has_good_speed(x) & -has_endurance(x) | -has_good_speed(x)).\neither_excels_pressure_or_technique(martin) & -both(martin).\nhas_quick_reflexes(jamari).\nall x (good_fooballer(x) -> (has_good_speed(x) | has_good_agility(x))).\nhas_strategic_skills(jamari).\nif_train_eat(jamari) -> has_endurance(jamari).\nhas_quick_reflexes(megan).\ndoes_not_inspire_others(jamari).\ndoes_not_inspire_others(aya).\nall x (has_strategic_skills(x) & performs_well(x) -> can_lead_successfully(x)).\ncannot_lead_successfully(megan).\ndoes_not_excels_pressure(jamari).\neither_excels_pressure_or_technique(martin) & -both(martin).\ndoes_not_excels_pressure(jamari).\nall x (has_strategic_skills(x) & performs_well(x) -> can_lead_successfully(x)).\nCONCLUSION\ngood_fooballer(jamari).",
+ "requests": 2,
+ "seconds": 20.5
+}

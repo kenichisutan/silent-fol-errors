@@ -1,0 +1,14 @@
+{
+ "id": "p02_greeks",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (human(x) -> mortal(x))",
+  "all x (greek(x) -> human(x))"
+ ],
+ "conclusion": "exists x (greek(x) & mortal(x))",
+ "answer": "PREMISES\nall x (human(x) -> mortal(x)).\nall x (greek(x) -> human(x)).\nCONCLUSION\nexists x (greek(x) & mortal(x)).",
+ "requests": 1,
+ "seconds": 0.9
+}

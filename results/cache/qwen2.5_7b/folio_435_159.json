@@ -1,0 +1,19 @@
+{
+ "id": "folio_435_159",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (library_worker(x) -> -cs_student(x))",
+  "all x (university_part_time(x) -> library_worker(x))",
+  "all x (database_student(x) -> cs_student(x))",
+  "all x (david_class_student(x) -> database_student(x))",
+  "all x (lab_worker(x) -> david_class_student(x))",
+  "lab_worker(james)",
+  "-library_worker(james) & -university_part_time(james)"
+ ],
+ "conclusion": "(database_student(james) | university_part_time(james))",
+ "answer": "PREMISES\nall x (library_worker(x) -> -cs_student(x)).\nall x (university_part_time(x) -> library_worker(x)).\nall x (database_student(x) -> cs_student(x)).\nall x (david_class_student(x) -> database_student(x)).\nall x (lab_worker(x) -> david_class_student(x)).\nlab_worker(james).\n-library_worker(james) & -university_part_time(james).\nCONCLUSION\n(database_student(james) | university_part_time(james)).",
+ "requests": 1,
+ "seconds": 4.0
+}

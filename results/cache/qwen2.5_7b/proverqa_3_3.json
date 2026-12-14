@@ -1,0 +1,22 @@
+{
+ "id": "proverqa_3_3",
+ "model": "qwen2.5:7b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "reads_often(dr_marlon)",
+  "follows_experience(dr_marlon) | trusts_instinct(dr_marlon)",
+  "-follows_experience(dr_marlon)",
+  "~analytical(dr_marlon)",
+  "(learns_quickly(dr_marlon) | good_memory(dr_marlon)) -> analytical(dr_marlon)",
+  "good_memory(dr_marlon) -> (rational(dr_marlon) & -intuitive(dr_marlon)) & -(rational(dr_marlon) & intuitive(dr_marlon))",
+  "reads_often(dr_marlon) -> learns_quickly(dr_marlon)",
+  "values_insight(dr_marlon) -> (listens_carefully(dr_marlon) & trusts_instinct(dr_marlon))",
+  "trusts_instinct(dr_marlon) -> intuitive(dr_marlon)",
+  "all x (rational(x) | emotional(x))"
+ ],
+ "conclusion": "exists x (patient(x) & emotional(x))",
+ "answer": "PREMISES\nreads_often(dr_marlon).\nfollows_experience(dr_marlon) | trusts_instinct(dr_marlon).\n-follows_experience(dr_marlon).\n~analytical(dr_marlon).\n(learns_quickly(dr_marlon) | good_memory(dr_marlon)) -> analytical(dr_marlon).\ngood_memory(dr_marlon) -> (rational(dr_marlon) & -intuitive(dr_marlon)) & -(rational(dr_marlon) & intuitive(dr_marlon)).\nreads_often(dr_marlon) -> learns_quickly(dr_marlon).\nvalues_insight(dr_marlon) -> (listens_carefully(dr_marlon) & trusts_instinct(dr_marlon)).\ntrusts_instinct(dr_marlon) -> intuitive(dr_marlon).\nall x (rational(x) | emotional(x)).\nCONCLUSION\nexists x (patient(x) & emotional(x)).",
+ "requests": 4,
+ "seconds": 19.3
+}

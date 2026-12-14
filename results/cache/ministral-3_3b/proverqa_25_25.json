@@ -1,0 +1,26 @@
+{
+ "id": "proverqa_25_25",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Inconsistent",
+ "premises": [
+  "all x (inspired(x) -> ((thinks_outside_box(x) | values_creativity(x)) & -(thinks_outside_box(x) & values_creativity(x))))",
+  "all x ((expresses_emotions(x) & values_creativity(x)) -> artistic(x))",
+  "all x ((taps_into_emotions(x) -> ((understands_human_experience(x) | values_creativity(x)) & -(understands_human_experience(x) & values_creativity(x)))))",
+  "all x ((taps_into_emotions(x) -> ((artistic(x) | understands_human_experience(x)) & -(artistic(x) & understands_human_experience(x)))))",
+  "all x ((takes_risk(x) & thinks_outside_box(x)) -> success(x))",
+  "inspired(edith) | pursues_passions(edith)",
+  "all x ((performs_well(x) | success(x)) & -(performs_well(x) & success(x)) -> feels_fulfilled(x))",
+  "-performs_well(edith) & -feels_fulfilled(edith)",
+  "-expresses_emotions(edith)",
+  "-expresses_emotions(cheyenne)",
+  "-taps_into_emotions(cheyenne)",
+  "takes_risk(edith) & takes_risk(cheyenne)",
+  "-inspired(edith) & -pursues_passions(edith)",
+  "expresses_emotions(emanuel)"
+ ],
+ "conclusion": "-(artistic(edith) & meaningful_art(edith))",
+ "answer": "PREMISES\nall x (inspired(x) -> ((thinks_outside_box(x) | values_creativity(x)) & -(thinks_outside_box(x) & values_creativity(x)))).\nall x ((expresses_emotions(x) & values_creativity(x)) -> artistic(x)).\nall x ((taps_into_emotions(x) -> ((understands_human_experience(x) | values_creativity(x)) & -(understands_human_experience(x) & values_creativity(x))))).\nall x ((taps_into_emotions(x) -> ((artistic(x) | understands_human_experience(x)) & -(artistic(x) & understands_human_experience(x))))).\nall x ((takes_risk(x) & thinks_outside_box(x)) -> success(x)).\ninspired(edith) | pursues_passions(edith).\nall x ((performs_well(x) | success(x)) & -(performs_well(x) & success(x)) -> feels_fulfilled(x)).\n-performs_well(edith) & -feels_fulfilled(edith).\n-expresses_emotions(edith).\n-expresses_emotions(cheyenne).\n-taps_into_emotions(cheyenne).\ntakes_risk(edith) & takes_risk(cheyenne).\n-inspired(edith) & -pursues_passions(edith).\nexpresses_emotions(emanuel).\nCONCLUSION\n-(artistic(edith) & meaningful_art(edith)).",
+ "requests": 1,
+ "seconds": 6.6
+}

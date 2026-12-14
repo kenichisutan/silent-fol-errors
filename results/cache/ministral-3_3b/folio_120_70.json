@@ -1,0 +1,16 @@
+{
+ "id": "folio_120_70",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "all x (badults_starring(x) -> (pappy(x) & british_sitcom(x)))",
+  "piloted(badults, july_2013, bbc_three)",
+  "working_title(badults, \"The Secret Dude Society\")",
+  "script_editor(badults, andrew_collins)"
+ ],
+ "conclusion": "all x (-pappy(x) -> -(piloted(x, _, bbc_two) | piloted(x, _, bbc_three)))",
+ "answer": "PREMISES\nall x (badults_starring(x) -> (pappy(x) & british_sitcom(x))).\npiloted(badults, july_2013, bbc_three).\nworking_title(badults, \"The Secret Dude Society\").\nscript_editor(badults, andrew_collins).\nCONCLUSION\nall x (-pappy(x) -> -(piloted(x, _, bbc_two) | piloted(x, _, bbc_three))).",
+ "requests": 1,
+ "seconds": 2.3
+}

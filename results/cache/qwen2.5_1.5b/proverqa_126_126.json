@@ -1,0 +1,22 @@
+{
+ "id": "proverqa_126_126",
+ "model": "qwen2.5:1.5b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "king_cruz_never_evaluates_options",
+  "king_cruz_never_has_leadership_skills_or_makes_wise_decisions_or_shows_empathy",
+  "king_cruz_has_leadership_skills",
+  "anyone_with_good_judgment_makes_wise_decisions",
+  "everyone_who_seeks_counsel_evaluates_options_or_has_good_judgment_or_both",
+  "king_quinn_never_rules_wisely",
+  "king_Ezra_never_has_leadership_skills_or_makes_wise_decisions_or_shows_empathy",
+  "king_cruz_seeks_counsel",
+  "king_adriana_never_evaluates_options",
+  "anyone_who_considers_others_or_understands_feelings_can_show_empathy"
+ ],
+ "conclusion": "if_king_cruz_is_a_just_ruler, then_king_cruz_either_bring_prosperity_or_forges_unification_or_both",
+ "answer": "PREMISES\nking_cruz_never_evaluates_options.\nking_cruz_never_has_leadership_skills_or_makes_wise_decisions_or_shows_empathy.\nking_cruz_has_leadership_skills.\nanyone_with_good_judgment_makes_wise_decisions.\neveryone_who_seeks_counsel_evaluates_options_or_has_good_judgment_or_both.\nking_quinn_never_rules_wisely.\nking_Ezra_never_has_leadership_skills_or_makes_wise_decisions_or_shows_empathy.\nking_cruz_seeks_counsel.\nking_adriana_never_evaluates_options.\nanyone_who_considers_others_or_understands_feelings_can_show_empathy.\nCONCLUSION\nif_king_cruz_is_a_just_ruler, then_king_cruz_either_bring_prosperity_or_forges_unification_or_both.",
+ "requests": 3,
+ "seconds": 5.8
+}

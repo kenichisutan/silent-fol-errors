@@ -1,0 +1,18 @@
+{
+ "id": "folio_350_42",
+ "model": "ministral-3:14b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((zaha_hadid_design_style(x) & adores_max(x)) -> interesting_geometries(x))",
+  "all x ((brutalist_building(x) & adores_max(x)) -> -interesting_geometries(x))",
+  "all x (adores_max(x) -> (zaha_hadid_design_style(x) | kelly_wearstler_design_style(x)))",
+  "all x ((kelly_wearstler_design_style(x) & adores_max(x)) -> evocative(x))",
+  "all x ((kelly_wearstler_design_style(x) & adores_max(x)) -> dreamy(x))",
+  "all x ((adores_max(x) & interesting_geometries(x)) -> (brutalist_building(x) & evocative(x)))"
+ ],
+ "conclusion": "all x (adores_max(x) -> (evocative(x) | dreamy(x)))",
+ "answer": "PREMISES\nall x ((zaha_hadid_design_style(x) & adores_max(x)) -> interesting_geometries(x)).\nall x ((brutalist_building(x) & adores_max(x)) -> -interesting_geometries(x)).\nall x (adores_max(x) -> (zaha_hadid_design_style(x) | kelly_wearstler_design_style(x))).\nall x ((kelly_wearstler_design_style(x) & adores_max(x)) -> evocative(x)).\nall x ((kelly_wearstler_design_style(x) & adores_max(x)) -> dreamy(x)).\nall x ((adores_max(x) & interesting_geometries(x)) -> (brutalist_building(x) & evocative(x))).\nCONCLUSION\nall x (adores_max(x) -> (evocative(x) | dreamy(x))).",
+ "requests": 1,
+ "seconds": 13.3
+}

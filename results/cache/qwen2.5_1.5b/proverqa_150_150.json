@@ -1,0 +1,29 @@
+{
+ "id": "proverqa_150_150",
+ "model": "qwen2.5:1.5b",
+ "status": "ERROR",
+ "label": "ERROR",
+ "premises": [
+  "-jemma_empowers_families",
+  "-(jemma_drives_change | jemma_advocates_for_rights) -> (makes_difference)",
+  "-(fosters_connection | drives_change) -> (leads_by_example | drives_change)",
+  "-(creates_community | designs_neighborhoods) -> (fosters_connection)",
+  "-(empowers_families | builds_homes) -> (empowers_families | builds_homes)",
+  "-(builds_homes | creates_community) -> (creates_community | inspires_others)",
+  "-(jemma_innovates | drives_change) -> (inspires_others)",
+  "-(makes_difference) -> -jemma_makes_difference",
+  "-(supports_local_initiatives) -> -jemma_supports_local_initiatives",
+  "-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives)",
+  "-(provides_shelter | supports_local_initiatives) -> (empowers_families | builds_homes)",
+  "-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives)",
+  "-(advocates_for_rights) -> -jemma_advocates_for_rights",
+  "-(leads_by_example) -> -jemma_lead_by_example",
+  "-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives)",
+  "-(designs_neighborhoods) -> (creates_community | designs_neighborhoods)",
+  "-(jemma_innovates) -> (jemma_drives_change)"
+ ],
+ "conclusion": "exists x (jemma_advocates_for_rights -> inspires_others)",
+ "answer": "PREMISES\n-jemma_empowers_families.\n-(jemma_drives_change | jemma_advocates_for_rights) -> (makes_difference).\n-(fosters_connection | drives_change) -> (leads_by_example | drives_change).\n-(creates_community | designs_neighborhoods) -> (fosters_connection).\n-(empowers_families | builds_homes) -> (empowers_families | builds_homes).\n-(builds_homes | creates_community) -> (creates_community | inspires_others).\n-(jemma_innovates | drives_change) -> (inspires_others).\n-(makes_difference) -> -jemma_makes_difference.\n-(supports_local_initiatives) -> -jemma_supports_local_initiatives.\n-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives).\n-(provides_shelter | supports_local_initiatives) -> (empowers_families | builds_homes).\n-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives).\n-(advocates_for_rights) -> -jemma_advocates_for_rights.\n-(leads_by_example) -> -jemma_lead_by_example.\n-(works_for_non-profit) -> (provides_shelter | supports_local_initiatives).\n-(designs_neighborhoods) -> (creates_community | designs_neighborhoods).\n-(jemma_innovates) -> (jemma_drives_change).\n\nCONCLUSION\nexists x (jemma_advocates_for_rights -> inspires_others).",
+ "requests": 4,
+ "seconds": 9.4
+}

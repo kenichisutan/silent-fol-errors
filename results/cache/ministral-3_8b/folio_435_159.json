@@ -1,0 +1,19 @@
+{
+ "id": "folio_435_159",
+ "model": "ministral-3:8b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x ((student(x) & works_library(x)) -> -cs_dept(x))",
+  "all x (univ_part_time_job(x) -> works_library(x))",
+  "all x (taking_db_course(x) -> cs_dept(x))",
+  "all x (taking_class_david(x) -> taking_db_course(x))",
+  "all x (works_lab(x) -> taking_class_david(x))",
+  "student(james) & works_lab(james)",
+  "-(works_lab(james) & univ_part_time_job(james))"
+ ],
+ "conclusion": "taking_db_course(james) | univ_part_time_job(james)",
+ "answer": "PREMISES\nall x ((student(x) & works_library(x)) -> -cs_dept(x)).\nall x (univ_part_time_job(x) -> works_library(x)).\nall x (taking_db_course(x) -> cs_dept(x)).\nall x (taking_class_david(x) -> taking_db_course(x)).\nall x (works_lab(x) -> taking_class_david(x)).\nstudent(james) & works_lab(james).\n-(works_lab(james) & univ_part_time_job(james)).\n\nCONCLUSION\ntaking_db_course(james) | univ_part_time_job(james).",
+ "requests": 1,
+ "seconds": 6.0
+}

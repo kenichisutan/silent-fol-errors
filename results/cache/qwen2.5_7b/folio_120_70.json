@@ -1,0 +1,18 @@
+{
+ "id": "folio_120_70",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "members_of_pappy(x) -> stars_in(x, badults)",
+  "badults_piloted_in(july_2013, bbc_three)",
+  "working_title(badulsts, the_secret_dude_society)",
+  "script_editor(badulsts, andrew_collins)",
+  "pilots_on(bbc_two, y) -> -stars_in(x, y)",
+  "pilots_on(bbc_three, y) -> stars_in(x, y)"
+ ],
+ "conclusion": "all x (members_of_pappy(x) -> -(stars_in(x, y) & (pilots_on(bbc_two, y) | pilots_on(bbc_three, y))))",
+ "answer": "PREMISES\nmembers_of_pappy(x) -> stars_in(x, badults).\nbadults_piloted_in(july_2013, bbc_three).\nworking_title(badulsts, the_secret_dude_society).\nscript_editor(badulsts, andrew_collins).\npilots_on(bbc_two, y) -> -stars_in(x, y).\npilots_on(bbc_three, y) -> stars_in(x, y).\nCONCLUSION\nall x (members_of_pappy(x) -> -(stars_in(x, y) & (pilots_on(bbc_two, y) | pilots_on(bbc_three, y)))).",
+ "requests": 1,
+ "seconds": 5.1
+}

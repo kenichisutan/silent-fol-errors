@@ -1,0 +1,19 @@
+{
+ "id": "folio_330_130",
+ "model": "ministral-3:3b",
+ "status": "OK",
+ "label": "True",
+ "premises": [
+  "all x (wedding_plans(x) -> engaged(x))",
+  "all x ((invites_ceremony(x) -> wedding_plans(x)))",
+  "all x ((well_attended_wedding(x) -> invites_ceremony(x)))",
+  "exists x (well_attended_wedding(x) & larger_family(x))",
+  "all x ((engaged(x) -> -invites_friends(x)))",
+  "all x ((larger_family(x) -> (well_attended_wedding(x) | invites_friends(x))))",
+  "wedding_plans(john)"
+ ],
+ "conclusion": "engaged(john)",
+ "answer": "PREMISES\nall x (wedding_plans(x) -> engaged(x)).\nall x ((invites_ceremony(x) -> wedding_plans(x))).\nall x ((well_attended_wedding(x) -> invites_ceremony(x))).\nexists x (well_attended_wedding(x) & larger_family(x)).\nall x ((engaged(x) -> -invites_friends(x))).\nall x ((larger_family(x) -> (well_attended_wedding(x) | invites_friends(x)))).\nwedding_plans(john).\nCONCLUSION\nengaged(john).",
+ "requests": 2,
+ "seconds": 5.4
+}

@@ -1,0 +1,18 @@
+{
+ "id": "folio_318_166",
+ "model": "qwen2.5:7b",
+ "status": "OK",
+ "label": "Uncertain",
+ "premises": [
+  "exists x (show(x) & airing_at_8_pm_on_monday(x) -> gives_out_roses_on_tv(x))",
+  "all x (gives_out_roses_on_tv(x) -> episode_of_the_bachelor(x))",
+  "episode_of_the_bachelor(x) -> portrays_real_people(x)",
+  "all x (portrays_real_people(x) -> reality_tv_show(x))",
+  "show(breaking_bad)",
+  "reality_tv_show(breaking_bad) -> false"
+ ],
+ "conclusion": "(gives_out_roses_on_tv(breaking_bad) -> airing_at_8_pm_on_monday(breaking_bad))",
+ "answer": "PREMISES\nexists x (show(x) & airing_at_8_pm_on_monday(x) -> gives_out_roses_on_tv(x)).\nall x (gives_out_roses_on_tv(x) -> episode_of_the_bachelor(x)).\nepisode_of_the_bachelor(x) -> portrays_real_people(x).\nall x (portrays_real_people(x) -> reality_tv_show(x)).\nshow(breaking_bad).\nreality_tv_show(breaking_bad) -> false.\nCONCLUSION\n(gives_out_roses_on_tv(breaking_bad) -> airing_at_8_pm_on_monday(breaking_bad)).",
+ "requests": 1,
+ "seconds": 4.7
+}
