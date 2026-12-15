@@ -31,7 +31,7 @@ Language models handle the variety of natural language well, but nothing guarant
 
 This moves the risk from the reasoning to the translation. If the translation is faithful, the answer is right. If it is not, the prover reasons correctly about the wrong problem. Some failures are visible: when the syntax is invalid, the prover reports an error, and the model can be asked to try again. Others are not. The formulas \texttt{cat(x) -> bird(x)} and \texttt{avian(x) -> flies(x)} are both valid, but nothing tells the prover that \texttt{bird} and \texttt{avian} are the same idea.
 
-We study these silent errors and ask three questions:
+We study these silent errors, a term we take from Lab~2 of the course, and ask three questions:
 \begin{enumerate}\setlength{\itemsep}{0pt}
   \item How often do they occur, and of what kind are they?
   \item Can simple symbolic checks detect them, without asking a language model to judge the translation?
@@ -42,7 +42,7 @@ We study these silent errors and ask three questions:
 
 \subsection{Pipeline}
 
-Figure~\ref{fig:pipeline} shows the system. A problem is a list of premises and a conclusion in English, and the answer is \emph{True}, \emph{False} or \emph{Uncertain}.
+Figure~\ref{fig:pipeline} shows the system, which extends the pipeline of Lab~2. A problem is a list of premises and a conclusion in English, and the answer is \emph{True}, \emph{False} or \emph{Uncertain}.
 
 \begin{figure}[ht]
 \centering
@@ -102,13 +102,13 @@ Check & Fires when & Reason \\
 \label{tab:checks}
 \end{table}
 
-Table~\ref{tab:checks} lists the checks. They are deterministic and cheap. The idea of using a solver to reject contradictory translations also appears in CLOVER~\cite{clover}.
+Table~\ref{tab:checks} lists the checks. They are deterministic and cheap. The first three only need the predicates and constants of each formula, which a regular expression extracts while skipping variables bound by a quantifier. \chk{leak} runs Prover9 on each premise alone, against the conclusion and its negation, with a 2-second limit. \chk{inconsistent} runs it on all premises with no goal, with a 5-second limit. \chk{uz} follows the u--z renaming rule of Lab~2 (\texttt{walden} becomes \texttt{c\_walden}). The idea of using a solver to reject contradictory translations also appears in CLOVER~\cite{clover}.
 
 \section{Experimental setup}
 
 \paragraph{Data.} The test set has 60 problems provided for the course, 29 from FOLIO~\cite{folio} and 31 from ProverQA~\cite{proverqa}, with 22 \emph{False}, 19 \emph{True} and 19 \emph{Uncertain} labels. There are 20 easy, 20 medium and 20 hard problems. Difficulty reflects how many of three large models (GPT-OSS, GLM and DeepSeek) fail when they answer directly: none on easy problems, one on medium, two or three on hard.
 
-\paragraph{Models.} We run Qwen2.5 (1.5B and 7B) and Ministral-3 (3B, 8B and 14B) locally with Ollama, which gives 300 runs.
+\paragraph{Models.} We run Qwen2.5 (1.5B and 7B) and Ministral-3 (3B, 8B and 14B) locally with Ollama, which gives 300 runs. Code and results are at \url{https://github.com/kenichisutan/silent-fol-errors}.
 
 \paragraph{Which translations are wrong?} We call an accepted translation wrong when its label differs from the gold label. This needs no human or model judge, and it does not use the checks. Gold labels can also be unreliable: an audit of FOLIO found many faulty formalizations and sentences with several readings~\cite{brunello}. We use its annotations to leave out six ambiguous problems when we evaluate the checks, which leaves 169 accepted translations, 94 wrong and 75 correct.
 
@@ -139,14 +139,7 @@ Ministral-3 14B & 15 & 6  & 6 & 27 & 2  & 9  & 49 & 22 \\
 \label{tab:models}
 \end{table}
 
-\paragraph{Kinds of error.} Comparing the wrong label with the gold label separates four cases. In the 94 wrong translations:
-\begin{itemize}\setlength{\itemsep}{0pt}
-  \item \textbf{Lost link} (70): the answer should be \emph{True} or \emph{False}, but we get \emph{Uncertain}. A step of the proof is broken.
-  \item \textbf{Contradiction} (15): the premises are inconsistent.
-  \item \textbf{Added information} (7): the answer should be \emph{Uncertain}, but the formulas prove more than the text says.
-  \item \textbf{Flip} (2): \emph{True} and \emph{False} are swapped.
-\end{itemize}
-Three quarters of silent errors are therefore lost links. This follows from how proofs work: a proof needs every step, so one mismatched predicate is enough to break it, while a wrong proof needs an error that happens to fit.
+\paragraph{Kinds of error.} Comparing the wrong label with the gold label separates four cases. Of the 94 wrong translations, 70 are \textbf{lost links} (the answer should be \emph{True} or \emph{False}, but we get \emph{Uncertain}: a step of the proof is broken), 15 are \textbf{contradictions} (inconsistent premises), 7 \textbf{add information} (the answer should be \emph{Uncertain}, but the formulas prove more than the text says) and 2 are \textbf{flips} (\emph{True} and \emph{False} swapped). Three quarters of silent errors are therefore lost links. This follows from how proofs work: a proof needs every step, so one mismatched predicate is enough to break it, while a wrong proof needs an error that happens to fit. For the other 24 errors, the proof found by Prover9 lists the premises it used, which points to the faulty formulas.
 
 \subsection{Do the checks find them?}
 
@@ -173,9 +166,7 @@ A useful check fires much more often on wrong translations than on correct ones.
 
 \paragraph{Reliable but narrow.} \chk{leak} and \chk{inconsistent} never fire on a correct label. Together they find 18 of the 94 errors (19\%) and no lost links. For \chk{inconsistent}, the perfect precision is true by construction, since an \emph{Inconsistent} label always counts as wrong. The check is still useful in practice, because it needs no gold label.
 
-\paragraph{Broad but noisy.} \chk{isolated} finds nearly all lost links, but it also fires on 73\% of correct translations. Many problems contain facts that the proof does not need, and their symbols occur once even in a perfect translation. Its precision (0.62) is barely above that of flagging everything (0.56).
-
-\paragraph{Weak.} \chk{uz} carries a small signal, and \chk{missing} none: it fires equally often on both groups.
+\paragraph{Broad but noisy.} \chk{isolated} finds nearly all lost links, but it also fires on 73\% of correct translations. Many problems contain facts that the proof does not need, and their symbols occur once even in a perfect translation. Its precision (0.62) is barely above that of flagging everything (0.56). \chk{uz} carries a small signal, and \chk{missing} none: it fires equally often on both groups.
 
 Precision here is a lower bound, because a correct label can hide wrong formulas, as the third example below shows.
 
@@ -186,7 +177,7 @@ Precision here is a lower bound, because a correct label can hide wrong formulas
   all x (-domesticated_animal(x) -> -cow(x))        (model)
   all x (alligator(x) -> -domesticated_animal(x))   (intended)
 \end{verbatim}
-The text implies that Ted, an alligator, is not a Brown Swiss cow. With the model's formula nothing follows from \texttt{alligator(ted)}, and the label is \emph{Uncertain} instead of \emph{False}. \chk{isolated} fires, because \texttt{alligator} now occurs only once.
+The text implies that Ted, an alligator, is not Brown Swiss cattle. With the model's formula nothing follows from \texttt{alligator(ted)}, and the label is \emph{Uncertain} instead of \emph{False}. \chk{isolated} fires, because \texttt{alligator} now occurs only once. Lab~2 shows the same sentence reversed, \texttt{all x (-domesticated\_animal(x) -> alligator(x))}, where \texttt{alligator} occurs twice and \chk{isolated} would miss it.
 
 \paragraph{A reversed meaning, missed.} Ministral-3 8B translates ``Jane does not like any animals that bark'' as
 \begin{verbatim}
@@ -219,7 +210,14 @@ Small $\rightarrow$ large & small & large & correct & large calls & correct & la
 \label{tab:cascade}
 \end{table}
 
-With all checks, almost every problem goes to the larger model (Table~\ref{tab:cascade}). Without \chk{isolated}, the 8B~$\rightarrow$~14B cascade gets 26 labels right and sends only 25 problems to the 14B model, against 27 right for the 14B model alone. The checks contribute part of this gain: sending only the 10 outputs that Prover9 rejects already gives 24. The cascade does not save time, however. Counting both models, it takes about 42 minutes on our machine, against 40 for the 14B model alone. It would pay off only if the large model were much more expensive than the small one, for example behind a paid API.
+With all checks, almost every problem goes to the larger model (Table~\ref{tab:cascade}). Without \chk{isolated}, the 8B~$\rightarrow$~14B cascade gets 26 labels right and sends only 25 problems to the 14B model, against 27 right for the 14B model alone. The checks contribute part of this gain: sending only the 10 outputs that Prover9 rejects already gives 24. The cascade does not save time, however (about 42 minutes on our machine for both models, against 40 for the 14B model alone). It would pay off only if the large model were much more expensive, for example behind a paid API.
+
+\subsection{Extended analysis: where do lost links break?}
+\label{sec:extended}
+
+We finished the planned work early, so we took a closer look at the largest error class. ProverQA gives a gold formula for every sentence~\cite{proverqa}. Converted to Prover9 syntax, they give back all 31 gold labels, and with a label on each premise the proof shows which sentences it uses. Adding premises never removes a proof, so in a lost link the model got one of these sentences or the conclusion wrong, or named things differently across them. For the 44 lost links on ProverQA the gold proof uses on average 10.4 of 19.4 sentences, so about half of the text can be ruled out. Chain length correlates only weakly with lost links ($r = 0.22$, 25 problems), and proof sentences look like distractors, so we cannot say which sentences break chains most.
+
+In \texttt{proverqa\_89\_89} the proof needs 4 of 23 sentences. The 8B model writes ``finding their true self and losing their identity are mutually exclusive'' as \texttt{all x ((finds\_true\_self(x) \& loses\_identity(x)) -> false)}, but for Prover9 \texttt{false} is an ordinary name, not falsity (\texttt{\$F}). Replacing that one word gives the gold label \emph{False}. The same mistake appears in 6 accepted translations, 4 of them wrong.
 
 \section{Discussion and limitations}
 
@@ -227,21 +225,15 @@ The results show where the symbolic side helps and where it stops. A prover can 
 
 The default answer makes this worse. A lost link leads to \emph{Uncertain}, so the system appears cautious when it has in fact failed. An \emph{Uncertain} from such a pipeline should not be read as ``the text does not say'' without further evidence.
 
-Several limits apply to our results:
-\begin{itemize}\setlength{\itemsep}{0pt}
-  \item The test set is small. Differences of one or two labels between systems mean little, and pooling five models on the same problems gives observations that are not independent.
-  \item We judge translations by their label, so wrong formulas with a correct label count as correct.
-  \item We use one prompt, one seed and models of at most 14B parameters. Larger models may make different errors.
-  \item We chose to drop \chk{isolated} from the cascade after seeing the results on the same problems, so that gain may be optimistic.
-\end{itemize}
+Several limits apply to our results. The test set is small: differences of one or two labels between systems mean little, and pooling five models on the same problems gives observations that are not independent. We judge translations by their label, so wrong formulas with a correct label count as correct. We use one prompt, one seed and models of at most 14B parameters, and larger models may make different errors. Finally, we chose to drop \chk{isolated} from the cascade after seeing the results on the same problems, so that gain may be optimistic.
 
-Two extensions seem promising. \chk{isolated} could be restricted to symbols that the proof should need, or could look for pairs of isolated symbols with similar names, which would target synonym splits directly. The checks could also be returned to the model as feedback, as syntax errors already are, so that the symbolic part helps to repair meaning as well as form.
+Two extensions seem promising. \chk{isolated} could be restricted to symbols that the proof should need (Section~\ref{sec:extended} gives this set for ProverQA), or could look for pairs of isolated symbols with similar names, which would target synonym splits directly. The checks could also be returned to the model as feedback, as syntax errors already are, so that the symbolic part helps to repair meaning as well as form.
 
 \section{Conclusion}
 
 More than half of the translations that Prover9 accepts in our experiments lead to a wrong answer, and three quarters of these errors are lost links that end in \emph{Uncertain}. Symbolic checks give certain but rare alarms (\chk{leak}, \chk{inconsistent}) or frequent but unreliable ones (\chk{isolated}). They work as a cheap first filter, but they do not replace a comparison with the original text. In this design the prover guarantees the reasoning, and the correctness of the answer still depends on the neural translation.
 
-\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\begin{thebibliography}{9}\footnotesize\setlength{\itemsep}{1pt}
 
 \bibitem{brunello}
 A.~Brunello, C.~Curaba, L.~Geatti, M.~Mignani, A.~Montanari, N.~Saccomanno.
