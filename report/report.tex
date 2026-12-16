@@ -29,7 +29,7 @@ A common neuro-symbolic design lets a language model translate a text into first
 
 Language models handle the variety of natural language well, but nothing guarantees that their reasoning is valid. Theorem provers have the opposite profile: every step is sound, but they only accept formal input. Systems such as Logic-LM~\cite{logiclm} and LINC~\cite{linc} combine the two. The model translates the text into logic, and a solver derives the answer.
 
-This moves the risk from the reasoning to the translation. If the translation is faithful, the answer is right. If it is not, the prover reasons correctly about the wrong problem. Some failures are visible: when the syntax is invalid, the prover reports an error, and the model can be asked to try again. Others are not. The formulas \texttt{cat(x) -> bird(x)} and \texttt{avian(x) -> flies(x)} are both valid, but nothing tells the prover that \texttt{bird} and \texttt{avian} are the same idea.
+This moves the risk from the reasoning to the translation. If the translation is faithful, the answer is right. If it is not, the prover reasons correctly about the wrong problem. Some failures are visible: when the syntax is invalid, the prover reports an error, and the model can be asked to try again. Others are not. Take ``All sparrows are birds. Birds have feathers. Tweety is a sparrow.'' If a model writes \texttt{sparrow(x) -> bird(x)} and \texttt{avian(x) -> has\_feathers(x)}, both formulas are valid, but nothing links \texttt{bird} to \texttt{avian}, so \texttt{has\_feathers(tweety)} is \emph{Uncertain} instead of \emph{True}.
 
 We study these silent errors, a term we take from Lab~2 of the course, and ask three questions:
 \begin{enumerate}\setlength{\itemsep}{0pt}
