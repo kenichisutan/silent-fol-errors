@@ -15,7 +15,7 @@
 \title{Silent Errors in Natural Language to\\ First-Order Logic Translation}
 \author{Juan Kenichi SUTAN, Sathya GNANOU, Zening WANG\\[2pt]
 \small From Symbolic to Neuro-Symbolic AI, Universit\'e Paris-Saclay}
-\date{December 2026}
+\date{Presented on Thursday 17 December 2026}
 
 \begin{document}
 \maketitle
@@ -108,7 +108,7 @@ Table~\ref{tab:checks} lists the checks. They are deterministic and cheap. The f
 
 \paragraph{Data.} The test set has 60 problems provided for the course, 29 from FOLIO~\cite{folio} and 31 from ProverQA~\cite{proverqa}, with 22 \emph{False}, 19 \emph{True} and 19 \emph{Uncertain} labels. There are 20 easy, 20 medium and 20 hard problems. Difficulty reflects how many of three large models (GPT-OSS, GLM and DeepSeek) fail when they answer directly: none on easy problems, one on medium, two or three on hard.
 
-\paragraph{Models.} We run Qwen2.5 (1.5B and 7B) and Ministral-3 (3B, 8B and 14B) locally with Ollama, which gives 300 runs. Code and results are at \url{https://github.com/kenichisutan/silent-fol-errors}.
+\paragraph{Models.} We run Qwen2.5 (1.5B and 7B) and Ministral-3 (3B, 8B and 14B) locally with Ollama, which gives 300 runs.
 
 \paragraph{Which translations are wrong?} We call an accepted translation wrong when its label differs from the gold label. This needs no human or model judge, and it does not use the checks. Gold labels can also be unreliable: an audit of FOLIO found many faulty formalizations and sentences with several readings~\cite{brunello}. We use its annotations to leave out six ambiguous problems when we evaluate the checks, which leaves 169 accepted translations, 94 wrong and 75 correct.
 
@@ -166,9 +166,7 @@ A useful check fires much more often on wrong translations than on correct ones.
 
 \paragraph{Reliable but narrow.} \chk{leak} and \chk{inconsistent} never fire on a correct label. Together they find 18 of the 94 errors (19\%) and no lost links. For \chk{inconsistent}, the perfect precision is true by construction, since an \emph{Inconsistent} label always counts as wrong. The check is still useful in practice, because it needs no gold label.
 
-\paragraph{Broad but noisy.} \chk{isolated} finds nearly all lost links, but it also fires on 73\% of correct translations. Many problems contain facts that the proof does not need, and their symbols occur once even in a perfect translation. Its precision (0.62) is barely above that of flagging everything (0.56). \chk{uz} carries a small signal, and \chk{missing} none: it fires equally often on both groups.
-
-Precision here is a lower bound, because a correct label can hide wrong formulas, as the third example below shows.
+\paragraph{Broad but noisy.} \chk{isolated} finds nearly all lost links, but it also fires on 73\% of correct translations. Many problems contain facts that the proof does not need, and their symbols occur once even in a perfect translation. Its precision (0.62) is barely above that of flagging everything (0.56). \chk{uz} carries a small signal, and \chk{missing} none: it fires equally often on both groups. Precision here is a lower bound, because a correct label can hide wrong formulas, as the third example below shows.
 
 \subsection{Three examples}
 
@@ -177,7 +175,7 @@ Precision here is a lower bound, because a correct label can hide wrong formulas
   all x (-domesticated_animal(x) -> -cow(x))        (model)
   all x (alligator(x) -> -domesticated_animal(x))   (intended)
 \end{verbatim}
-The text implies that Ted, an alligator, is not Brown Swiss cattle. With the model's formula nothing follows from \texttt{alligator(ted)}, and the label is \emph{Uncertain} instead of \emph{False}. \chk{isolated} fires, because \texttt{alligator} now occurs only once. Lab~2 shows the same sentence reversed, \texttt{all x (-domesticated\_animal(x) -> alligator(x))}, where \texttt{alligator} occurs twice and \chk{isolated} would miss it.
+The text implies that Ted, an alligator, is not Brown Swiss cattle. With the model's formula nothing follows from \texttt{alligator(ted)}, and the label is \emph{Uncertain} instead of \emph{False}. \chk{isolated} fires, because \texttt{alligator} now occurs only once. Lab~2 shows the same sentence reversed, \texttt{all x (-domesticated\_animal(x) -> alligator(x))}, where \texttt{alligator} still occurs in several formulas and \chk{isolated} would miss it.
 
 \paragraph{A reversed meaning, missed.} Ministral-3 8B translates ``Jane does not like any animals that bark'' as
 \begin{verbatim}
@@ -232,6 +230,8 @@ Two extensions seem promising. \chk{isolated} could be restricted to symbols tha
 \section{Conclusion}
 
 More than half of the translations that Prover9 accepts in our experiments lead to a wrong answer, and three quarters of these errors are lost links that end in \emph{Uncertain}. Symbolic checks give certain but rare alarms (\chk{leak}, \chk{inconsistent}) or frequent but unreliable ones (\chk{isolated}). They work as a cheap first filter, but they do not replace a comparison with the original text. In this design the prover guarantees the reasoning, and the correctness of the answer still depends on the neural translation.
+
+\paragraph{Code and data.} All code, model outputs and results are at \url{https://github.com/kenichisutan/silent-fol-errors}.
 
 \begin{thebibliography}{9}\footnotesize\setlength{\itemsep}{1pt}
 
